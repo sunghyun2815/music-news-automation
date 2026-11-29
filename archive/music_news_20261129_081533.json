@@ -1,0 +1,431 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-29T08:15:33.309289",
+    "total_news": 50,
+    "last_updated": "2026-11-29T08:15:33.309300",
+    "version": "2.0",
+    "compatible_with": "NewsSection.tsx"
+  },
+  "news": {
+    "all_articles": [],
+    "news": [],
+    "interview": [
+      {
+        "title": "See Mike Love and Brian Wilson Close Out Their Last Concerts With Same Song",
+        "summary": "See의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.rollingstone.com/music/music-news/mike-love-brian-wilson-fun-fun-fun-last-concert-show-1235665687/",
+        "published_date": "2026-11-29 06:29:27",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "John Stamos, Carnie Wilson and More Remember Beach Boys’ Mike Love",
+        "summary": "John와 관련된 주요 음악 업계 소식이 전해졌다. John Stamos, Carnie Wilson and More Remember Beach Boys’ Mik...",
+        "url": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
+        "published_date": "2026-11-29 05:44:57",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "John Stamos Mourns Bandmate Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’",
+        "summary": "John와 관련된 주요 음악 업계 소식이 전해졌다. John Stamos Mourns Bandmate Mike Love: ‘Tonight, I’ll Cry My...",
+        "url": "https://www.rollingstone.com/music/music-news/john-stamos-mike-love-tribute-1235665663/",
+        "published_date": "2026-11-29 05:24:06",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "The Beach Boys’ Mike Love Dies at 85",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Beach Boys’ Mike Love Dies at 85",
+        "url": "https://pitchfork.com/story/the-beach-boys-mike-love-dies-at-85/",
+        "published_date": "2026-11-29 04:48:23",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Mike Love, Beach Boys Singer and Co-Founding Member, Dead at 85",
+        "summary": "Mike Love,와 관련된 주요 음악 업계 소식이 전해졌다. Mike Love, Beach Boys Singer and Co-Founding Member, Dead at...",
+        "url": "https://consequence.net/2026/11/mike-love-the-beach-boys-dead/",
+        "published_date": "2026-11-29 04:44:50",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
+        "summary": "Mike Love,와 관련된 주요 음악 업계 소식이 전해졌다. Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, ...",
+        "url": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
+        "published_date": "2026-11-29 04:36:26",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
+        "summary": "Mike Love,가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
+        "published_date": "2026-11-29 04:20:04",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "The Beach Boys’ Mike Love Dead At 85",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Beach Boys’ Mike Love Dead At 85",
+        "url": "https://stereogum.com/2522380/mike-love-beach-boys-dead-at-85/news/",
+        "published_date": "2026-11-29 04:04:00",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "KATSEYE Postpones Mexico City Concert Due to Illness",
+        "summary": "KATSEYE의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
+        "published_date": "2026-11-29 02:51:18",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Riding Along With Devo at Macy’s 100th Thanksgiving Day Parade",
+        "summary": "Riding와 관련된 주요 음악 업계 소식이 전해졌다. Riding Along With Devo at Macy’s 100th Thanksgiving Day Para...",
+        "url": "https://www.rollingstone.com/music/music-news/devo-macys-thanksgiving-day-parade-whip-it-1235665564/",
+        "published_date": "2026-11-28 23:36:14",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Dolly Parton’s Sister Reacts to ‘Jolene’ Duet From 2026 Soul Train Awards",
+        "summary": "Dolly와 관련된 주요 음악 업계 소식이 전해졌다. Dolly Parton’s Sister Reacts to ‘Jolene’ Duet From 2026 Soul...",
+        "url": "https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
+        "published_date": "2026-11-28 23:14:52",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "The Nintendo Switch 2 Is Marked Down Online Ahead of the Holidays With This Black Friday Deal",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Nintendo Switch 2 Is Marked Down Online Ahead of the Hol...",
+        "url": "https://www.billboard.com/culture/product-recommendations/nintendo-switch-sale-walmart-deals-1235437178/",
+        "published_date": "2026-11-28 22:51:54",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Kelly Osbourne Reveals Why She Called Off Engagement to Sid Wilson",
+        "summary": "Kelly가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/",
+        "published_date": "2026-11-28 20:26:01",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Here’s Where to Watch WWE Survivor Series: WarGames 2026 Live Online Free",
+        "summary": "Here’s의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/culture/product-recommendations/wwe-survivor-series-wargames-2026-watch-live-online-free-1236388475/",
+        "published_date": "2026-11-28 20:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Ye Releases New Song ‘Out of My Mind’: Stream It Here",
+        "summary": "Ye가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.billboard.com/music/rb-hip-hop/kanye-west-out-of-my-mind-stream-here-1236390515/",
+        "published_date": "2026-11-28 18:28:19",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Devo Bring ‘Whip It’ to Thanksgiving Day Parade",
+        "summary": "Devo와 관련된 주요 음악 업계 소식이 전해졌다. Devo Bring ‘Whip It’ to Thanksgiving Day Parade",
+        "url": "https://www.rollingstone.com/music/music-news/devo-whip-it-thanksgiving-day-parade-1235664212/",
+        "published_date": "2026-11-28 17:44:50",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "How to Watch U2 Live at the Tate Modern Streaming Online Free",
+        "summary": "How to가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/watch-u2-bbc-tate-modern-concert-us-streaming-online-free-1235665592/",
+        "published_date": "2026-11-28 17:29:59",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Janelle Monáe, Ms. Rachel, Kneecap, More Sign Letter to Venues Macklemore Said Wouldn’t Host “Free Palestine Tour”",
+        "summary": "Janelle의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/11/letter-supporting-macklemore/",
+        "published_date": "2026-11-28 17:28:35",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "RAYE Sets the Mood at 2026 Macy’s Thanksgiving Day Parade With ‘Joy’",
+        "summary": "RAYE Sets와 관련된 주요 음악 업계 소식이 전해졌다. RAYE Sets the Mood at 2026 Macy’s Thanksgiving Day Parade Wi...",
+        "url": "https://www.billboard.com/music/music-news/raye-2026-macys-thanksgiving-day-parade-joy-1236390509/",
+        "published_date": "2026-11-28 17:08:24",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Queen Latifah Performs ‘U.N.I.T.Y.’ at Thanksgiving Day Parade",
+        "summary": "Queen와 관련된 주요 음악 업계 소식이 전해졌다. Queen Latifah Performs ‘U.N.I.T.Y.’ at Thanksgiving Day Para...",
+        "url": "https://www.rollingstone.com/music/music-news/queen-latifah-thanksgiving-day-parade-1235664206/",
+        "published_date": "2026-11-28 16:20:21",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tributes & More Highlights From 2026 Soul Train Awards",
+        "summary": "Tyla와 관련된 주요 음악 업계 소식이 전해졌다. Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tribute...",
+        "url": "https://www.billboard.com/lists/soul-train-awards-2026-recap-tyla-partynextdoor/",
+        "published_date": "2026-11-28 16:01:24",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game",
+        "summary": "Ginuwine와 관련된 주요 음악 업계 소식이 전해졌다. Ginuwine Is on a Mission to Take Back His Master Tapes in Ab...",
+        "url": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
+        "published_date": "2026-11-28 15:37:47",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Raye Opens Macy’s Thanksgiving Day Parade With ‘Joy’",
+        "summary": "Raye와 관련된 주요 음악 업계 소식이 전해졌다. Raye Opens Macy’s Thanksgiving Day Parade With ‘Joy’",
+        "url": "https://www.rollingstone.com/music/music-news/raye-macys-thanksgiving-day-parade-amma-absolutely-1235664291/",
+        "published_date": "2026-11-28 14:39:44",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Oathbreaker Share Previously Unreleased Cocteau Twins Cover",
+        "summary": "Oathbreaker와 관련된 주요 음악 업계 소식이 전해졌다. Oathbreaker Share Previously Unreleased Cocteau Twins Cover",
+        "url": "https://stereogum.com/2522279/oathbreaker-share-previously-unreleased-cocteau-twins-cover/music/",
+        "published_date": "2026-11-28 14:14:18",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "John Carpenter Will Give “Piece Of Shit” William Shatner Another Chance To Greet Him",
+        "summary": "John와 관련된 주요 음악 업계 소식이 전해졌다. John Carpenter Will Give “Piece Of Shit” William Shatner Ano...",
+        "url": "https://stereogum.com/2522275/john-carpenter-will-give-piece-of-shit-william-shatner-another-chance-to-greet-him/news/",
+        "published_date": "2026-11-28 14:02:23",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Morrissey writes to Queen Mary University to end “grotesque” sepsis experiments on mice",
+        "summary": "Morrissey writes가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.nme.com/news/music/morrissey-queen-mary-university-end-grotesque-sepsis-experiments-mice-3977196",
+        "published_date": "2026-11-28 11:41:31",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Lost Daft Punk mix from 1997 discovered, restored and released: “It’s nice to make people happy”",
+        "summary": "Lost와 관련된 주요 음악 업계 소식이 전해졌다. Lost Daft Punk mix from 1997 discovered, restored and releas...",
+        "url": "https://www.nme.com/news/music/lost-daft-punk-mix-1997-discovered-restored-and-released-3977192",
+        "published_date": "2026-11-28 10:38:50",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Former Buzzcocks drummer Phil Barker dies aged 61",
+        "summary": "Former와 관련된 주요 음악 업계 소식이 전해졌다. Former Buzzcocks drummer Phil Barker dies aged 61",
+        "url": "https://www.nme.com/news/music/former-buzzcocks-drummer-phil-barker-dies-aged-61-3977188",
+        "published_date": "2026-11-28 09:32:06",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "“Small group of organised criminals” sought over Don Toliver show evacuation at Manchester’s Co-op Live",
+        "summary": "“Small의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.nme.com/news/music/small-group-organised-criminals-don-toliver-evacuation-manchesters-co-op-live-3977184",
+        "published_date": "2026-11-28 08:36:57",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Watch Goo Goo Dolls’ Complete NFL Halftime Show",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Goo Goo Dolls’ Complete NFL Halftime Show",
+        "url": "https://www.rollingstone.com/music/music-news/goo-goo-dolls-complete-nfl-halftime-show-iris-slide-1235665349/",
+        "published_date": "2026-11-27 19:58:36",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Listen To Torture Methods’ Bewitching Dark Realities For The Quasi-Angelic",
+        "summary": "Listen와 관련된 주요 음악 업계 소식이 전해졌다. Listen To Torture Methods’ Bewitching Dark Realities For The...",
+        "url": "https://stereogum.com/2522132/listen-to-torture-methods-bewitching-dark-realities-for-the-quasi-angelic/music/",
+        "published_date": "2026-11-27 19:41:37",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Ticketmaster Launches Black Friday 2026 Sale",
+        "summary": "Ticketmaster와 관련된 주요 음악 업계 소식이 전해졌다. Ticketmaster Launches Black Friday 2026 Sale",
+        "url": "https://consequence.net/2026/11/ticketmaster-black-friday-2026-sale/",
+        "published_date": "2026-11-27 19:39:16",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Dating – “Lesbians”",
+        "summary": "Dating와 관련된 주요 음악 업계 소식이 전해졌다. Dating – “Lesbians”",
+        "url": "https://stereogum.com/2522123/dating-lesbians/music/",
+        "published_date": "2026-11-27 18:59:17",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Double Virgo – “City Zen”",
+        "summary": "Double와 관련된 주요 음악 업계 소식이 전해졌다. Double Virgo – “City Zen”",
+        "url": "https://stereogum.com/2522115/double-virgo-city-zen/music/",
+        "published_date": "2026-11-27 18:05:25",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Killers Guitarist Details Recovery From Major Stroke",
+        "summary": "Killers와 관련된 주요 음악 업계 소식이 전해졌다. Killers Guitarist Details Recovery From Major Stroke",
+        "url": "https://stereogum.com/2522105/killers-guitarist-details-recovery-from-major-stroke/news/",
+        "published_date": "2026-11-27 17:24:30",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Mastodon follow Grammy nomination and ‘GTA 6’ appearance with first UK and European tour in eight years",
+        "summary": "Mastodon의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.nme.com/news/music/mastodon-announce-first-uk-and-european-tour-in-eight-years-buy-tickets-3977154",
+        "published_date": "2026-11-27 17:24:07",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Olivia Rodrigo Delivers Another Christmas Song",
+        "summary": "Olivia의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://pitchfork.com/story/olivia-rodrigo-delivers-another-christmas-song/",
+        "published_date": "2026-11-27 16:47:24",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "These Are the Black Friday Deals I Would Actually Buy",
+        "summary": "These와 관련된 주요 음악 업계 소식이 전해졌다. These Are the Black Friday Deals I Would Actually Buy",
+        "url": "https://consequence.net/2026/11/best-black-friday-deals-2026-editors-picks/",
+        "published_date": "2026-11-27 16:44:17",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "The Killers Dave Keuning Reveals He Suffered ‘Major Stroke’: ‘I Am Alive and Well’",
+        "summary": "The가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-major-stroke-recovery-1235665233/",
+        "published_date": "2026-11-27 16:19:42",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Heartworms explores “time, escape, limitlessness, self-reflection and rebirth” on “spiritual” new single ‘The Window’",
+        "summary": "Heartworms explores가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.nme.com/news/music/heartworms-releases-spiritual-new-single-the-window-listen-3977140",
+        "published_date": "2026-11-27 16:18:32",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "The Killers’ Dave Keuning Survived a “Major Stroke” This Month",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Killers’ Dave Keuning Survived a “Major Stroke” This Mon...",
+        "url": "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
+        "published_date": "2026-11-27 15:58:32",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "The Killers’ Dave Keuning speaks out after surviving a life-threatening stroke",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Killers’ Dave Keuning speaks out after surviving a life-...",
+        "url": "https://www.nme.com/news/music/the-killers-dave-keuning-speaks-out-after-surviving-a-life-threatening-stroke-3977135",
+        "published_date": "2026-11-27 15:32:53",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "The Criterion Collection Is 50% Off on Amazon for Black Friday",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Criterion Collection Is 50% Off on Amazon for Black Frid...",
+        "url": "https://consequence.net/2026/11/criterion-collection-black-friday-amazon-sale/",
+        "published_date": "2026-11-27 15:21:57",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Pz’ Recruits Don Toliver for New Song “Subliminals”",
+        "summary": "Pz’의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://pitchfork.com/story/pz-recruits-don-toliver-for-new-song-subliminals/",
+        "published_date": "2026-11-27 15:08:48",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "The Apple Watch Series 12 Is $100 Off for Black Friday",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Apple Watch Series 12 Is $100 Off for Black Friday",
+        "url": "https://consequence.net/2026/11/apple-watch-series-12-black-friday-amazon-deal/",
+        "published_date": "2026-11-27 15:07:26",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "My Favorite Pocket E-Readers Are Down to $55 for Black Friday",
+        "summary": "My와 관련된 주요 음악 업계 소식이 전해졌다. My Favorite Pocket E-Readers Are Down to $55 for Black Frida...",
+        "url": "https://consequence.net/2026/11/black-friday-pocket-e-reader-deals-xteink-x3-x4-classic/",
+        "published_date": "2026-11-27 14:56:52",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Ginuwine Releases Ridiculous Videogame About Stealing His Masters Back",
+        "summary": "Ginuwine가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://stereogum.com/2522078/ginuwine-releases-ridiculous-videogame-about-stealing-his-masters-back/news/",
+        "published_date": "2026-11-27 14:50:04",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Watch Cage The Elephant’s stripped-back cover of Fontaines D.C. and Rosalía’s ‘Where Is Gone?’",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Cage The Elephant’s stripped-back cover of Fontaines D...",
+        "url": "https://www.nme.com/news/music/watch-cage-the-elephants-stripped-back-cover-of-fontaines-d-c-and-rosalias-where-is-gone-3977128",
+        "published_date": "2026-11-27 14:49:09",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "The Killers’ Dave Keuning Reveals He Survived a Life-Threatening Stroke",
+        "summary": "The가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://consequence.net/2026/11/the-killers-dave-keuning-survived-life-threatening-stroke/",
+        "published_date": "2026-11-27 14:45:50",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Skipping GTA 6? Save Up to 59% on Other Top PS5 Games for Black Friday",
+        "summary": "Skipping가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://consequence.net/2026/11/best-black-friday-ps5-game-deals-2026/",
+        "published_date": "2026-11-27 14:29:53",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      }
+    ],
+    "insight": []
+  },
+  "summary": {
+    "total_count": 50,
+    "by_category": {
+      "interview": 50
+    },
+    "by_source": {
+      "www.rollingstone.com": 10,
+      "www.billboard.com": 10,
+      "consequenceofsound.net": 10,
+      "www.stereogum.com": 8,
+      "www.nme.com": 8,
+      "pitchfork.com": 4
+    },
+    "members_only_count": 0
+  }
+}
