@@ -1,0 +1,432 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-04T01:40:51.929787",
+    "total_news": 50,
+    "last_updated": "2026-12-04T01:40:51.929796",
+    "version": "2.0",
+    "compatible_with": "NewsSection.tsx"
+  },
+  "news": {
+    "all_articles": [],
+    "news": [],
+    "interview": [
+      {
+        "title": "Afrika Bambaataa’s Alleged Sex Abuse Victim Wins $10 Million Judgment After DJ’s Death",
+        "summary": "Afrika와 관련된 주요 음악 업계 소식이 전해졌다. Afrika Bambaataa’s Alleged Sex Abuse Victim Wins $10 Million...",
+        "url": "https://www.billboard.com/pro/afrika-bambaataa-alleged-sex-abuse-victim-wins-10-million/",
+        "published_date": "2026-12-04 01:24:06",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "The Deals: SM to Acquire K-Pop Agency High Up, Home to STAYC; DistroKid Strikes API Partnership With [untitled]",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Deals: SM to Acquire K-Pop Agency High Up, Home to STAYC...",
+        "url": "https://www.billboard.com/lists/k-pop-sm-entertainment-acquires-stayc-label-music-deals/",
+        "published_date": "2026-12-04 00:24:21",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Chris Columbus Says J.K. Rowling’s Anti-Trans Activism Has “Slightly Tainted” His Harry Potter Memories",
+        "summary": "Chris와 관련된 주요 음악 업계 소식이 전해졌다. Chris Columbus Says J.K. Rowling’s Anti-Trans Activism Has “...",
+        "url": "https://consequence.net/2026/12/chris-columbus-harry-potter-jk-rowling/",
+        "published_date": "2026-12-04 00:21:54",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Luis Miguel Drops ‘Mi Gran Amor,’ His First New Song Since 2017: Listen",
+        "summary": "Luis가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://www.billboard.com/music/latin/luis-miguel-mi-gran-amor-new-song-2027-tour-1236394505/",
+        "published_date": "2026-12-04 00:08:25",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Don Toliver Is Pumped for Amanda Seyfried’s Lemon Squares in New ‘SNL’ Promos",
+        "summary": "Don의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/culture/tv-film/don-toliver-amanda-seyfried-snl-promos-1236394654/",
+        "published_date": "2026-12-04 00:05:17",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit",
+        "summary": "Afrika와 관련된 주요 음악 업계 소식이 전해졌다. Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Ab...",
+        "url": "https://www.rollingstone.com/music/music-news/afrika-bambaataa-child-sex-abuse-lawsuit-ten-million-1235669607/",
+        "published_date": "2026-12-03 23:52:45",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Here’s How to Watch Hallmark Channel Online for Free",
+        "summary": "Here’s와 관련된 주요 음악 업계 소식이 전해졌다. Here’s How to Watch Hallmark Channel Online for Free",
+        "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-hallmark-channel-stream-online-free-1236394302/",
+        "published_date": "2026-12-03 23:43:54",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "10 Best Covers of Mariah Carey’s ‘All I Want for Christmas Is You’ (Staff Picks)",
+        "summary": "10와 관련된 주요 음악 업계 소식이 전해졌다. 10 Best Covers of Mariah Carey’s ‘All I Want for Christmas I...",
+        "url": "https://www.billboard.com/lists/best-mariah-carey-all-i-want-for-christmas-is-you-covers/",
+        "published_date": "2026-12-03 23:42:18",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Yasuhisa Hara’s ‘Kingdom’ Vol. 81 Holds Atop Billboard Japan Book Hot 100 for Second Week",
+        "summary": "Yasuhisa가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://www.billboard.com/music/chart-beat/yasuhisa-hara-kingdom-vol-81-holds-atop-japan-book-hot-100-1236394673/",
+        "published_date": "2026-12-03 23:39:49",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Country Singer Julie Roberts Says Her Dog Helped Save Family From House Fire: ‘Yet Another Reason Why Dogs Are Incredible’",
+        "summary": "Country와 관련된 주요 음악 업계 소식이 전해졌다. Country Singer Julie Roberts Says Her Dog Helped Save Family...",
+        "url": "https://www.billboard.com/music/country/julie-roberts-house-fire-dog-save-family-1236394612/",
+        "published_date": "2026-12-03 23:33:36",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Hans Zimmer Talks ‘Dune: Part Three,’ ‘Harry Potter’ & AI: ‘Music Is Such a Human Endeavor’",
+        "summary": "Hans Zimmer와 관련된 주요 음악 업계 소식이 전해졌다. Hans Zimmer Talks ‘Dune: Part Three,’ ‘Harry Potter’ & AI: ‘...",
+        "url": "https://www.billboard.com/pro/hans-zimmer-dune-3-harry-potter-ai-interview/",
+        "published_date": "2026-12-03 23:24:56",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Erika Ender on 35 Years Making Music With Purpose: ‘I Stayed True to My Inner Child’",
+        "summary": "Erika Ender와 관련된 주요 음악 업계 소식이 전해졌다. Erika Ender on 35 Years Making Music With Purpose: ‘I Stayed...",
+        "url": "https://www.billboard.com/music/latin/erika-ender-interview-35-years-making-music-purpose-1236394602/",
+        "published_date": "2026-12-03 23:11:10",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "The Distillers Announce First New Album In 24 Years",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Distillers Announce First New Album In 24 Years",
+        "url": "https://stereogum.com/2525542/the-distillers-announce-first-new-album-in-24-years/music/",
+        "published_date": "2026-12-03 21:55:12",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "AirPods Pro 3 and AirPods Max 2 Holiday Deals Are Live on Amazon",
+        "summary": "AirPods의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/best-holiday-airpods-deals-2026/",
+        "published_date": "2026-12-03 21:53:20",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "The Distillers to Return With ‘Prey,’ First New Album in 24 Years",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Distillers to Return With ‘Prey,’ First New Album in 24 ...",
+        "url": "https://www.rollingstone.com/music/music-news/the-distillers-return-prey-first-new-album-24-years-1235669509/",
+        "published_date": "2026-12-03 21:40:53",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Too Lost acquires catalog of Dubai-based electronic label GoodBrother",
+        "summary": "Too와 관련된 주요 음악 업계 소식이 전해졌다. Too Lost acquires catalog of Dubai-based electronic label Go...",
+        "url": "https://www.musicbusinessworldwide.com/too-lost-acquires-catalog-of-dubai-based-electronic-label-goodbrother/",
+        "published_date": "2026-12-03 20:21:01",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Roblox partners with Epidemic Sound to bring royalty-free music to games and on-platform creator content",
+        "summary": "Roblox와 관련된 주요 음악 업계 소식이 전해졌다. Roblox partners with Epidemic Sound to bring royalty-free mu...",
+        "url": "https://www.musicbusinessworldwide.com/roblox-partners-with-epidemic-sound-to-bring-royalty-free-music-to-games-and-on-platform-creator-content/",
+        "published_date": "2026-12-03 20:19:56",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "See Ozzy Osbourne’s Teary-Eyed, Stunning Final ‘Mama, I’m Coming Home’",
+        "summary": "See와 관련된 주요 음악 업계 소식이 전해졌다. See Ozzy Osbourne’s Teary-Eyed, Stunning Final ‘Mama, I’m Co...",
+        "url": "https://www.rollingstone.com/music/music-news/ozzy-osbourne-mama-im-coming-home-final-performance-1235669356/",
+        "published_date": "2026-12-03 19:53:19",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "The Distillers Announce First Album in 24 Years, Unleash Single “Black Daffodils”: Stream",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Distillers Announce First Album in 24 Years, Unleash Sin...",
+        "url": "https://consequence.net/2026/12/the-distillers-new-album-single-black-daffodils/",
+        "published_date": "2026-12-03 19:34:08",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Michelle Zauner Announces 2027 Book Tour for New Memoir",
+        "summary": "Michelle가 새로운 투어 계획을 발표했다. 콘서트 일정이 곧 공개될 예정이다.",
+        "url": "https://pitchfork.com/story/michelle-zauner-announces-2027-book-tour-for-new-memoir/",
+        "published_date": "2026-12-03 19:34:05",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Watch Interpol’s Arresting ‘Tiny Desk’ Concert Debut",
+        "summary": "Watch Interpol’s가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/interpol-tiny-desk-concert-1235669353/",
+        "published_date": "2026-12-03 19:24:46",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Sports Team – “Anywhere But This”",
+        "summary": "Sports와 관련된 주요 음악 업계 소식이 전해졌다. Sports Team – “Anywhere But This”",
+        "url": "https://stereogum.com/2525426/sports-team-anywhere-but-this/music/",
+        "published_date": "2026-12-03 19:18:39",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Rachel Reviews Brotege, Skincare For Men From Cobra Starship’s Singer",
+        "summary": "Rachel와 관련된 주요 음악 업계 소식이 전해졌다. Rachel Reviews Brotege, Skincare For Men From Cobra Starship...",
+        "url": "https://stereogum.com/2525396/rachel-reviews-brotege-skincare-for-men-from-cobra-starships-singer/original-videos/",
+        "published_date": "2026-12-03 18:43:11",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Damon Albarn Faces Driving Ban After Being Clocked at 95 MPH",
+        "summary": "Damon와 관련된 주요 음악 업계 소식이 전해졌다. Damon Albarn Faces Driving Ban After Being Clocked at 95 MPH",
+        "url": "https://consequence.net/2026/12/damon-albarn-driving-ban-speeding-95-mph/",
+        "published_date": "2026-12-03 18:29:24",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Gracie Abrams Credits Taylor Swift With ‘Surprise Song’ Idea at ‘Look at My Life’ Tour Opener",
+        "summary": "Gracie Abrams가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/gracie-abrams-taylor-swift-surprise-song-tour-opener-1235669031/",
+        "published_date": "2026-12-03 18:29:03",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Fat Dog – “Show Me The Way”",
+        "summary": "Fat와 관련된 주요 음악 업계 소식이 전해졌다. Fat Dog – “Show Me The Way”",
+        "url": "https://stereogum.com/2525364/fat-dog-show-me-the-way/music/",
+        "published_date": "2026-12-03 17:42:39",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Helado Negro Teams Up with Sō Percussion for Bilingual New Album and Tour",
+        "summary": "Helado의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/helado-negro-so-percussion-new-album-tour/",
+        "published_date": "2026-12-03 17:39:39",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Watch Ozzy Osbourne’s Emotional Final Performance of “Mama, I’m Coming Home”",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Ozzy Osbourne’s Emotional Final Performance of “Mama, ...",
+        "url": "https://consequence.net/2026/12/ozzy-osbourne-back-to-the-beginning-mama-im-coming-home/",
+        "published_date": "2026-12-03 17:35:51",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Flower Face – “Life’s So Boring”",
+        "summary": "Flower와 관련된 주요 음악 업계 소식이 전해졌다. Flower Face – “Life’s So Boring”",
+        "url": "https://stereogum.com/2525360/flower-face-lifes-so-boring/music/",
+        "published_date": "2026-12-03 17:13:17",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Damon Albarn pleads guilty to speeding at 95mph",
+        "summary": "Damon와 관련된 주요 음악 업계 소식이 전해졌다. Damon Albarn pleads guilty to speeding at 95mph",
+        "url": "https://www.nme.com/news/music/blurs-damon-albarn-pleads-guilty-to-speeding-at-95mph-3977695",
+        "published_date": "2026-12-03 17:09:23",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "COLORSxSTUDIOS and Sony launch NEIRO performance program, debuting with Angèle",
+        "summary": "COLORSxSTUDIOS와 관련된 주요 음악 업계 소식이 전해졌다. COLORSxSTUDIOS and Sony launch NEIRO performance program, de...",
+        "url": "https://www.musicbusinessworldwide.com/colorsxstudios-and-sony-launch-neiro-performance-program-debuting-with-angele/",
+        "published_date": "2026-12-03 17:00:17",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Japanese Breakfast’s Michelle Zauner Announces North American Tour for New Memoir",
+        "summary": "Japanese가 새로운 투어 계획을 발표했다. 콘서트 일정이 곧 공개될 예정이다.",
+        "url": "https://www.rollingstone.com/music/music-news/japanese-breakfast-michelle-zauner-book-tour-new-memoir-1235668777/",
+        "published_date": "2026-12-03 17:00:00",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Helado Negro & Sō Percussion Announce New Album Paper Sky: Hear “Mind Moves On”",
+        "summary": "Helado와 관련된 주요 음악 업계 소식이 전해졌다. Helado Negro & Sō Percussion Announce New Album Paper Sky: H...",
+        "url": "https://stereogum.com/2525343/helado-negro-so-percussion-announce-new-album-paper-sky-hear-mind-moves-on/music/",
+        "published_date": "2026-12-03 16:52:32",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Hootie & The Blowfish’s Darius Rucker Is Pissed That Nobody Respects His Band",
+        "summary": "Hootie와 관련된 주요 음악 업계 소식이 전해졌다. Hootie & The Blowfish’s Darius Rucker Is Pissed That Nobody ...",
+        "url": "https://consequence.net/2026/12/darius-rucker-hootie-the-blowfish-rock-hall-tom-hanks-google-ai/",
+        "published_date": "2026-12-03 16:42:50",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Ella Langley’s ‘Dandelion’ Tour Just Got a Whole Lot Bigger",
+        "summary": "Ella의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.rollingstone.com/music/music-news/ella-langley-dandelion-tour-dates-2027-1235669049/",
+        "published_date": "2026-12-03 16:31:40",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Influur launches Pulse 2.0, an AI agent that runs music creator campaigns from a one-sentence brief",
+        "summary": "Influur와 관련된 주요 음악 업계 소식이 전해졌다. Influur launches Pulse 2.0, an AI agent that runs music crea...",
+        "url": "https://www.musicbusinessworldwide.com/influur-launches-pulse-2-0-an-ai-agent-that-runs-music-creator-campaigns-from-a-one-sentence-brief/",
+        "published_date": "2026-12-03 16:23:29",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "This House Is Creaking – “Blueprint”",
+        "summary": "This와 관련된 주요 음악 업계 소식이 전해졌다. This House Is Creaking – “Blueprint”",
+        "url": "https://stereogum.com/2525339/this-house-is-creaking-blueprint/music/",
+        "published_date": "2026-12-03 16:20:45",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Watch @ Perform Five Songs in an Old Mine",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch @ Perform Five Songs in an Old Mine",
+        "url": "https://pitchfork.com/story/watch-perform-five-songs-in-an-old-mine/",
+        "published_date": "2026-12-03 16:20:34",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Justice Share Two ‘GTA VI’ Instrumentals Ahead of Score’s Release",
+        "summary": "Justice와 관련된 주요 음악 업계 소식이 전해졌다. Justice Share Two ‘GTA VI’ Instrumentals Ahead of Score’s Re...",
+        "url": "https://www.rollingstone.com/music/music-news/justice-gta-vi-instrumentals-score-ambulance-ride-1235669058/",
+        "published_date": "2026-12-03 16:18:26",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Ella Langley Announces 2027 Arena Tour",
+        "summary": "Ella가 새로운 투어 계획을 발표했다. 콘서트 일정이 곧 공개될 예정이다.",
+        "url": "https://pitchfork.com/story/ella-langley-announces-2027-arena-tour/",
+        "published_date": "2026-12-03 16:04:47",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Justice Drop Two More GTA VI Songs",
+        "summary": "Justice와 관련된 주요 음악 업계 소식이 전해졌다. Justice Drop Two More GTA VI Songs",
+        "url": "https://pitchfork.com/story/justice-drop-two-more-gta-vi-songs/",
+        "published_date": "2026-12-03 15:57:03",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Watch Charli XCX debut ‘Wuthering Heights’ songs live with Heritage Orchestra  at gothic Apple Music Hall show",
+        "summary": "Watch Charli가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.nme.com/news/music/watch-charli-xcx-debut-wuthering-heights-songs-live-with-orchestra-at-apple-music-hall-show-setlist-3977664",
+        "published_date": "2026-12-03 15:40:44",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Ella Langley Announces 2027 Dates for “Dandelion Tour”",
+        "summary": "Ella가 새로운 투어 계획을 발표했다. 콘서트 일정이 곧 공개될 예정이다.",
+        "url": "https://consequence.net/2026/12/ella-langley-announces-2027-dates-for-dandelion-tour/",
+        "published_date": "2026-12-03 15:37:59",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Canada’s Oro Open Air Festival to Debut in 2027 with 100-Plus Rock and Metal Bands",
+        "summary": "Canada’s와 관련된 주요 음악 업계 소식이 전해졌다. Canada’s Oro Open Air Festival to Debut in 2027 with 100-Plu...",
+        "url": "https://consequence.net/2026/12/canada-oro-open-air-festival-to-2027/",
+        "published_date": "2026-12-03 15:35:27",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Barrie – “Everest”",
+        "summary": "Barrie와 관련된 주요 음악 업계 소식이 전해졌다. Barrie – “Everest”",
+        "url": "https://stereogum.com/2525308/barrie-everest/music/",
+        "published_date": "2026-12-03 15:30:43",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Interpol Perform Intimate, Brooding Tiny Desk Concert: Watch",
+        "summary": "Interpol Perform가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://consequence.net/2026/12/interpol-tiny-desk-concert-watch/",
+        "published_date": "2026-12-03 15:27:22",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Helado Negro and Sō Percussion Unite for New Album and Tour",
+        "summary": "Helado Negro가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://pitchfork.com/story/helado-negro-and-s-percussion-unite-for-new-album-and-tour/",
+        "published_date": "2026-12-03 15:20:08",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Mastodon Mark Ozzy Osbourne’s Birthday With ‘Supernaut’ Cover",
+        "summary": "Mastodon와 관련된 주요 음악 업계 소식이 전해졌다. Mastodon Mark Ozzy Osbourne’s Birthday With ‘Supernaut’ Cove...",
+        "url": "https://www.rollingstone.com/music/music-news/mastodon-ozzy-osbourne-birthday-black-sabbath-supernaut-1235668954/",
+        "published_date": "2026-12-03 15:15:53",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Justice – “Ambulance Ride” & “Speedboat Sunset”",
+        "summary": "Justice와 관련된 주요 음악 업계 소식이 전해졌다. Justice – “Ambulance Ride” & “Speedboat Sunset”",
+        "url": "https://stereogum.com/2525297/justice-ambulance-ride-speedboat-sunset/music/",
+        "published_date": "2026-12-03 15:12:56",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Waxahatchee and Kevin Morby Ride Into 2027 Serenely on ‘South on 35’",
+        "summary": "Waxahatchee와 관련된 주요 음악 업계 소식이 전해졌다. Waxahatchee and Kevin Morby Ride Into 2027 Serenely on ‘Sout...",
+        "url": "https://www.rollingstone.com/music/music-news/waxahatchee-kevin-morby-south-on-35-1235668377/",
+        "published_date": "2026-12-03 15:05:26",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      }
+    ],
+    "insight": []
+  },
+  "summary": {
+    "total_count": 50,
+    "by_category": {
+      "interview": 50
+    },
+    "by_source": {
+      "www.billboard.com": 10,
+      "consequenceofsound.net": 10,
+      "www.rollingstone.com": 10,
+      "www.stereogum.com": 9,
+      "pitchfork.com": 5,
+      "www.musicbusinessworldwide.com": 4,
+      "www.nme.com": 2
+    },
+    "members_only_count": 0
+  }
+}
