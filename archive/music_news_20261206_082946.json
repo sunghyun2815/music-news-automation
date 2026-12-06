@@ -1,0 +1,432 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-06T08:29:46.412696",
+    "total_news": 50,
+    "last_updated": "2026-12-06T08:29:46.412706",
+    "version": "2.0",
+    "compatible_with": "NewsSection.tsx"
+  },
+  "news": {
+    "all_articles": [],
+    "news": [],
+    "interview": [
+      {
+        "title": "‘SNL’: Watch Don Toliver Perform ‘E85,’ Medley from New Album, ‘Nitrous’",
+        "summary": "‘SNL’: Watch가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/snl-watch-don-toliver-perform-vogue-e85-nitrous-1235670460/",
+        "published_date": "2026-12-06 08:03:47",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Don Toliver Makes ‘Saturday Night Live’ Musical Guest Debut",
+        "summary": "Don Toliver가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/",
+        "published_date": "2026-12-06 07:05:54",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Amanda Seyfried & Don Toliver on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free",
+        "summary": "Amanda의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-amanda-seyfried-don-toliver-live-online-free-1236394251/",
+        "published_date": "2026-12-06 01:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Pope Leo Fans Out to Jennifer Hudson",
+        "summary": "Pope와 관련된 주요 음악 업계 소식이 전해졌다. Pope Leo Fans Out to Jennifer Hudson",
+        "url": "https://consequence.net/2026/12/pope-leo-jennifer-hudson-vatican-concert/",
+        "published_date": "2026-12-06 00:14:16",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
+        "summary": "Jennifer의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/music/music-news/jennifer-hudson-pope-leo-xiv-vatican-concert-1236396287/",
+        "published_date": "2026-12-05 23:08:51",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Inside Drake’s Epic ‘Fortnite’ Concert: Captain X Reveal, Hit-Filled Setlist & More",
+        "summary": "Inside의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
+        "published_date": "2026-12-05 21:34:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
+        "summary": "Taylor와 관련된 주요 음악 업계 소식이 전해졌다. Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator...",
+        "url": "https://www.billboard.com/music/pop/taylor-swift-sabrina-carpenter-julia-roberts-interview-1236396260/",
+        "published_date": "2026-12-05 19:58:42",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
+        "summary": "Ariana가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://www.billboard.com/music/chart-beat/ariana-grande-petal-number-one-pop-airplay-1236396256/",
+        "published_date": "2026-12-05 19:48:49",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Judge Allows Kennedy Center to Begin Two-Year Renovation",
+        "summary": "Judge와 관련된 주요 음악 업계 소식이 전해졌다. Judge Allows Kennedy Center to Begin Two-Year Renovation",
+        "url": "https://www.billboard.com/music/music-news/judge-allows-kennedy-center-two-year-renovation-1236396242/",
+        "published_date": "2026-12-05 17:58:49",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Paul McCartney: “I Don’t See the Point of Worrying” About Death",
+        "summary": "Paul와 관련된 주요 음악 업계 소식이 전해졌다. Paul McCartney: “I Don’t See the Point of Worrying” About De...",
+        "url": "https://consequence.net/2026/12/paul-mccartney-i-dont-see-the-point-of-worrying-about-death/",
+        "published_date": "2026-12-05 17:18:53",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "How to Watch Lil Jon Perform at the Texas vs. Georgia College Football Game Online for Free",
+        "summary": "How와 관련된 주요 음악 업계 소식이 전해졌다. How to Watch Lil Jon Perform at the Texas vs. Georgia Colleg...",
+        "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-lil-jon-perform-texas-vs-georgia-football-free-1236395474/",
+        "published_date": "2026-12-05 17:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "YouTube Demonetizes AI Music",
+        "summary": "YouTube와 관련된 주요 음악 업계 소식이 전해졌다. YouTube Demonetizes AI Music",
+        "url": "https://stereogum.com/2526673/youtube-demonetizes-ai-music/news/",
+        "published_date": "2026-12-05 16:55:13",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Donald Trump Pardons Billie Holiday And Anuel AA",
+        "summary": "Donald와 관련된 주요 음악 업계 소식이 전해졌다. Donald Trump Pardons Billie Holiday And Anuel AA",
+        "url": "https://stereogum.com/2526669/donald-trump-pardons-billie-holiday-and-anuel-aa/news/",
+        "published_date": "2026-12-05 16:34:41",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
+        "summary": "Federal와 관련된 주요 음악 업계 소식이 전해졌다. Federal Judge Allows for Kennedy Center to Begin Two-Year Re...",
+        "url": "https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/",
+        "published_date": "2026-12-05 16:34:33",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Artists Cancel Pioneer Works Shows After Venue Hosts Palantir Holiday Party",
+        "summary": "Artists와 관련된 주요 음악 업계 소식이 전해졌다. Artists Cancel Pioneer Works Shows After Venue Hosts Palanti...",
+        "url": "https://stereogum.com/2526665/artists-cancel-pioneer-works-shows-after-venue-hosts-palantir-holiday-party/news/",
+        "published_date": "2026-12-05 15:47:12",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
+        "summary": "Eladio의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/music/latin/eladio-carrion-raises-196000-puerto-rico-uplifting-moments-1236395438/",
+        "published_date": "2026-12-05 15:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Ronnie Wood calls Rolling Stones’ live hiatus “frustrating” as he hints at more shows",
+        "summary": "Ronnie의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
+        "published_date": "2026-12-05 11:46:22",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perfo...",
+        "url": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854",
+        "published_date": "2026-12-05 10:17:57",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Watch Carly Rae Jepsen play viral ‘Run Away With Me’ mission on ‘GTA 6’",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Carly Rae Jepsen play viral ‘Run Away With Me’ mission...",
+        "url": "https://www.nme.com/news/music/watch-carly-rae-jepsen-play-viral-run-away-with-me-mission-gta-6-3977837",
+        "published_date": "2026-12-05 08:51:10",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
+        "summary": "YouTube is가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+        "published_date": "2026-12-05 08:20:10",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
+        "summary": "Paris와 관련된 주요 음악 업계 소식이 전해졌다. Paris Jackson Wins $1 Million in Legal Fees Amid Battle With...",
+        "url": "https://www.rollingstone.com/music/music-news/paris-jackson-wins-1-million-legal-fees-estate-1235670446/",
+        "published_date": "2026-12-05 07:17:30",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Gracie Abrams Credits Taylor Swift for ‘Surprise Song’ Idea",
+        "summary": "Gracie Abrams가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.billboard.com/music/pop/gracie-abrams-taylor-swift-surprise-song-look-at-my-life-tour-1236396189/",
+        "published_date": "2026-12-05 06:31:14",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "R.E.M.’s Michael Stipe & Peter Buck Play “Swan Swan H” For The First Time In 21 Years",
+        "summary": "R.E.M.’s와 관련된 주요 음악 업계 소식이 전해졌다. R.E.M.’s Michael Stipe & Peter Buck Play “Swan Swan H” For T...",
+        "url": "https://stereogum.com/2526453/r-e-m-s-michael-stipe-peter-buck-play-swan-swan-h-for-the-first-time-in-21-years/news/",
+        "published_date": "2026-12-05 05:21:00",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "YouTube Demonetizes AI-Generated Music",
+        "summary": "YouTube Demonetizes와 관련된 주요 음악 업계 소식이 전해졌다. YouTube Demonetizes AI-Generated Music",
+        "url": "https://consequence.net/2026/12/youtube-demonetizes-ai-generated-music/",
+        "published_date": "2026-12-05 02:49:39",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
+        "summary": "Trump와 관련된 주요 음악 업계 소식이 전해졌다. Trump Pardons Anuel AA for Gun Possession Charge That Landed...",
+        "url": "https://www.rollingstone.com/music/music-news/trump-pardons-anuel-aa-gun-possession-charge-1235670431/",
+        "published_date": "2026-12-05 02:01:19",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Trump Posthumously Pardons Billie Holiday for Drug Conviction Nearly 70 Years After Singer’s Death",
+        "summary": "Trump와 관련된 주요 음악 업계 소식이 전해졌다. Trump Posthumously Pardons Billie Holiday for Drug Convictio...",
+        "url": "https://www.rollingstone.com/music/music-news/trump-pardons-billie-holiday-posthumously-1235670412/",
+        "published_date": "2026-12-04 23:33:51",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Targeting Reggaeton Songs",
+        "summary": "Bad와 관련된 주요 음악 업계 소식이 전해졌다. Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Ta...",
+        "url": "https://www.rollingstone.com/music/music-news/bad-bunny-drake-daddy-yankee-fish-market-reggaeton-ruling-1235670265/",
+        "published_date": "2026-12-04 22:11:35",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
+        "summary": "You Can가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://pitchfork.com/story/you-can-now-watch-an-adrianne-lenker-concert-film-on-youtube/",
+        "published_date": "2026-12-04 21:34:18",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad",
+        "summary": "Johnny와 관련된 주요 음악 업계 소식이 전해졌다. Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Sound...",
+        "url": "https://www.rollingstone.com/music/music-news/johnny-cash-estate-settles-coca-cola-lawsuit-soundalike-ad-1235670299/",
+        "published_date": "2026-12-04 21:08:57",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Osees & Dynasty Handbag – “Loose” (The Stooges Cover)",
+        "summary": "Osees와 관련된 주요 음악 업계 소식이 전해졌다. Osees & Dynasty Handbag – “Loose” (The Stooges Cover)",
+        "url": "https://stereogum.com/2526161/osees-dynasty-handbag-loose-the-stooges-cover/music/",
+        "published_date": "2026-12-04 21:03:46",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Everything But The Girl – “Scala”",
+        "summary": "Everything와 관련된 주요 음악 업계 소식이 전해졌다. Everything But The Girl – “Scala”",
+        "url": "https://stereogum.com/2526236/everything-but-the-girl-scala/music/",
+        "published_date": "2026-12-04 20:42:43",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Carly Rae Jepsen Finally Played Her GTA 6 “Run Away With Me” Scene: Watch",
+        "summary": "Carly와 관련된 주요 음악 업계 소식이 전해졌다. Carly Rae Jepsen Finally Played Her GTA 6 “Run Away With Me”...",
+        "url": "https://consequence.net/2026/12/carly-rae-jepsen-plays-gta-6-scene-run-away-with-me/",
+        "published_date": "2026-12-04 20:32:37",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "femtanyl – “The Wall”",
+        "summary": "femtanyl와 관련된 주요 음악 업계 소식이 전해졌다. femtanyl – “The Wall”",
+        "url": "https://stereogum.com/2526233/femtanyl-the-wall/music/",
+        "published_date": "2026-12-04 20:24:57",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "M. Ward – “Soldier’s Beach”",
+        "summary": "M.와 관련된 주요 음악 업계 소식이 전해졌다. M. Ward – “Soldier’s Beach”",
+        "url": "https://stereogum.com/2526162/m-ward-soldiers-beach/music/",
+        "published_date": "2026-12-04 19:55:42",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Stef Chura, Kate Teague, mui zyu, & More Cover Holiday Songs On Hit The North Pole (Vol. 3) Comp Benefiting Palestine Children’s Relief Fund",
+        "summary": "Stef와 관련된 주요 음악 업계 소식이 전해졌다. Stef Chura, Kate Teague, mui zyu, & More Cover Holiday Songs...",
+        "url": "https://stereogum.com/2526169/stef-chura-kate-teague-mui-zyu-more-cover-holiday-songs-on-hit-the-north-pole-vol-3-comp-benefitting-palestine-childrens-relief-fund/music/",
+        "published_date": "2026-12-04 19:51:58",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "The 5 Best Songs Of The Week",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The 5 Best Songs Of The Week",
+        "url": "https://stereogum.com/2525424/the-5-best-songs-of-the-week-654/lists/the-5-best-songs-of-the-week/",
+        "published_date": "2026-12-04 19:48:08",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Watch Carly Rae Jepsen Attempt to Play GTA VI",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Carly Rae Jepsen Attempt to Play GTA VI",
+        "url": "https://pitchfork.com/story/watch-carly-rae-jepsen-attempt-to-play-gta-vi/",
+        "published_date": "2026-12-04 19:35:02",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Maxo & FearDorian Announce New Mixtape 10 YEARS: Hear “BIG TOOTIE”",
+        "summary": "Maxo와 관련된 주요 음악 업계 소식이 전해졌다. Maxo & FearDorian Announce New Mixtape 10 YEARS: Hear “BIG T...",
+        "url": "https://stereogum.com/2526160/maxo-feardorian-announce-new-mixtape-10-years-hear-big-tootie/music/",
+        "published_date": "2026-12-04 19:19:32",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "fakemink – “What Now ?”",
+        "summary": "fakemink와 관련된 주요 음악 업계 소식이 전해졌다. fakemink – “What Now ?”",
+        "url": "https://stereogum.com/2526047/fakemink-what-now/music/",
+        "published_date": "2026-12-04 19:18:09",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Styrofoam Winos’ Trevor Nikrant Announces New Album Surprise Choir: Hear Three Songs",
+        "summary": "Styrofoam가 새 앨범 발매 소식을 공개했다. 팬들과 업계의 큰 관심을 받고 있다.",
+        "url": "https://stereogum.com/2526059/styrofoam-winos-trevor-nikrant-announces-new-album-surprise-choir-hear-three-songs/music/",
+        "published_date": "2026-12-04 19:12:20",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "DJ Sabrina The Teenage DJ – “Worthy: Your Vicious Omen”",
+        "summary": "DJ와 관련된 주요 음악 업계 소식이 전해졌다. DJ Sabrina The Teenage DJ – “Worthy: Your Vicious Omen”",
+        "url": "https://stereogum.com/2526148/dj-sabrina-the-teenage-dj-worthy-your-vicious-omen/music/",
+        "published_date": "2026-12-04 18:56:48",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Damon Albarn Previews ‘Artificial’ Soundtrack With Two New Songs",
+        "summary": "Damon Albarn가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/damon-albarn-artificial-soundtrack-hear-two-new-songs-1235670128/",
+        "published_date": "2026-12-04 18:52:21",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "What Happened at Pitchfork’s Zine Launch With Tinashe",
+        "summary": "What와 관련된 주요 음악 업계 소식이 전해졌다. What Happened at Pitchfork’s Zine Launch With Tinashe",
+        "url": "https://pitchfork.com/story/what-happened-at-pitchforks-zine-launch-with-tinashe/",
+        "published_date": "2026-12-04 18:42:13",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Christoph Schneider Plays Through 13 Rammstein Songs for Drumeo: Watch",
+        "summary": "Christoph가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://consequence.net/2026/12/rammstein-christoph-schneider-drumeo/",
+        "published_date": "2026-12-04 18:41:52",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Stream On This Week: Some Sex and Revenge, Plus a Jane Austen Double-Header",
+        "summary": "Stream와 관련된 주요 음악 업계 소식이 전해졌다. Stream On This Week: Some Sex and Revenge, Plus a Jane Auste...",
+        "url": "https://consequence.net/2026/12/stream-on-i-want-your-sex-jane-austen/",
+        "published_date": "2026-12-04 18:00:04",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Nyxy Nyx – “So So Long Ago” & “the field where nothing grows”",
+        "summary": "Nyxy와 관련된 주요 음악 업계 소식이 전해졌다. Nyxy Nyx – “So So Long Ago” & “the field where nothing grows...",
+        "url": "https://stereogum.com/2526117/nyxy-nyx-so-so-long-ago-the-field-where-nothing-grows/music/",
+        "published_date": "2026-12-04 17:46:20",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Noel Gallagher’s handwritten Oasis lyric sheets go up for sale",
+        "summary": "Noel와 관련된 주요 음악 업계 소식이 전해졌다. Noel Gallagher’s handwritten Oasis lyric sheets go up for sa...",
+        "url": "https://www.nme.com/news/music/noel-gallaghers-handwritten-oasis-lyric-sheets-go-up-for-sale-3977829",
+        "published_date": "2026-12-04 17:43:07",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Delaney Bailey – “Can You Hear It”",
+        "summary": "Delaney와 관련된 주요 음악 업계 소식이 전해졌다. Delaney Bailey – “Can You Hear It”",
+        "url": "https://stereogum.com/2526099/delaney-bailey-can-you-hear-it/music/",
+        "published_date": "2026-12-04 17:30:13",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, claiming Universal filed it to ‘hobble’ a rival",
+        "summary": "DistroKid와 관련된 주요 음악 업계 소식이 전해졌다. DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, c...",
+        "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
+        "published_date": "2026-12-04 17:29:59",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "AirPods 5 Drop Below $100 in First Major Discount",
+        "summary": "AirPods와 관련된 주요 음악 업계 소식이 전해졌다. AirPods 5 Drop Below $100 in First Major Discount",
+        "url": "https://consequence.net/2026/12/airpods-5-amazon-holiday-deal/",
+        "published_date": "2026-12-04 17:24:21",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      }
+    ],
+    "insight": []
+  },
+  "summary": {
+    "total_count": 50,
+    "by_category": {
+      "interview": 50
+    },
+    "by_source": {
+      "www.stereogum.com": 16,
+      "www.billboard.com": 10,
+      "www.rollingstone.com": 8,
+      "consequenceofsound.net": 7,
+      "www.nme.com": 4,
+      "pitchfork.com": 3,
+      "www.musicbusinessworldwide.com": 2
+    },
+    "members_only_count": 0
+  }
+}
