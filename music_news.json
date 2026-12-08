@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-07T09:22:02.064951",
+    "generated_at": "2026-12-08T11:34:53.243211",
     "total_news": 50,
-    "last_updated": "2026-12-07T09:22:02.064956",
+    "last_updated": "2026-12-08T11:34:53.243219",
     "version": "2.0",
     "compatible_with": "NewsSection.tsx"
   },
@@ -11,404 +11,404 @@
     "news": [],
     "interview": [
       {
-        "title": "Kevin Godley, Singer and Drummer for 10cc, Dead at 81",
-        "summary": "Kevin Godley,와 관련된 주요 음악 업계 소식이 전해졌다. Kevin Godley, Singer and Drummer for 10cc, Dead at 81",
-        "url": "https://www.rollingstone.com/music/music-news/kevin-godley-10cc-obituary-1235670736/",
-        "published_date": "2026-12-07 08:16:21",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
-        "summary": "The Ivors와 관련된 주요 음악 업계 소식이 전해졌다. The Ivors Academy Confirms AI-Generated Music Ineligible for...",
-        "url": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
-        "published_date": "2026-12-07 08:00:00",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music",
-        "summary": "Fans와 관련된 주요 음악 업계 소식이 전해졌다. Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s...",
-        "url": "https://www.billboard.com/music/music-news/lana-del-rey-calico-christmas-best-new-music-poll-results-1236396649/",
-        "published_date": "2026-12-07 03:29:33",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Opry Member, Dies at 91",
-        "summary": "Jeanne Pruett,와 관련된 주요 음악 업계 소식이 전해졌다. Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Op...",
-        "url": "https://www.billboard.com/music/country/jeanne-pruett-death-1236396595/",
-        "published_date": "2026-12-07 02:30:14",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Taylor Swift Reveals the Moment She Knew What ‘I Knew It, I Knew You’ Would Be About",
-        "summary": "Taylor가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
-        "url": "https://www.billboard.com/music/country/taylor-swif-i-knew-it-i-knew-you-song-meaning-toy-story-5-1236396529/",
-        "published_date": "2026-12-07 00:08:39",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Teary-Eyed Miley Cyrus Recalls Final Phone Call With Dolly Parton",
-        "summary": "Teary-Eyed와 관련된 주요 음악 업계 소식이 전해졌다. Teary-Eyed Miley Cyrus Recalls Final Phone Call With Dolly P...",
-        "url": "https://www.billboard.com/music/music-news/miley-cyrus-dolly-parton-final-phone-call-cnn-award-speech-1236396478/",
-        "published_date": "2026-12-06 22:44:21",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Amanda Seyfried Sings ‘Mamma Mia’ and Shares Hopes for Third Film During ‘SNL’ Monologue: Watch",
-        "summary": "Amanda와 관련된 주요 음악 업계 소식이 전해졌다. Amanda Seyfried Sings ‘Mamma Mia’ and Shares Hopes for Third...",
-        "url": "https://www.billboard.com/music/music-news/amanda-seyfried-snl-mamma-mia-3-monologue-1236396438/",
-        "published_date": "2026-12-06 20:43:36",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Billie Holiday and Anuel AA Pardoned by Donald Trump",
-        "summary": "Billie와 관련된 주요 음악 업계 소식이 전해졌다. Billie Holiday and Anuel AA Pardoned by Donald Trump",
-        "url": "https://pitchfork.com/story/billie-holiday-and-anuel-aa-pardoned-by-donald-trump/",
-        "published_date": "2026-12-06 20:29:56",
-        "category": "interview",
-        "source": "pitchfork.com"
-      },
-      {
-        "title": "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
-        "summary": "‘Grand Theft가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
-        "url": "https://www.billboard.com/music/chart-beat/grand-theft-auto-iv-album-second-week-atop-billboard-200-1236396437/",
-        "published_date": "2026-12-06 20:00:02",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet”",
-        "summary": "Ron와 관련된 주요 음악 업계 소식이 전해졌다. Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemera...",
-        "url": "https://consequence.net/2026/12/ron-perlman-male-lead-actors-timothee-chalamet/",
-        "published_date": "2026-12-06 19:47:42",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Ella Langley Opens Up About Mental Health and the One Word That Defines Her Record-Breaking Year",
-        "summary": "Ella와 관련된 주요 음악 업계 소식이 전해졌다. Ella Langley Opens Up About Mental Health and the One Word T...",
-        "url": "https://www.billboard.com/music/country/ella-langley-mental-health-record-breaking-year-interview-1236396390/",
-        "published_date": "2026-12-06 19:07:41",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Jadu Heart – “That’s Life”",
-        "summary": "Jadu와 관련된 주요 음악 업계 소식이 전해졌다. Jadu Heart – “That’s Life”",
-        "url": "https://stereogum.com/2528213/jadu-heart-thats-life/music/",
-        "published_date": "2026-12-06 18:19:47",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
-        "summary": "Godspeed와 관련된 주요 음악 업계 소식이 전해졌다. Godspeed You! Black Emperor, Merzbow to Headline New NYC Fes...",
-        "url": "https://pitchfork.com/story/godspeed-you-black-emperor-merzbow-nyc-festival-maximum-sound/",
-        "published_date": "2026-12-06 18:17:33",
-        "category": "interview",
-        "source": "pitchfork.com"
-      },
-      {
-        "title": "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
-        "summary": "See의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.rollingstone.com/music/music-news/al-jardine-live-first-time-mike-love-died-1235670603/",
-        "published_date": "2026-12-06 18:13:30",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout",
-        "summary": "Drake’s의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368/",
-        "published_date": "2026-12-06 17:33:10",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "AirPods 5 Drop Below $90 in First Major Discount",
-        "summary": "AirPods와 관련된 주요 음악 업계 소식이 전해졌다. AirPods 5 Drop Below $90 in First Major Discount",
-        "url": "https://consequence.net/2026/12/airpods-5-amazon-holiday-deal/",
-        "published_date": "2026-12-06 17:25:21",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Major Holiday AirPods Deals Are Live on Amazon",
-        "summary": "Major의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://consequence.net/2026/12/best-holiday-airpods-deals-2026/",
-        "published_date": "2026-12-06 17:17:20",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Phoebe Bridgers Weighs In On Kalshi Trader Who Made $30K Betting On Her Album Sales",
-        "summary": "Phoebe와 관련된 주요 음악 업계 소식이 전해졌다. Phoebe Bridgers Weighs In On Kalshi Trader Who Made $30K Bet...",
-        "url": "https://stereogum.com/2527913/phoebe-bridgers-weighs-in-on-kalshi-trader-who-made-30k-betting-on-her-album-sales/news/",
-        "published_date": "2026-12-06 17:14:12",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Watch Don Toliver Make His Saturday Night Live Debut",
-        "summary": "Watch의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://pitchfork.com/story/watch-don-toliver-make-his-saturday-night-live-debut/",
-        "published_date": "2026-12-06 16:49:30",
-        "category": "interview",
-        "source": "pitchfork.com"
-      },
-      {
-        "title": "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
-        "summary": "Ashe가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
-        "url": "https://www.billboard.com/music/chart-beat/ashe-stop-the-wedding-number-one-uk-singles-chart-1236396331/",
-        "published_date": "2026-12-06 16:28:32",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013",
-        "summary": "Hear와 관련된 주요 음악 업계 소식이 전해졌다. Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time ...",
-        "url": "https://www.rollingstone.com/music/music-news/bob-dylan-i-dont-believe-you-2013-1235670581/",
-        "published_date": "2026-12-06 15:49:15",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Don Toliver Makes SNL Debut",
-        "summary": "Don의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://stereogum.com/2527818/don-toliver-makes-snl-debut/news/",
-        "published_date": "2026-12-06 14:15:38",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "La Monte Young Dies at 91",
-        "summary": "La와 관련된 주요 음악 업계 소식이 전해졌다. La Monte Young Dies at 91",
-        "url": "https://pitchfork.com/story/la-monte-young-dies-at-91/",
-        "published_date": "2026-12-06 14:15:17",
-        "category": "interview",
-        "source": "pitchfork.com"
-      },
-      {
-        "title": "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
-        "summary": "La와 관련된 주요 음악 업계 소식이 전해졌다. La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 9...",
-        "url": "https://www.rollingstone.com/music/music-news/la-monte-young-dead-obituary-1235500155/",
-        "published_date": "2026-12-06 14:03:06",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore’s ‘Free Palestine Tour’",
-        "summary": "Kneecap,의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.nme.com/news/music/kneecap-janelle-monae-ms-rachel-mark-ruffalo-letter-venues-rejecting-macklemore-palestine-tour-3977910",
-        "published_date": "2026-12-06 11:42:30",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Soulwax release new Christmas jumper in collaboration with Meryll Rogge",
-        "summary": "Soulwax release와 관련된 주요 음악 업계 소식이 전해졌다. Soulwax release new Christmas jumper in collaboration with M...",
-        "url": "https://www.nme.com/news/music/soulwax-release-christmas-jumper-collaboration-meryll-rogge-3977903",
-        "published_date": "2026-12-06 10:28:09",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Watch Don Toliver make ‘Saturday Night Live’ debut with ‘Vogue’, ‘Are You In Love?’ and ‘E85’",
-        "summary": "Watch Don가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
-        "url": "https://www.nme.com/news/music/don-toliver-saturday-night-live-debut-vogue-are-you-in-love-e85-3977899",
-        "published_date": "2026-12-06 09:33:37",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Queens Of The Stone Age’s Josh Homme, Depeche Mode’s Dave Gahan, Afghan Whigs’ Greg Dulli and more for Mark Lanegan tribute concert in Seattle",
-        "summary": "Queens의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.nme.com/news/music/queens-of-the-stone-age-josh-homme-depeche-mode-dave-gahan-afghan-whigs-greg-dulli-mark-lanegan-tribute-concert-3977895",
-        "published_date": "2026-12-06 09:10:35",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "‘SNL’: Watch Don Toliver Perform ‘E85,’ Medley from New Album, ‘Nitrous’",
-        "summary": "‘SNL’: Watch가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
-        "url": "https://www.rollingstone.com/music/music-news/snl-watch-don-toliver-perform-vogue-e85-nitrous-1235670460/",
-        "published_date": "2026-12-06 08:03:47",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Pope Leo Fans Out to Jennifer Hudson",
-        "summary": "Pope와 관련된 주요 음악 업계 소식이 전해졌다. Pope Leo Fans Out to Jennifer Hudson",
-        "url": "https://consequence.net/2026/12/pope-leo-jennifer-hudson-vatican-concert/",
-        "published_date": "2026-12-06 00:14:16",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Paul McCartney: “I Don’t See the Point of Worrying” About Death",
-        "summary": "Paul와 관련된 주요 음악 업계 소식이 전해졌다. Paul McCartney: “I Don’t See the Point of Worrying” About De...",
-        "url": "https://consequence.net/2026/12/paul-mccartney-i-dont-see-the-point-of-worrying-about-death/",
-        "published_date": "2026-12-05 17:18:53",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "YouTube Demonetizes AI Music",
-        "summary": "YouTube와 관련된 주요 음악 업계 소식이 전해졌다. YouTube Demonetizes AI Music",
-        "url": "https://stereogum.com/2526673/youtube-demonetizes-ai-music/news/",
-        "published_date": "2026-12-05 16:55:13",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Donald Trump Pardons Billie Holiday And Anuel AA",
-        "summary": "Donald와 관련된 주요 음악 업계 소식이 전해졌다. Donald Trump Pardons Billie Holiday And Anuel AA",
-        "url": "https://stereogum.com/2526669/donald-trump-pardons-billie-holiday-and-anuel-aa/news/",
-        "published_date": "2026-12-05 16:34:41",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
-        "summary": "Federal와 관련된 주요 음악 업계 소식이 전해졌다. Federal Judge Allows for Kennedy Center to Begin Two-Year Re...",
-        "url": "https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/",
-        "published_date": "2026-12-05 16:34:33",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Artists Cancel Pioneer Works Shows After Venue Hosts Palantir Holiday Party",
-        "summary": "Artists와 관련된 주요 음악 업계 소식이 전해졌다. Artists Cancel Pioneer Works Shows After Venue Hosts Palanti...",
-        "url": "https://stereogum.com/2526665/artists-cancel-pioneer-works-shows-after-venue-hosts-palantir-holiday-party/news/",
-        "published_date": "2026-12-05 15:47:12",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Ronnie Wood calls Rolling Stones’ live hiatus “frustrating” as he hints at more shows",
-        "summary": "Ronnie의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
-        "published_date": "2026-12-05 11:46:22",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years",
-        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perfo...",
-        "url": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854",
-        "published_date": "2026-12-05 10:17:57",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Watch Carly Rae Jepsen play viral ‘Run Away With Me’ mission on ‘GTA 6’",
-        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Carly Rae Jepsen play viral ‘Run Away With Me’ mission...",
-        "url": "https://www.nme.com/news/music/watch-carly-rae-jepsen-play-viral-run-away-with-me-mission-gta-6-3977837",
-        "published_date": "2026-12-05 08:51:10",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
-        "summary": "YouTube is가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
-        "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
-        "published_date": "2026-12-05 08:20:10",
+        "title": "Michael Harrison named President of Asia Touring at AEG Presents as it expands in Japan and Korea",
+        "summary": "Michael의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.musicbusinessworldwide.com/michael-harrison-named-president-of-asia-touring-at-aeg-presents-as-it-expands-in-japan-and-korea/",
+        "published_date": "2026-12-08 11:07:30",
         "category": "interview",
         "source": "www.musicbusinessworldwide.com"
       },
       {
-        "title": "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
-        "summary": "Paris와 관련된 주요 음악 업계 소식이 전해졌다. Paris Jackson Wins $1 Million in Legal Fees Amid Battle With...",
-        "url": "https://www.rollingstone.com/music/music-news/paris-jackson-wins-1-million-legal-fees-estate-1235670446/",
-        "published_date": "2026-12-05 07:17:30",
+        "title": "Jackie Hyde MBE to leave Sony Music after 47 years; Fred Brett promoted to Senior Director of Artist Relations",
+        "summary": "Jackie Hyde와 관련된 주요 음악 업계 소식이 전해졌다. Jackie Hyde MBE to leave Sony Music after 47 years; Fred Bre...",
+        "url": "https://www.musicbusinessworldwide.com/jackie-hyde-mbe-to-leave-sony-music-after-47-years-fred-brett-promoted-to-senior-director-of-artist-relations/",
+        "published_date": "2026-12-08 11:06:04",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "James Blake’s “solution” to streaming problems, Vault, has shut down",
+        "summary": "James Blake’s와 관련된 주요 음악 업계 소식이 전해졌다. James Blake’s “solution” to streaming problems, Vault, has s...",
+        "url": "https://www.nme.com/news/music/james-blakes-solution-to-streaming-problems-vault-has-shut-down-3978067",
+        "published_date": "2026-12-08 11:02:48",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "The Rolling Stones’ Ronnie Wood set for huge Glastonbury 2027 Pyramid Stage performance",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Rolling Stones’ Ronnie Wood set for huge Glastonbury 202...",
+        "url": "https://www.nme.com/news/music/the-rolling-stones-ronnie-wood-for-glastonbury-2027-pyramid-stage-performance-3978057",
+        "published_date": "2026-12-08 10:19:10",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Jennifer Lopez Joins The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup",
+        "summary": "Jennifer와 관련된 주요 음악 업계 소식이 전해졌다. Jennifer Lopez Joins The O2 Arena’s 20th Anniversary Celebra...",
+        "url": "https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/",
+        "published_date": "2026-12-08 09:58:29",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Garbage’s Shirley Manson tells us about her stacked Teenage Cancer Trust 2027 line-up: “I just wanted artists that I really love”",
+        "summary": "Garbage’s와 관련된 주요 음악 업계 소식이 전해졌다. Garbage’s Shirley Manson tells us about her stacked Teenage ...",
+        "url": "https://www.nme.com/news/music/garbage-shirley-manson-teenage-cancer-trust-2027-line-up-interview-new-album-tickets-3978029",
+        "published_date": "2026-12-08 09:00:31",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Finn Wolfhard Announces Debut Australian Tour for 2027",
+        "summary": "Finn Wolfhard가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.billboard.com/music/concerts/finn-wolfhard-australian-tour-2027-dates-1236398488/",
+        "published_date": "2026-12-08 08:02:49",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Mike Love’s Cause of Death Revealed",
+        "summary": "Mike와 관련된 주요 음악 업계 소식이 전해졌다. Mike Love’s Cause of Death Revealed",
+        "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
+        "published_date": "2026-12-08 04:04:00",
         "category": "interview",
         "source": "www.rollingstone.com"
       },
       {
-        "title": "R.E.M.’s Michael Stipe & Peter Buck Play “Swan Swan H” For The First Time In 21 Years",
-        "summary": "R.E.M.’s와 관련된 주요 음악 업계 소식이 전해졌다. R.E.M.’s Michael Stipe & Peter Buck Play “Swan Swan H” For T...",
-        "url": "https://stereogum.com/2526453/r-e-m-s-michael-stipe-peter-buck-play-swan-swan-h-for-the-first-time-in-21-years/news/",
-        "published_date": "2026-12-05 05:21:00",
+        "title": "Mariah Carey Set to Sing National Anthem at 2027 Super Bowl",
+        "summary": "Mariah와 관련된 주요 음악 업계 소식이 전해졌다. Mariah Carey Set to Sing National Anthem at 2027 Super Bowl",
+        "url": "https://www.billboard.com/music/music-news/mariah-carey-super-bowl-2027-national-anthem-lainey-wilson-john-legend-1236398467/",
+        "published_date": "2026-12-08 04:02:19",
         "category": "interview",
-        "source": "www.stereogum.com"
+        "source": "www.billboard.com"
       },
       {
-        "title": "YouTube Demonetizes AI-Generated Music",
-        "summary": "YouTube와 관련된 주요 음악 업계 소식이 전해졌다. YouTube Demonetizes AI-Generated Music",
-        "url": "https://consequence.net/2026/12/youtube-demonetizes-ai-generated-music/",
-        "published_date": "2026-12-05 02:49:39",
+        "title": "Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s",
+        "summary": "Zhang와 관련된 주요 음악 업계 소식이 전해졌다. Zhang Hanrui, Finding His Own Horizon: Billboard China Globa...",
+        "url": "https://www.billboard.com/photos/zhang-hanrui-billboard-china-global-no-1s-1236397685/",
+        "published_date": "2026-12-08 04:00:39",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "All of Hollywood Apparently Passed on Jeffrey Epstein Miniseries",
+        "summary": "All of가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://consequence.net/2026/12/jeffrey-epstein-miniseries-hollywood-passed/",
+        "published_date": "2026-12-08 03:59:20",
         "category": "interview",
         "source": "consequenceofsound.net"
       },
       {
-        "title": "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
-        "summary": "Trump와 관련된 주요 음악 업계 소식이 전해졌다. Trump Pardons Anuel AA for Gun Possession Charge That Landed...",
-        "url": "https://www.rollingstone.com/music/music-news/trump-pardons-anuel-aa-gun-possession-charge-1235670431/",
-        "published_date": "2026-12-05 02:01:19",
+        "title": "Mariah Carey to Sing National Anthem at Super Bowl LXI",
+        "summary": "Mariah와 관련된 주요 음악 업계 소식이 전해졌다. Mariah Carey to Sing National Anthem at Super Bowl LXI",
+        "url": "https://consequence.net/2026/12/mariah-carey-to-sing-national-anthem-at-super-bowl-lxi/",
+        "published_date": "2026-12-08 03:17:09",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Mariah Carey, John Legend, and Lainey Wilson to Perform at Super Bowl LXI Pregame Show",
+        "summary": "Mariah와 관련된 주요 음악 업계 소식이 전해졌다. Mariah Carey, John Legend, and Lainey Wilson to Perform at S...",
+        "url": "https://www.rollingstone.com/music/music-news/mariah-carey-john-legend-lainey-wilson-super-bowl-pregame-show-1235671491/",
+        "published_date": "2026-12-08 03:00:29",
         "category": "interview",
         "source": "www.rollingstone.com"
       },
       {
-        "title": "Trump Posthumously Pardons Billie Holiday for Drug Conviction Nearly 70 Years After Singer’s Death",
-        "summary": "Trump와 관련된 주요 음악 업계 소식이 전해졌다. Trump Posthumously Pardons Billie Holiday for Drug Convictio...",
-        "url": "https://www.rollingstone.com/music/music-news/trump-pardons-billie-holiday-posthumously-1235670412/",
-        "published_date": "2026-12-04 23:33:51",
+        "title": "New Study Finds That More Than Half of Music Fans Have Met a Partner or Best Friend on the Dance Floor",
+        "summary": "New와 관련된 주요 음악 업계 소식이 전해졌다. New Study Finds That More Than Half of Music Fans Have Met a...",
+        "url": "https://www.billboard.com/music/music-news/alphatheta-social-connection-study-best-friend-partner-1236398324/",
+        "published_date": "2026-12-08 02:48:56",
         "category": "interview",
-        "source": "www.rollingstone.com"
+        "source": "www.billboard.com"
       },
       {
-        "title": "Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Targeting Reggaeton Songs",
-        "summary": "Bad와 관련된 주요 음악 업계 소식이 전해졌다. Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Ta...",
-        "url": "https://www.rollingstone.com/music/music-news/bad-bunny-drake-daddy-yankee-fish-market-reggaeton-ruling-1235670265/",
-        "published_date": "2026-12-04 22:11:35",
+        "title": "Stewart Copeland Announces “Police Deranged” 2027 Orchestral Tour",
+        "summary": "Stewart가 새로운 투어 계획을 발표했다. 콘서트 일정이 곧 공개될 예정이다.",
+        "url": "https://consequence.net/2026/12/stewart-copeland-police-deranged-2027-orchestral-tour/",
+        "published_date": "2026-12-08 02:48:03",
         "category": "interview",
-        "source": "www.rollingstone.com"
+        "source": "consequenceofsound.net"
       },
       {
-        "title": "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
-        "summary": "You의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://pitchfork.com/story/you-can-now-watch-an-adrianne-lenker-concert-film-on-youtube/",
-        "published_date": "2026-12-04 21:34:18",
+        "title": "Pink Floyd’s ‘The Dark Side of the Moon’ Hits Historic 1,000 Weeks on Billboard 200 Chart",
+        "summary": "Pink Floyd’s가 음악 차트에서 주목할 만한 성과를 기록했다. 이번 차트 진입은 아티스트의 상업적 성공을 입증한다.",
+        "url": "https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/",
+        "published_date": "2026-12-08 02:02:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
+        "summary": "Sauce와 관련된 주요 음악 업계 소식이 전해졌다. Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper B...",
+        "url": "https://www.billboard.com/pro/sauce-walka-sex-trafficking-case-revealed-fbi-document/",
+        "published_date": "2026-12-08 01:39:09",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’",
+        "summary": "Bruno와 관련된 주요 음악 업계 소식이 전해졌다. Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In An...",
+        "url": "https://www.billboard.com/music/latin/bruno-mars-shows-his-passion-for-wrestling-in-mexico-1236398235/",
+        "published_date": "2026-12-08 00:04:28",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’",
+        "summary": "Cardi의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-tiny-desk-concert-streaming-release-1236398085/",
+        "published_date": "2026-12-07 23:13:37",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Billboard Hot 100 Top 10 Countdown for December 12, 2026 | Billboard News",
+        "summary": "Billboard가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-12th-2026/",
+        "published_date": "2026-12-07 23:12:32",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video",
+        "summary": "FKA의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://pitchfork.com/story/fka-twigs-is-the-best-part-of-don-tolivers-vogue-video/",
+        "published_date": "2026-12-07 23:03:26",
         "category": "interview",
         "source": "pitchfork.com"
       },
       {
-        "title": "Osees & Dynasty Handbag – “Loose” (The Stooges Cover)",
-        "summary": "Osees와 관련된 주요 음악 업계 소식이 전해졌다. Osees & Dynasty Handbag – “Loose” (The Stooges Cover)",
-        "url": "https://stereogum.com/2526161/osees-dynasty-handbag-loose-the-stooges-cover/music/",
-        "published_date": "2026-12-04 21:03:46",
+        "title": "NTS Launches London Festival With Atlas Sound, Still House Plants, More",
+        "summary": "NTS와 관련된 주요 음악 업계 소식이 전해졌다. NTS Launches London Festival With Atlas Sound, Still House P...",
+        "url": "https://pitchfork.com/story/nts-launches-london-festival-with-atlas-sound-still-house-plants-more/",
+        "published_date": "2026-12-07 22:42:37",
         "category": "interview",
-        "source": "www.stereogum.com"
+        "source": "pitchfork.com"
       },
       {
-        "title": "Everything But The Girl – “Scala”",
-        "summary": "Everything와 관련된 주요 음악 업계 소식이 전해졌다. Everything But The Girl – “Scala”",
-        "url": "https://stereogum.com/2526236/everything-but-the-girl-scala/music/",
-        "published_date": "2026-12-04 20:42:43",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Carly Rae Jepsen Finally Played Her GTA 6 “Run Away With Me” Scene: Watch",
-        "summary": "Carly와 관련된 주요 음악 업계 소식이 전해졌다. Carly Rae Jepsen Finally Played Her GTA 6 “Run Away With Me”...",
-        "url": "https://consequence.net/2026/12/carly-rae-jepsen-plays-gta-6-scene-run-away-with-me/",
-        "published_date": "2026-12-04 20:32:37",
+        "title": "The White Lotus’s Final Season Might Feature an “All-Stars” Cast",
+        "summary": "The의 새로운 협업 프로젝트 소식이 공개되었다. 음악 팬들의 기대감이 높아지고 있다.",
+        "url": "https://consequence.net/2026/12/the-white-lotus-final-season-all-stars/",
+        "published_date": "2026-12-07 22:02:02",
         "category": "interview",
         "source": "consequenceofsound.net"
       },
       {
-        "title": "femtanyl – “The Wall”",
-        "summary": "femtanyl와 관련된 주요 음악 업계 소식이 전해졌다. femtanyl – “The Wall”",
-        "url": "https://stereogum.com/2526233/femtanyl-the-wall/music/",
-        "published_date": "2026-12-04 20:24:57",
+        "title": "Music Hall Of Williamsburg Bids Farewell With TV On The Radio",
+        "summary": "Music와 관련된 주요 음악 업계 소식이 전해졌다. Music Hall Of Williamsburg Bids Farewell With TV On The Radi...",
+        "url": "https://stereogum.com/2530072/music-hall-of-williamsburg-bids-farewell-with-tv-on-the-radio/news/",
+        "published_date": "2026-12-07 21:42:38",
         "category": "interview",
         "source": "www.stereogum.com"
+      },
+      {
+        "title": "James T. Russell, Pioneer Behind Compact Disc Technology, Dead at 95",
+        "summary": "James와 관련된 주요 음악 업계 소식이 전해졌다. James T. Russell, Pioneer Behind Compact Disc Technology, De...",
+        "url": "https://consequence.net/2026/12/james-t-russell-compact-disc-pioneer-dead-95/",
+        "published_date": "2026-12-07 21:29:22",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "See the Billy Joel Band Play Their First Concert Without Billy Joel",
+        "summary": "See the가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207/",
+        "published_date": "2026-12-07 21:20:36",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
+        "summary": "Michael와 관련된 주요 음악 업계 소식이 전해졌다. Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million ...",
+        "url": "https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204/",
+        "published_date": "2026-12-07 21:05:04",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "MOD SUN Lives by a Tattoo: “Five Minutes From Now Could Be Your Best Moment”: Podcast",
+        "summary": "MOD SUN가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://consequence.net/2026/12/mod-sun-lives-by-a-tattoo-five-minutes-from-now-could-be-your-best-moment-podcast/",
+        "published_date": "2026-12-07 20:43:19",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Queen’s Brian May: Smartphones Take Joy Away from Playing Guitar Live",
+        "summary": "Queen’s의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/queen-brian-may-smartphones-take-joy-away-playing-guitar-live/",
+        "published_date": "2026-12-07 20:31:54",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "underscores Announces 2027 North American Tour, Including Rescheduled Charli xcx Dates",
+        "summary": "underscores가 새로운 투어 계획을 발표했다. 콘서트 일정이 곧 공개될 예정이다.",
+        "url": "https://consequence.net/2026/12/underscores-2027-north-american-tour-charli-xcx-rescheduled-dates/",
+        "published_date": "2026-12-07 20:24:29",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "James Blake-Affiliated Music Platform Vault Shuts Down",
+        "summary": "James와 관련된 주요 음악 업계 소식이 전해졌다. James Blake-Affiliated Music Platform Vault Shuts Down",
+        "url": "https://stereogum.com/2529997/james-blake-affiliated-music-platform-vault-shuts-down/news/",
+        "published_date": "2026-12-07 20:15:11",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Works for Hosting Palantir Party",
+        "summary": "DJ와 관련된 주요 음악 업계 소식이 전해졌다. DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Wor...",
+        "url": "https://pitchfork.com/story/dj-haram-cleo-reed-kelly-moran-and-more-sign-open-letter-in-wake-of-pioneer-works-palantir-party/",
+        "published_date": "2026-12-07 19:56:20",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Limp Bizkit Bring Out Father Of Fan Who Died At Their Big Day Out Set 25 Years Ago",
+        "summary": "Limp와 관련된 주요 음악 업계 소식이 전해졌다. Limp Bizkit Bring Out Father Of Fan Who Died At Their Big Da...",
+        "url": "https://stereogum.com/2529920/limp-bizkit-bring-out-father-of-fan-who-died-at-their-big-day-out-set-25-years-ago/news/",
+        "published_date": "2026-12-07 19:46:57",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Underscores Reboots Canceled Shows for 2027",
+        "summary": "Underscores와 관련된 주요 음악 업계 소식이 전해졌다. Underscores Reboots Canceled Shows for 2027",
+        "url": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/",
+        "published_date": "2026-12-07 19:29:16",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Mark Lanegan Tribute Concerts in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
+        "summary": "Mark의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/mark-lanegan-seattle-tribute-concerts-josh-homme-dave-gahan/",
+        "published_date": "2026-12-07 19:10:15",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Cleo Reed, Kelly Moran, & More Artists Protest Pioneer Works After Palantir Party",
+        "summary": "Cleo와 관련된 주요 음악 업계 소식이 전해졌다. Cleo Reed, Kelly Moran, & More Artists Protest Pioneer Works...",
+        "url": "https://stereogum.com/2529835/cleo-reed-kelly-moran-more-artists-protest-pioneer-works-after-palantir-party/news/",
+        "published_date": "2026-12-07 18:54:15",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Plot twist: Suno backs YouTube move to demonetize 100% AI music",
+        "summary": "Plot와 관련된 주요 음악 업계 소식이 전해졌다. Plot twist: Suno backs YouTube move to demonetize 100% AI mu...",
+        "url": "https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/",
+        "published_date": "2026-12-07 18:38:10",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Knifeplay – “Joy”",
+        "summary": "Knifeplay와 관련된 주요 음악 업계 소식이 전해졌다. Knifeplay – “Joy”",
+        "url": "https://stereogum.com/2529832/knifeplay-joy/music/",
+        "published_date": "2026-12-07 18:23:54",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Burial, Dub Cameron Winter, Pz’, and More: This Week’s Pitchfork Selects Playlist",
+        "summary": "Burial,와 관련된 주요 음악 업계 소식이 전해졌다. Burial, Dub Cameron Winter, Pz’, and More: This Week’s Pitch...",
+        "url": "https://pitchfork.com/story/burial-dub-cameron-winter-pz-and-more-this-weeks-pitchfork-selects-playlist/",
+        "published_date": "2026-12-07 18:10:30",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Downhaul’s Gordon M. Phillips Shares Surprise New Solo Album Here Lies An Idiot",
+        "summary": "Downhaul’s와 관련된 주요 음악 업계 소식이 전해졌다. Downhaul’s Gordon M. Phillips Shares Surprise New Solo Album...",
+        "url": "https://stereogum.com/2529821/downhauls-gordon-m-phillips-shares-surprise-new-solo-album-here-lies-an-idiot/music/",
+        "published_date": "2026-12-07 18:10:14",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Jack White Adds 2027 Tour Dates",
+        "summary": "Jack의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://pitchfork.com/story/jack-white-adds-2027-tour-dates/",
+        "published_date": "2026-12-07 18:07:42",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Ruby Rose Alleged Sexual Assault Investigation Against Katy Perry Closed: Police",
+        "summary": "Ruby와 관련된 주요 음악 업계 소식이 전해졌다. Ruby Rose Alleged Sexual Assault Investigation Against Katy ...",
+        "url": "https://www.rollingstone.com/music/music-news/ruby-rose-sexual-assault-katy-perry-investigation-closed-1235671001/",
+        "published_date": "2026-12-07 18:07:01",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Jack White Announces 2027 North American Tour Dates",
+        "summary": "Jack가 새로운 투어 계획을 발표했다. 콘서트 일정이 곧 공개될 예정이다.",
+        "url": "https://consequence.net/2026/12/jack-white-2027-north-american-tour-dates/",
+        "published_date": "2026-12-07 18:05:09",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Cúsica Fest Returns to Caracas With Pop, Urban Beats, and a Much-Needed Sense of Togetherness: Recap & Photos",
+        "summary": "Cúsica와 관련된 주요 음악 업계 소식이 전해졌다. Cúsica Fest Returns to Caracas With Pop, Urban Beats, and a ...",
+        "url": "https://consequence.net/2026/12/cusica-fest-returns-returns-caracas-pop/",
+        "published_date": "2026-12-07 18:04:57",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Kanye West Settles Pair of Lawsuits From Donda Academy Staffers Involving Antisemitic Tirades",
+        "summary": "Kanye와 관련된 주요 음악 업계 소식이 전해졌다. Kanye West Settles Pair of Lawsuits From Donda Academy Staff...",
+        "url": "https://www.rollingstone.com/music/music-news/kanye-west-donda-academy-lawsuit-settlement-antisemitic-1235670908/",
+        "published_date": "2026-12-07 18:02:13",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Joyer Announce New EP 400 Miles: Hear “On And On”",
+        "summary": "Joyer와 관련된 주요 음악 업계 소식이 전해졌다. Joyer Announce New EP 400 Miles: Hear “On And On”",
+        "url": "https://stereogum.com/2529818/joyer-announce-new-ep-400-miles-hear-on-and-on/music/",
+        "published_date": "2026-12-07 18:00:02",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "The MBW Podcast: ElevenLabs, Suno, Michael Caine, Spotify’s ‘Marketplace’",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The MBW Podcast: ElevenLabs, Suno, Michael Caine, Spotify’s ...",
+        "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-elevenlabs-suno-michael-caine-spotifys-marketplace/",
+        "published_date": "2026-12-07 17:50:54",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Tsunami’s Jenny Toomey Announces Ghostwork, First New Solo Album In 25 Years",
+        "summary": "Tsunami’s가 새 앨범 발매 소식을 공개했다. 팬들과 업계의 큰 관심을 받고 있다.",
+        "url": "https://stereogum.com/2529736/tsunamis-jenny-toomey-announces-ghostwork-first-new-solo-album-in-25-years/music/",
+        "published_date": "2026-12-07 17:38:48",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Chicago and Styx Announce Summer 2027 US Tour",
+        "summary": "Chicago의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/chicago-styx-summer-2027-us-tour/",
+        "published_date": "2026-12-07 17:31:42",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Victoria Williams on She Rocks Awards, a New Album, and the Birth of Sweet Relief: Podcast",
+        "summary": "Victoria Williams가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://consequence.net/2026/12/victoria-williams-she-rocks-awards-sweet-relief/",
+        "published_date": "2026-12-07 17:23:34",
+        "category": "interview",
+        "source": "consequenceofsound.net"
       }
     ],
     "insight": []
@@ -419,13 +419,13 @@
       "interview": 50
     },
     "by_source": {
-      "www.rollingstone.com": 10,
+      "consequenceofsound.net": 13,
       "www.billboard.com": 10,
-      "www.stereogum.com": 10,
-      "consequenceofsound.net": 7,
-      "www.nme.com": 7,
-      "pitchfork.com": 5,
-      "www.musicbusinessworldwide.com": 1
+      "www.stereogum.com": 8,
+      "www.rollingstone.com": 6,
+      "pitchfork.com": 6,
+      "www.musicbusinessworldwide.com": 4,
+      "www.nme.com": 3
     },
     "members_only_count": 0
   }
