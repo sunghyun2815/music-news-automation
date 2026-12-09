@@ -1,0 +1,432 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-09T12:16:30.470200",
+    "total_news": 50,
+    "last_updated": "2026-12-09T12:16:30.470206",
+    "version": "2.0",
+    "compatible_with": "NewsSection.tsx"
+  },
+  "news": {
+    "all_articles": [],
+    "news": [],
+    "interview": [
+      {
+        "title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
+        "summary": "Barack와 관련된 주요 음악 업계 소식이 전해졌다. Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
+        "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
+        "published_date": "2026-12-09 11:56:24",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Spotify cuts around 400 jobs – approximately 5% of its global workforce",
+        "summary": "Spotify와 관련된 주요 음악 업계 소식이 전해졌다. Spotify cuts around 400 jobs – approximately 5% of its globa...",
+        "url": "https://www.musicbusinessworldwide.com/spotify-cuts-around-400-jobs-approximately-5-of-its-global-workforce/",
+        "published_date": "2026-12-09 11:48:36",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Billie Eilish reflects on fame and a decade in music in 10th annual ‘Time Capsule’ interview: “It’s crazy that this all started when I was literally a child”",
+        "summary": "Billie와 관련된 주요 음악 업계 소식이 전해졌다. Billie Eilish reflects on fame and a decade in music in 10th...",
+        "url": "https://www.nme.com/news/music/billie-eilish-fame-decade-in-music-time-capsule-interview-started-literally-child-3978324",
+        "published_date": "2026-12-09 11:37:52",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "The Thrills on reuniting for first UK shows in 20 years: “We’re living in the past –  I don’t think that’s inherently a problematic thing”",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Thrills on reuniting for first UK shows in 20 years: “We...",
+        "url": "https://www.nme.com/news/music/the-thrills-2027-reunion-tour-dates-new-music-interview-3978291-3978291",
+        "published_date": "2026-12-09 11:29:30",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Australians Searched For a Taylor Swift Song More Than Any Other In 2026",
+        "summary": "Australians와 관련된 주요 음악 업계 소식이 전해졌다. Australians Searched For a Taylor Swift Song More Than Any O...",
+        "url": "https://www.billboard.com/music/music-news/australian-search-taylor-swift-dolly-parton-2026-1236399975/",
+        "published_date": "2026-12-09 11:05:11",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "BTS’ SUGA Teams Up With Loop for Limited-Edition Earplugs: Shop the 3-Mode Design Online",
+        "summary": "BTS’와 관련된 주요 음악 업계 소식이 전해졌다. BTS’ SUGA Teams Up With Loop for Limited-Edition Earplugs: S...",
+        "url": "https://www.billboard.com/culture/product-recommendations/bts-suga-loop-limited-edition-earplugs-2026-shop-online-1236399403/",
+        "published_date": "2026-12-09 11:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Jesse Eisenberg jokes about Taylor Swift showdown at Golden Globes over Best Song: “I think she’s worried”",
+        "summary": "Jesse Eisenberg가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.nme.com/news/film/jesse-eisenberg-taylor-swift-golden-globes-best-song-showdown-3978309",
+        "published_date": "2026-12-09 10:57:47",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Watch Fleetwood Mac reunite in studio in teaser for new documentary ‘The Chain’",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Fleetwood Mac reunite in studio in teaser for new docu...",
+        "url": "https://www.nme.com/news/music/watch-fleetwood-mac-reunite-studio-teaser-documentary-the-chain-3978301",
+        "published_date": "2026-12-09 10:41:25",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Cameron Winter At Carnegie Hall: MUBI announces limited 35mm theatrical release for UK and Ireland",
+        "summary": "Cameron Winter가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들과 업계 관계자들의 주목을 받고 있다.",
+        "url": "https://www.nme.com/news/music/cameron-winter-live-at-carnegie-hall-mubi-limited-35mm-theatrical-release-uk-ireland-3978165",
+        "published_date": "2026-12-09 10:00:48",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "‘9 to 5,’ ‘Aladdin,’ ‘Moulin Rouge!’ & More Films Selected for the National Film Registry: Full List of 2026 Additions",
+        "summary": "‘9와 관련된 주요 음악 업계 소식이 전해졌다. ‘9 to 5,’ ‘Aladdin,’ ‘Moulin Rouge!’ & More Films Selected f...",
+        "url": "https://www.billboard.com/lists/national-film-registry-2026-additions-full-list/",
+        "published_date": "2026-12-09 10:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Backstreet Boys Add 20th Residency Date to The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup",
+        "summary": "Backstreet와 관련된 주요 음악 업계 소식이 전해졌다. Backstreet Boys Add 20th Residency Date to The O2 Arena’s 20...",
+        "url": "https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/",
+        "published_date": "2026-12-09 09:58:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "NewJeans confirm new album is coming in 2027",
+        "summary": "NewJeans와 관련된 주요 음악 업계 소식이 전해졌다. NewJeans confirm new album is coming in 2027",
+        "url": "https://www.nme.com/news/music/newjeans-confirm-new-album-is-coming-in-2027-3978283",
+        "published_date": "2026-12-09 09:40:55",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Vevo is shutting down in 2027",
+        "summary": "Vevo와 관련된 주요 음악 업계 소식이 전해졌다. Vevo is shutting down in 2027",
+        "url": "https://www.nme.com/news/music/vevo-is-shutting-down-in-2027-3978279",
+        "published_date": "2026-12-09 08:52:00",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Victoria Mary Clarke on the legacy of Shane MacGowan: “When someone you love dies, you kind of want the whole world to notice”",
+        "summary": "Victoria와 관련된 주요 음악 업계 소식이 전해졌다. Victoria Mary Clarke on the legacy of Shane MacGowan: “When ...",
+        "url": "https://www.nme.com/news/music/shane-macgowan-victoria-mary-clarke-interview-the-pogues-tribute-album-legacy-biopic-3977913",
+        "published_date": "2026-12-09 08:00:55",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Phoebe Bridgers says Cameron Winter is “Jesus Christ on Earth” and hits back at industry plant allegations",
+        "summary": "Phoebe와 관련된 주요 음악 업계 소식이 전해졌다. Phoebe Bridgers says Cameron Winter is “Jesus Christ on Eart...",
+        "url": "https://www.nme.com/news/music/phoebe-bridgers-cameron-winter-jesus-christ-on-earth-industry-plant-allegations-3978155",
+        "published_date": "2026-12-09 07:40:41",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "The Tullamarines Sign Global Deal With Dew Process",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Tullamarines Sign Global Deal With Dew Process",
+        "url": "https://www.billboard.com/pro/the-tullamarines-sign-global-deal-dew-process/",
+        "published_date": "2026-12-09 07:36:02",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Michael Harrison Appointed President of Asia Touring For AEG Presents",
+        "summary": "Michael의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/pro/michael-harrison-president-asia-touring-aeg-presents/",
+        "published_date": "2026-12-09 05:30:59",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Barack Obama Shares 2026 Playlist Featuring Bruce Springsteen, Olivia Dean & More",
+        "summary": "Barack의 새로운 협업 프로젝트 소식이 공개되었다. 음악 팬들의 기대감이 높아지고 있다.",
+        "url": "https://www.billboard.com/music/music-news/barack-obama-2026-playlist-bruce-springsteen-olivia-dean-1236399683/",
+        "published_date": "2026-12-09 04:33:41",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Chris Brown and Housekeeper Mauled in Dog Attack Settle After $9.5 Million Judgement",
+        "summary": "Chris와 관련된 주요 음악 업계 소식이 전해졌다. Chris Brown and Housekeeper Mauled in Dog Attack Settle Afte...",
+        "url": "https://www.rollingstone.com/music/music-news/chris-brown-housekeeper-dog-attack-settlement-1235672637/",
+        "published_date": "2026-12-09 04:06:01",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Warner Music Group acquires recorded music and publishing catalogs of Swedish rapper Ant Wan",
+        "summary": "Warner와 관련된 주요 음악 업계 소식이 전해졌다. Warner Music Group acquires recorded music and publishing ca...",
+        "url": "https://www.musicbusinessworldwide.com/warner-music-group-acquires-recorded-music-and-publishing-catalogs-of-swedish-rapper-ant-wan/",
+        "published_date": "2026-12-09 04:01:10",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Harry Styles’ Stadium Tour of Australia Sparks Surges on ARIA Charts",
+        "summary": "Harry Styles’가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.billboard.com/music/chart-beat/harry-styles-stadium-tour-australia-surges-aria-charts-1236399652/",
+        "published_date": "2026-12-09 03:58:52",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year",
+        "summary": "Obama의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.rollingstone.com/music/music-news/obama-2026-favorite-music-beyonce-don-toliver-springsteen-1235672617/",
+        "published_date": "2026-12-09 03:22:04",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Bad Bunny Rips Trump Administration For Turning Government “Into a Fucking Comedy Show”",
+        "summary": "Bad와 관련된 주요 음악 업계 소식이 전해졌다. Bad Bunny Rips Trump Administration For Turning Government “...",
+        "url": "https://consequence.net/2026/12/bad-bunny-rips-trump-administration/",
+        "published_date": "2026-12-09 02:43:03",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Sir Lucian Grainge’s message for DSPs: Premium music is worth more than ‘325 million other pieces of stuff’",
+        "summary": "Sir와 관련된 주요 음악 업계 소식이 전해졌다. Sir Lucian Grainge’s message for DSPs: Premium music is wort...",
+        "url": "https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/",
+        "published_date": "2026-12-09 02:14:36",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Kylie Cantrall Takes You Inside A Day in the Life of Performing at Jingle Ball | Billboard",
+        "summary": "Kylie와 관련된 주요 음악 업계 소식이 전해졌다. Kylie Cantrall Takes You Inside A Day in the Life of Perform...",
+        "url": "https://www.billboard.com/video/kylie-cantrall-day-in-the-life-jingle-ball-fort-worth-texas/",
+        "published_date": "2026-12-09 02:12:51",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "A$AP Rocky Earns First Diamond Single for ‘F**kin’ Problems’ With Drake, 2 Chainz & Kendrick Lamar",
+        "summary": "A$AP와 관련된 주요 음악 업계 소식이 전해졌다. A$AP Rocky Earns First Diamond Single for ‘F**kin’ Problems’...",
+        "url": "https://www.billboard.com/music/rb-hip-hop/asap-rocky-fkin-problems-diamond-drake-2-chainz-kendrick-1236399489/",
+        "published_date": "2026-12-09 02:02:28",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "NewJeans to Return as a Duo With a New Album in 2027",
+        "summary": "NewJeans와 관련된 주요 음악 업계 소식이 전해졌다. NewJeans to Return as a Duo With a New Album in 2027",
+        "url": "https://www.rollingstone.com/music/music-news/newjeans-duo-new-album-2027-1235672456/",
+        "published_date": "2026-12-08 23:03:15",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Watch Jim James Get Intimate at Tiny New York Show",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Jim James Get Intimate at Tiny New York Show",
+        "url": "https://www.rollingstone.com/music/music-news/jim-james-dave-eggers-soho-sessions-1235671144/",
+        "published_date": "2026-12-08 21:52:32",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Madness Announce 2027 North American Tour",
+        "summary": "Madness의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/madness-2027-north-american-tour/",
+        "published_date": "2026-12-08 21:25:17",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Best Holiday Headphone Deals on Sony, Bose, and Beats",
+        "summary": "Best와 관련된 주요 음악 업계 소식이 전해졌다. Best Holiday Headphone Deals on Sony, Bose, and Beats",
+        "url": "https://consequence.net/2026/12/best-holiday-headphone-deals-2026/",
+        "published_date": "2026-12-08 21:24:42",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+        "summary": "Vevo와 관련된 주요 음악 업계 소식이 전해졌다. Vevo Is Ending Operations, but the Music Videos Will Remain",
+        "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+        "published_date": "2026-12-08 21:16:22",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "The HU and Apocalyptica Announce Spring 2027 North American Tour",
+        "summary": "The의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/the-hu-apocalyptica-spring-2027-north-american-tour/",
+        "published_date": "2026-12-08 21:04:24",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Should “Weird Al” Be In The Rock & Roll Hall Of Fame?",
+        "summary": "Should와 관련된 주요 음악 업계 소식이 전해졌다. Should “Weird Al” Be In The Rock & Roll Hall Of Fame?",
+        "url": "https://stereogum.com/2531750/should-weird-al-be-in-the-rock-roll-hall-of-fame/interviews/",
+        "published_date": "2026-12-08 20:30:43",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Phish’s Page McConnell Announces New Solo Album Dirty Keys Feat. Iggy Pop On Two Tracks",
+        "summary": "Phish’s가 새 앨범 발매 소식을 공개했다. 팬들과 업계의 큰 관심을 받고 있다.",
+        "url": "https://stereogum.com/2531741/phishs-page-mcconnell-announces-new-solo-album-dirty-keys-feat-iggy-pop-on-two-tracks/music/",
+        "published_date": "2026-12-08 20:14:44",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Live Nation Announces Lawn Pass for 2027 Concert Season",
+        "summary": "Live가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://consequence.net/2026/12/live-nation-lawn-pass-2027/",
+        "published_date": "2026-12-08 20:05:28",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Sick Of It All Reveal Vocalist For First Show Since Lou Koller’s Death",
+        "summary": "Sick와 관련된 주요 음악 업계 소식이 전해졌다. Sick Of It All Reveal Vocalist For First Show Since Lou Koll...",
+        "url": "https://stereogum.com/2531726/sick-of-it-all-reveal-vocalist-for-first-show-since-lou-kollers-death/news/",
+        "published_date": "2026-12-08 20:00:08",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Vevo Is Shutting Down After 17 Years",
+        "summary": "Vevo와 관련된 주요 음악 업계 소식이 전해졌다. Vevo Is Shutting Down After 17 Years",
+        "url": "https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/",
+        "published_date": "2026-12-08 19:47:39",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Tom Morello Responds to Ridicule Over “I Am Not Yours to Command” Video",
+        "summary": "Tom와 관련된 주요 음악 업계 소식이 전해졌다. Tom Morello Responds to Ridicule Over “I Am Not Yours to Com...",
+        "url": "https://consequence.net/2026/12/tom-morello-responds-ridicule-i-am-not-yours-to-command-video/",
+        "published_date": "2026-12-08 19:37:32",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Tom Morello Responds To Mockery Of His New Piano Ballad, Fedora",
+        "summary": "Tom와 관련된 주요 음악 업계 소식이 전해졌다. Tom Morello Responds To Mockery Of His New Piano Ballad, Fed...",
+        "url": "https://stereogum.com/2531590/tom-morello-responds-to-mockery-of-his-new-piano-ballad-fedora/news/",
+        "published_date": "2026-12-08 19:14:14",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Beck’s ‘Ride Lonesome’ Tour Will Ramble On in 2027",
+        "summary": "Beck’s ‘Ride가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/beck-2027-tour-dates-ride-lonesome-1235672220/",
+        "published_date": "2026-12-08 19:02:10",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Social Distortion Announce Spring 2027 US Tour Dates",
+        "summary": "Social의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/social-distortion-spring-2027-us-tour-dates/",
+        "published_date": "2026-12-08 18:48:38",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Carly Rae Jepsen’s “Run Away With Me” Finally Charts After GTA VI Bump",
+        "summary": "Carly가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://stereogum.com/2531496/carly-rae-jepsens-run-away-with-me-finally-charts-after-gta-vi-bump/news/",
+        "published_date": "2026-12-08 18:45:01",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Music Video Company Vevo Shutting Down in 2027",
+        "summary": "Music와 관련된 주요 음악 업계 소식이 전해졌다. Music Video Company Vevo Shutting Down in 2027",
+        "url": "https://consequence.net/2026/12/vevo-shutting-down-2027/",
+        "published_date": "2026-12-08 18:39:27",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Album Of The Week: Roc Marciano Mount Marci II",
+        "summary": "Album와 관련된 주요 음악 업계 소식이 전해졌다. Album Of The Week: Roc Marciano Mount Marci II",
+        "url": "https://stereogum.com/2530073/album-of-the-week-roc-marciano-mount-marci-ii/reviews/album-of-the-week/",
+        "published_date": "2026-12-08 18:14:27",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Christine & The Queens airs new material at intimate London return",
+        "summary": "Christine &와 관련된 주요 음악 업계 소식이 전해졌다. Christine & The Queens airs new material at intimate London ...",
+        "url": "https://www.nme.com/news/music/christine-the-queens-airs-new-material-at-intimate-london-return-3978126",
+        "published_date": "2026-12-08 17:44:17",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Dropout Improv Announce 2027 Tour",
+        "summary": "Dropout의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/dropout-improv-2027-tour/",
+        "published_date": "2026-12-08 17:26:52",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut After GTA 6 Needle Drop",
+        "summary": "Carly와 관련된 주요 음악 업계 소식이 전해졌다. Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut Af...",
+        "url": "https://consequence.net/2026/12/carly-rae-jepsen-run-away-with-me-hot-100-gta-6/",
+        "published_date": "2026-12-08 17:22:58",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Asobi Seksu Announce 20th Anniversary Edition of Citrus",
+        "summary": "Asobi와 관련된 주요 음악 업계 소식이 전해졌다. Asobi Seksu Announce 20th Anniversary Edition of Citrus",
+        "url": "https://pitchfork.com/story/asobi-seksu-announces-20th-anniversary-edition-of-citrus/",
+        "published_date": "2026-12-08 17:18:06",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Phoebe Bridgers Says Geese’s Cameron Winter Is Like ‘Jesus Christ’ to ‘Save Us All From Bad Art’",
+        "summary": "Phoebe Bridgers와 관련된 주요 음악 업계 소식이 전해졌다. Phoebe Bridgers Says Geese’s Cameron Winter Is Like ‘Jesus C...",
+        "url": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-cameron-winter-bo-burnham-interview-1235672001/",
+        "published_date": "2026-12-08 17:11:27",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Bad Bunny Calls White House a ‘F-cking Comedy Show’ for Using His Music on Social Media",
+        "summary": "Bad와 관련된 주요 음악 업계 소식이 전해졌다. Bad Bunny Calls White House a ‘F-cking Comedy Show’ for Usin...",
+        "url": "https://www.rollingstone.com/music/music-news/bad-bunny-trump-white-house-music-social-media-video-1235671752/",
+        "published_date": "2026-12-08 17:08:51",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      }
+    ],
+    "insight": []
+  },
+  "summary": {
+    "total_count": 50,
+    "by_category": {
+      "interview": 50
+    },
+    "by_source": {
+      "www.nme.com": 10,
+      "www.billboard.com": 10,
+      "consequenceofsound.net": 10,
+      "www.rollingstone.com": 8,
+      "www.stereogum.com": 6,
+      "pitchfork.com": 3,
+      "www.musicbusinessworldwide.com": 3
+    },
+    "members_only_count": 0
+  }
+}
