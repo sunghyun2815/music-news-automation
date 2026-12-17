@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T12:01:29.484068",
+    "generated_at": "2026-12-17T06:51:06.157529",
     "total_news": 50,
-    "last_updated": "2026-12-16T12:01:29.484078",
+    "last_updated": "2026-12-17T06:51:06.157536",
     "version": "2.0",
     "compatible_with": "NewsSection.tsx"
   },
@@ -11,138 +11,50 @@
     "news": [],
     "interview": [
       {
-        "title": "Supernatural, the VR fitness app spun out of Meta, partners with Tuned Global to power the music behind its workouts",
-        "summary": "Supernatural, the와 관련된 주요 음악 업계 소식이 전해졌다. Supernatural, the VR fitness app spun out of Meta, partners ...",
-        "url": "https://www.musicbusinessworldwide.com/supernatural-the-vr-fitness-app-spun-out-of-meta-partners-with-tuned-global-to-power-the-music-behind-its-workouts/",
-        "published_date": "2026-12-16 11:50:10",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
-      },
-      {
-        "title": "Slipknot officially embrace ‘Samples’ nickname for Craig Jones replacement member",
-        "summary": "Slipknot와 관련된 주요 음악 업계 소식이 전해졌다. Slipknot officially embrace ‘Samples’ nickname for Craig Jon...",
-        "url": "https://www.nme.com/news/music/slipknot-embrace-samples-nickname-for-craig-jones-replacement-member-3979071",
-        "published_date": "2026-12-16 11:47:40",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Suno rolls out v6.1 AI music models after users complain of ‘muffled audio’",
-        "summary": "Suno rolls와 관련된 주요 음악 업계 소식이 전해졌다. Suno rolls out v6.1 AI music models after users complain of ...",
-        "url": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
-        "published_date": "2026-12-16 11:43:08",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
-      },
-      {
-        "title": "Live Nation to build 20,000-capacity arena in South Korea’s K-Culture Valley, with 2032 opening target",
-        "summary": "Live의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.musicbusinessworldwide.com/live-nation-to-build-20000-capacity-arena-in-south-koreas-k-culture-valley-with-2032-opening-target/",
-        "published_date": "2026-12-16 11:32:51",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
-      },
-      {
-        "title": "Apple Music launches Selfie Sing, letting subscribers record and share karaoke videos",
-        "summary": "Apple Music와 관련된 주요 음악 업계 소식이 전해졌다. Apple Music launches Selfie Sing, letting subscribers record...",
-        "url": "https://www.musicbusinessworldwide.com/apple-music-launches-selfie-sing-letting-subscribers-record-and-share-karaoke-videos/",
-        "published_date": "2026-12-16 11:20:58",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
-      },
-      {
-        "title": "Live Nation’s mid-sized venue push reaches Chile with 4,800-capacity Bci Music Hall",
-        "summary": "Live의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.musicbusinessworldwide.com/live-nations-mid-sized-venue-push-reaches-chile-with-4800-capacity-bci-music-hall/",
-        "published_date": "2026-12-16 11:14:10",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
-      },
-      {
-        "title": "Phoebe Bridgers Drops Dozens of Lost Weekend Demos",
-        "summary": "Phoebe가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
-        "url": "https://pitchfork.com/story/phoebe-bridgers-drops-dozens-of-lost-weekend-demos/",
-        "published_date": "2026-12-16 10:56:13",
-        "category": "interview",
-        "source": "pitchfork.com"
-      },
-      {
-        "title": "Glastonbury 2027 to contribute £1 ticket levy to LIVE Trust, supporting grassroots venues and artists",
-        "summary": "Glastonbury의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.nme.com/news/music/glastonbury-2027-contributes-ticket-levy-live-trust-supporting-grassroots-venues-artists-3979061",
-        "published_date": "2026-12-16 10:37:49",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "TV licence fee to be scrapped in favour of every UK household paying £150 to fund BBC",
-        "summary": "TV와 관련된 주요 음악 업계 소식이 전해졌다. TV licence fee to be scrapped in favour of every UK househol...",
-        "url": "https://www.nme.com/news/tv/tv-licence-fee-reform-universal-tax-bbc-fund-andy-burnham-proposal-3979055",
-        "published_date": "2026-12-16 10:13:21",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Phoebe Bridgers officially releases ‘Lost Demos’",
-        "summary": "Phoebe가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
-        "url": "https://www.nme.com/news/music/phoebe-bridgers-officially-releases-lost-demos-3979051",
-        "published_date": "2026-12-16 09:36:36",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "How festival and tour leaks are splitting opinion: good for fans or unfair to artists and promoters?",
-        "summary": "How festival가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
-        "url": "https://www.nme.com/news/music/fesitval-gig-line-up-leaks-gavin-leigh-davis-artist-industry-reaction-3978827",
-        "published_date": "2026-12-16 08:00:32",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’",
-        "summary": "Phoebe Bridgers와 관련된 주요 음악 업계 소식이 전해졌다. Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’",
-        "url": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-releases-lost-demos-album-1235676880/",
-        "published_date": "2026-12-16 06:08:32",
+        "title": "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’",
+        "summary": "Justin와 관련된 주요 음악 업계 소식이 전해졌다. Justin Trudeau Opens Up About Katy Perry and Dating Later in...",
+        "url": "https://www.rollingstone.com/music/music-news/justin-trudeau-katy-perry-dating-1235677915/",
+        "published_date": "2026-12-17 06:39:24",
         "category": "interview",
         "source": "www.rollingstone.com"
       },
       {
-        "title": "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
-        "summary": "Sara Bareilles가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
-        "url": "https://www.rollingstone.com/music/music-news/sara-bareilles-donates-1-million-tour-mental-health-orgs-1235676865/",
-        "published_date": "2026-12-16 04:46:33",
+        "title": "The Temper Trap Blasts Australia’s Prime Minister For ‘Tone Deaf’ Use of Song",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Temper Trap Blasts Australia’s Prime Minister For ‘Tone ...",
+        "url": "https://www.billboard.com/music/music-news/the-temper-trap-blasts-australia-leader-tone-deaf-use-song-1236408847/",
+        "published_date": "2026-12-17 06:11:19",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Lil Wayne and Bruno Mars’ ‘Mirror’ Cracks 1B Views on YouTube",
+        "summary": "Lil와 관련된 주요 음악 업계 소식이 전해졌다. Lil Wayne and Bruno Mars’ ‘Mirror’ Cracks 1B Views on YouTub...",
+        "url": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-bruno-mars-mirror-1b-views-youtube-1236408837/",
+        "published_date": "2026-12-17 04:53:13",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Jennie’s New Documentary Takes Fans Behind the Scenes of Her 2026 Festival Run",
+        "summary": "Jennie’s와 관련된 주요 음악 업계 소식이 전해졌다. Jennie’s New Documentary Takes Fans Behind the Scenes of Her...",
+        "url": "https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/",
+        "published_date": "2026-12-17 04:02:15",
         "category": "interview",
         "source": "www.rollingstone.com"
       },
       {
-        "title": "Superdrag Parts Ways With Founding Drummer Don Coffey Jr.: ‘It’s Not Something Any of Us Wanted’",
-        "summary": "Superdrag와 관련된 주요 음악 업계 소식이 전해졌다. Superdrag Parts Ways With Founding Drummer Don Coffey Jr.: ‘...",
-        "url": "https://www.billboard.com/music/rock/superdrag-drummer-don-coffey-jr-exit-1236407683/",
-        "published_date": "2026-12-16 02:41:25",
+        "title": "Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’",
+        "summary": "Prince’s와 관련된 주요 음악 업계 소식이 전해졌다. Prince’s Sisters Again Ask Judge to Remove Estate Managers, ...",
+        "url": "https://www.billboard.com/pro/prince-estate-lawsuit-sisters-ask-judge-remove-managers/",
+        "published_date": "2026-12-17 01:55:09",
         "category": "interview",
         "source": "www.billboard.com"
       },
       {
-        "title": "OFFICIAL HIGE DANDISM Talk Creative Process of Pokémon 30th Collab ‘Evergreen,’ Depicting Growth and ‘Updating the Present’",
-        "summary": "OFFICIAL와 관련된 주요 음악 업계 소식이 전해졌다. OFFICIAL HIGE DANDISM Talk Creative Process of Pokémon 30th ...",
-        "url": "https://www.billboard.com/music/music-news/official-hige-dandism-interview-pokemon-30th-evergreen-1236407710/",
-        "published_date": "2026-12-16 01:39:48",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Fuerza Regida ‘Pisteando Con la Regida, Vol. 4’ Debuts at No. 1 on Top Regional Mexican Albums",
-        "summary": "Fuerza Regida가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
-        "url": "https://www.billboard.com/music/chart-beat/fuerza-regida-pisteando-vol-4-top-regional-mexican-albums-1236407681/",
-        "published_date": "2026-12-16 01:27:59",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Nathan Leftenant, Founding Member of Cameo, Dies at 73",
-        "summary": "Nathan와 관련된 주요 음악 업계 소식이 전해졌다. Nathan Leftenant, Founding Member of Cameo, Dies at 73",
-        "url": "https://www.billboard.com/music/music-news/nathan-leftenant-dead-cameo-1236407624/",
-        "published_date": "2026-12-16 01:24:07",
+        "title": "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
+        "summary": "Music와 관련된 주요 음악 업계 소식이 전해졌다. Music Sustainability Summit 2027 Initial Program Revealed: E...",
+        "url": "https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/",
+        "published_date": "2026-12-17 01:11:59",
         "category": "interview",
         "source": "www.billboard.com"
       },
@@ -150,265 +62,353 @@
         "title": "Billboard’s Music Industry Events Calendar",
         "summary": "Billboard’s와 관련된 주요 음악 업계 소식이 전해졌다. Billboard’s Music Industry Events Calendar",
         "url": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-        "published_date": "2026-12-16 01:11:00",
+        "published_date": "2026-12-17 00:41:00",
         "category": "interview",
         "source": "www.billboard.com"
       },
       {
-        "title": "These Bestselling Meta Glasses (Plus ‘Oprah’s Favorite’) Are Up to 25% Off & Ship Before Christmas: Shop Online",
-        "summary": "These와 관련된 주요 음악 업계 소식이 전해졌다. These Bestselling Meta Glasses (Plus ‘Oprah’s Favorite’) Are...",
-        "url": "https://www.billboard.com/culture/product-recommendations/meta-glasses-discounts-last-minute-christmas-gifts-shop-1236406975/",
-        "published_date": "2026-12-16 01:03:18",
+        "title": "hrtz.wav Is Billboard’s K-Pop Up & Comer of the Month for December: Exclusive Photos",
+        "summary": "hrtz.wav Is와 관련된 주요 음악 업계 소식이 전해졌다. hrtz.wav Is Billboard’s K-Pop Up & Comer of the Month for De...",
+        "url": "https://www.billboard.com/photos/hrtz-wav-k-pop-up-and-comer-december-photos-1236406071/",
+        "published_date": "2026-12-17 00:00:55",
         "category": "interview",
         "source": "www.billboard.com"
       },
       {
-        "title": "‘The Voice’ Winner Joe Henley & Coach Riley Green Share Their Future Plans — Plus Why Green Had to Give Him a ‘Kick in the Butt’",
-        "summary": "‘The와 관련된 주요 음악 업계 소식이 전해졌다. ‘The Voice’ Winner Joe Henley & Coach Riley Green Share Thei...",
-        "url": "https://www.billboard.com/music/country/voice-winner-joe-henley-interview-coach-riley-green-1236407651/",
-        "published_date": "2026-12-16 00:42:15",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Here’s How to Get a Free Device, Thanks to Metro by T-Mobile",
-        "summary": "Here’s와 관련된 주요 음악 업계 소식이 전해졌다. Here’s How to Get a Free Device, Thanks to Metro by T-Mobile",
-        "url": "https://www.billboard.com/culture/product-recommendations/metro-by-t-mobile-free-device-deals-online-1236400128/",
-        "published_date": "2026-12-15 23:30:00",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Signed: Ellie Goulding Jumps to New Label After 17 Years; Lindsey Buckingham Is Secretly Canadian",
-        "summary": "Signed:와 관련된 주요 음악 업계 소식이 전해졌다. Signed: Ellie Goulding Jumps to New Label After 17 Years; Li...",
-        "url": "https://www.billboard.com/lists/ellie-goulding-new-record-label-music-artist-signings/",
-        "published_date": "2026-12-15 23:28:25",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era",
-        "summary": "Justin와 관련된 주요 음악 업계 소식이 전해졌다. Justin Timberlake Documentary Reignites Three of the Biggest...",
-        "url": "https://www.billboard.com/media/podcasts/justin-timberlake-docuseries-reaction-pop-shop-podcast-1236406710/",
-        "published_date": "2026-12-15 23:15:24",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Avengers: Doomsday Is an Epic Bummer: Review",
-        "summary": "Avengers:와 관련된 주요 음악 업계 소식이 전해졌다. Avengers: Doomsday Is an Epic Bummer: Review",
-        "url": "https://consequence.net/2026/12/avengers-doomsday-review-marvel/",
-        "published_date": "2026-12-15 23:00:46",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
-        "summary": "Justin와 관련된 주요 음악 업계 소식이 전해졌다. Justin Timberlake Says Britney Spears’ Abortion Was a Decisi...",
-        "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-1235676394/",
-        "published_date": "2026-12-15 21:24:23",
+        "title": "50 Cent Sued by Floyd Mayweather Jr. for ‘Maliciously’ Posting Boxer’s Passport on Instagram",
+        "summary": "50와 관련된 주요 음악 업계 소식이 전해졌다. 50 Cent Sued by Floyd Mayweather Jr. for ‘Maliciously’ Posti...",
+        "url": "https://www.rollingstone.com/music/music-news/50-cent-floyd-mayweather-jr-passport-irs-trolling-lawsuit-1235677573/",
+        "published_date": "2026-12-16 23:38:33",
         "category": "interview",
         "source": "www.rollingstone.com"
       },
       {
-        "title": "CMAT Makes Hot 100 Debut Thanks To Elton John’s “Step Into Christmas” Remake",
-        "summary": "CMAT와 관련된 주요 음악 업계 소식이 전해졌다. CMAT Makes Hot 100 Debut Thanks To Elton John’s “Step Into C...",
-        "url": "https://stereogum.com/2541648/cmat-makes-hot-100-debut-thanks-to-elton-johns-step-into-christmas-remake/music/",
-        "published_date": "2026-12-15 21:21:26",
+        "title": "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
+        "summary": "Pretty와 관련된 주요 음악 업계 소식이 전해졌다. Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Li...",
+        "url": "https://www.billboard.com/music/music-news/ultra-2027-phase-two-lineup-pretty-lights-2manydjs-romy-1236408610/",
+        "published_date": "2026-12-16 23:34:13",
         "category": "interview",
-        "source": "www.stereogum.com"
+        "source": "www.billboard.com"
       },
       {
-        "title": "Charli XCX Shortlisted for 2027 Oscars",
-        "summary": "Charli와 관련된 주요 음악 업계 소식이 전해졌다. Charli XCX Shortlisted for 2027 Oscars",
-        "url": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
-        "published_date": "2026-12-15 21:12:08",
+        "title": "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
+        "summary": "Jeezy와 관련된 주요 음악 업계 소식이 전해졌다. Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release D...",
+        "url": "https://www.billboard.com/music/rb-hip-hop/jeezy-metro-boomin-abominable-mixtape-date-track-list-1236408160/",
+        "published_date": "2026-12-16 23:32:43",
         "category": "interview",
-        "source": "pitchfork.com"
+        "source": "www.billboard.com"
       },
       {
-        "title": "Sonesta International Hotels and ‘Rolling Stone’ Bring Musicians on Musicians to San Juan with Álvaro Díaz and Melodie",
-        "summary": "Sonesta와 관련된 주요 음악 업계 소식이 전해졌다. Sonesta International Hotels and ‘Rolling Stone’ Bring Music...",
-        "url": "https://www.rollingstone.com/music/music-news/sonesta-international-hotels-alvaro-diaz-melodie-1235667106/",
-        "published_date": "2026-12-15 20:54:34",
+        "title": "Meek Mill Producer Jahlil Beats Sued for Taking New Roc Nation Advance After Catalog Sale",
+        "summary": "Meek와 관련된 주요 음악 업계 소식이 전해졌다. Meek Mill Producer Jahlil Beats Sued for Taking New Roc Nati...",
+        "url": "https://www.billboard.com/pro/meek-mill-producer-jahlil-beats-lawsuit-roc-nation-advance/",
+        "published_date": "2026-12-16 23:28:43",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Olivia Rodrigo Reveals She Wrote Roughly 250 Songs for Her Album That ‘Will Never See the Light of Day’",
+        "summary": "Olivia가 새 앨범 발매 소식을 공개했다. 팬들과 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.billboard.com/music/music-news/olivia-rodrigo-wrote-250-songs-album-never-release-1236408525/",
+        "published_date": "2026-12-16 23:18:32",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
+        "summary": "Cecil Holmes,와 관련된 주요 음악 업계 소식이 전해졌다. Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
+        "url": "https://www.rollingstone.com/music/music-news/cecil-holmes-casablanca-records-dead-obituary-1235677614/",
+        "published_date": "2026-12-16 23:01:24",
         "category": "interview",
         "source": "www.rollingstone.com"
       },
       {
-        "title": "Queen Latifah Will Return to Host the 2027 American Music Awards",
-        "summary": "Queen와 관련된 주요 음악 업계 소식이 전해졌다. Queen Latifah Will Return to Host the 2027 American Music Aw...",
-        "url": "https://www.rollingstone.com/music/music-news/queen-latifah-host-2027-american-music-awards-1235676615/",
-        "published_date": "2026-12-15 20:30:53",
+        "title": "BTS Bring the ‘Fya’ to MetLife Stadium in New Concert-Video Teaser",
+        "summary": "BTS Bring가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/bts-arirang-concert-video-new-jersey-1235677467/",
+        "published_date": "2026-12-16 21:53:50",
         "category": "interview",
         "source": "www.rollingstone.com"
       },
       {
-        "title": "Nathan Fielder’s You Can See Everything Makes Oscars Documentary Shortlist",
-        "summary": "Nathan와 관련된 주요 음악 업계 소식이 전해졌다. Nathan Fielder’s You Can See Everything Makes Oscars Documen...",
-        "url": "https://consequence.net/2026/12/you-can-see-everything-oscars-documentary-shortlist/",
-        "published_date": "2026-12-15 20:24:27",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "David Bowie, Dolly Parton, and Prince Are Apparently Wizards in HBO’s Harry Potter Series",
-        "summary": "David와 관련된 주요 음악 업계 소식이 전해졌다. David Bowie, Dolly Parton, and Prince Are Apparently Wizards...",
-        "url": "https://consequence.net/2026/12/harry-potter-hbo-david-bowie-dolly-parton-prince-wizards/",
-        "published_date": "2026-12-15 19:59:42",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Mastodon’s Brann Dailor on Recent Heart Surgery: “I’m Not One of Those People That Wants to Die Onstage”",
-        "summary": "Mastodon’s와 관련된 주요 음악 업계 소식이 전해졌다. Mastodon’s Brann Dailor on Recent Heart Surgery: “I’m Not On...",
-        "url": "https://consequence.net/2026/12/mastodon-brann-dailor-elective-heart-surgery/",
-        "published_date": "2026-12-15 19:50:49",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "2027 Oscars Song Shortlist Revealed: Taylor Swift, Damon Albarn, Charli XCX, Noah Kahan & More",
-        "summary": "2027와 관련된 주요 음악 업계 소식이 전해졌다. 2027 Oscars Song Shortlist Revealed: Taylor Swift, Damon Alb...",
-        "url": "https://consequence.net/2026/12/2027-oscars-shortlist-song-taylor-swift-damon-albarn/",
-        "published_date": "2026-12-15 19:29:38",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
-        "summary": "Gorillaz와 관련된 주요 음악 업계 소식이 전해졌다. Gorillaz Set Latin American Debut for Immersive House of Kon...",
-        "url": "https://consequence.net/2026/12/gorillaz-house-of-kong-mexico-residency/",
-        "published_date": "2026-12-15 19:13:46",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Nine Composers of the Year Came Together for a Behemoth! of a Score",
-        "summary": "Nine와 관련된 주요 음악 업계 소식이 전해졌다. Nine Composers of the Year Came Together for a Behemoth! of ...",
-        "url": "https://consequence.net/2026/12/behemoth-collective-composers-of-the-year/",
-        "published_date": "2026-12-15 19:05:38",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "August Burns Red Announce Spring 2027 North American Tour",
-        "summary": "August의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://consequence.net/2026/12/august-burns-red-spring-2027-north-american-tour/",
-        "published_date": "2026-12-15 18:43:43",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "DJ Seinfeld – “U & I”",
-        "summary": "DJ와 관련된 주요 음악 업계 소식이 전해졌다. DJ Seinfeld – “U & I”",
-        "url": "https://stereogum.com/2541626/dj-seinfeld-u-i/music/",
-        "published_date": "2026-12-15 18:38:40",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
-        "summary": "Google와 관련된 주요 음악 업계 소식이 전해졌다. Google launches Lyria 4: An AI music model ‘built to work li...",
-        "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
-        "published_date": "2026-12-15 18:14:11",
+        "title": "Superfans, Spotify, and Sabrina Carpenter: 7 things I learned from Sir Lucian Grainge.",
+        "summary": "Superfans,와 관련된 주요 음악 업계 소식이 전해졌다. Superfans, Spotify, and Sabrina Carpenter: 7 things I learne...",
+        "url": "https://www.musicbusinessworldwide.com/7-things-i-learned-from-sir-lucian-grainge/",
+        "published_date": "2026-12-16 20:51:13",
         "category": "interview",
         "source": "www.musicbusinessworldwide.com"
       },
       {
-        "title": "Goose Enter the Dream Machine With New Covers of Metallica and Daft Punk at Goosemas",
-        "summary": "Goose와 관련된 주요 음악 업계 소식이 전해졌다. Goose Enter the Dream Machine With New Covers of Metallica a...",
-        "url": "https://www.rollingstone.com/music/music-news/goose-cover-metallica-daft-punk-goosemas-2026-1235676355/",
-        "published_date": "2026-12-15 17:50:52",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Billy Joel Returns to the Stage to Perform Classics in Rare Performance",
-        "summary": "Billy와 관련된 주요 음악 업계 소식이 전해졌다. Billy Joel Returns to the Stage to Perform Classics in Rare ...",
-        "url": "https://www.rollingstone.com/music/music-news/billy-joel-rare-performance-florida-atlantic-university-1235676328/",
-        "published_date": "2026-12-15 17:37:51",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Judas Priest Announce Spring 2027 US Tour",
-        "summary": "Judas의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://consequence.net/2026/12/judas-priest-spring-2027-us-tour/",
-        "published_date": "2026-12-15 17:33:25",
+        "title": "Jimmy Kimmel Live Renewed for Another Year, With Cuts",
+        "summary": "Jimmy의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/jimmy-kimmel-live-renewed-abc-disney/",
+        "published_date": "2026-12-16 20:50:25",
         "category": "interview",
         "source": "consequenceofsound.net"
       },
       {
-        "title": "Sex Pistols’ former London flat to open as new Pistol House recording studio – with their graffiti intact",
-        "summary": "Sex와 관련된 주요 음악 업계 소식이 전해졌다. Sex Pistols’ former London flat to open as new Pistol House ...",
-        "url": "https://www.nme.com/news/music/sex-pistols-former-london-flat-to-open-as-new-pistol-house-recording-studio-3978967",
-        "published_date": "2026-12-15 17:26:14",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Vivians – “C’mon Believe”",
-        "summary": "Vivians와 관련된 주요 음악 업계 소식이 전해졌다. Vivians – “C’mon Believe”",
-        "url": "https://stereogum.com/2541615/vivians-cmon-believe/music/",
-        "published_date": "2026-12-15 17:11:31",
+        "title": "2hollis – “Bounce”",
+        "summary": "2hollis와 관련된 주요 음악 업계 소식이 전해졌다. 2hollis – “Bounce”",
+        "url": "https://stereogum.com/2542439/2hollis-bounce/music/",
+        "published_date": "2026-12-16 20:16:15",
         "category": "interview",
         "source": "www.stereogum.com"
       },
       {
-        "title": "David Bowie named first winner of The United Nations’ Global Limelight Award",
-        "summary": "David와 관련된 주요 음악 업계 소식이 전해졌다. David Bowie named first winner of The United Nations’ Global...",
-        "url": "https://www.nme.com/news/music/david-bowie-named-first-winner-of-the-united-nations-global-limelight-award-3978970",
-        "published_date": "2026-12-15 17:11:12",
+        "title": "We May Live to See a Grimes Album Called Easy Listening",
+        "summary": "We의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://pitchfork.com/story/we-may-live-to-see-a-grimes-album-called-easy-listening/",
+        "published_date": "2026-12-16 20:01:45",
         "category": "interview",
-        "source": "www.nme.com"
+        "source": "pitchfork.com"
       },
       {
-        "title": "Billy Joel Performs At First Scheduled Appearance Since Tour Cancellation",
-        "summary": "Billy의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://stereogum.com/2541612/billy-joel-performs-at-first-scheduled-appearance-since-tour-cancellation/news/",
-        "published_date": "2026-12-15 17:06:20",
+        "title": "Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary",
+        "summary": "Ferris Bueller’s가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://consequence.net/2026/12/ferris-buellers-day-off-complete-soundtrack-40th-anniversary/",
+        "published_date": "2026-12-16 19:56:37",
         "category": "interview",
-        "source": "www.stereogum.com"
+        "source": "consequenceofsound.net"
       },
       {
         "title": "These Are the Last-Minute Christmas Deals I’d Actually Buy",
         "summary": "These와 관련된 주요 음악 업계 소식이 전해졌다. These Are the Last-Minute Christmas Deals I’d Actually Buy",
         "url": "https://consequence.net/2026/12/best-holiday-deals-2026-editors-picks/",
-        "published_date": "2026-12-15 17:05:01",
+        "published_date": "2026-12-16 19:20:01",
         "category": "interview",
         "source": "consequenceofsound.net"
       },
       {
-        "title": "Modest Mouse’s Isaac Brock Announces Solo Tour With Kevin Morby",
-        "summary": "Modest가 새로운 투어 계획을 발표했다. 콘서트 일정이 곧 공개될 예정이다.",
-        "url": "https://pitchfork.com/story/modest-mouses-isaac-brock-announces-solo-tour-with-kevin-morby/",
-        "published_date": "2026-12-15 17:02:51",
-        "category": "interview",
-        "source": "pitchfork.com"
-      },
-      {
-        "title": "Ex-Bon Jovi Guitarist Richie Sambora Inks Record Deal, Preps New Music",
-        "summary": "Ex-Bon Jovi가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
-        "url": "https://consequence.net/2026/12/richie-sambora-record-deal/",
-        "published_date": "2026-12-15 16:47:27",
+        "title": "Mar De Grises Announce First New Album in 16 Years, Unleash “The Source of Will”: Stream",
+        "summary": "Mar와 관련된 주요 음악 업계 소식이 전해졌다. Mar De Grises Announce First New Album in 16 Years, Unleash ...",
+        "url": "https://consequence.net/2026/12/mar-de-grises-first-album-in-16-years/",
+        "published_date": "2026-12-16 18:50:30",
         "category": "interview",
         "source": "consequenceofsound.net"
       },
       {
-        "title": "Long Neck – “I’m Not Coming Home For Christmas”",
-        "summary": "Long와 관련된 주요 음악 업계 소식이 전해졌다. Long Neck – “I’m Not Coming Home For Christmas”",
-        "url": "https://stereogum.com/2541610/long-neck-im-not-coming-home-for-christmas/music/",
-        "published_date": "2026-12-15 16:44:57",
+        "title": "Theo Bleak – “Light In The Aisle”",
+        "summary": "Theo와 관련된 주요 음악 업계 소식이 전해졌다. Theo Bleak – “Light In The Aisle”",
+        "url": "https://stereogum.com/2542272/theo-bleak-light-in-the-aisle/music/",
+        "published_date": "2026-12-16 18:31:07",
         "category": "interview",
         "source": "www.stereogum.com"
       },
       {
-        "title": "Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company",
-        "summary": "Vydia와 관련된 주요 음악 업계 소식이 전해졌다. Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna...",
-        "url": "https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/",
-        "published_date": "2026-12-15 16:40:27",
+        "title": "Joan Baez Says Trump Administration Is ‘Way More Ferocious’ Than Anything She’s Seen Before",
+        "summary": "Joan와 관련된 주요 음악 업계 소식이 전해졌다. Joan Baez Says Trump Administration Is ‘Way More Ferocious’ ...",
+        "url": "https://www.rollingstone.com/music/music-news/joan-baez-fighting-trump-activism-lessons-1235677218/",
+        "published_date": "2026-12-16 18:29:11",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Nintendo’s Switch 2 Sports Resort Bundle Is $50 Off Ahead of Christmas",
+        "summary": "Nintendo’s와 관련된 주요 음악 업계 소식이 전해졌다. Nintendo’s Switch 2 Sports Resort Bundle Is $50 Off Ahead of...",
+        "url": "https://consequence.net/2026/12/nintendo-switch-2-sports-resort-bundle-christmas-deal/",
+        "published_date": "2026-12-16 18:20:13",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Hot Joy Announce Debut Album Passing Day: Hear “Mean Again”",
+        "summary": "Hot와 관련된 주요 음악 업계 소식이 전해졌다. Hot Joy Announce Debut Album Passing Day: Hear “Mean Again”",
+        "url": "https://stereogum.com/2542270/hot-joy-announce-debut-album-passing-day-hear-mean-again/music/",
+        "published_date": "2026-12-16 18:13:31",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Sphere Planned For Orlando",
+        "summary": "Sphere와 관련된 주요 음악 업계 소식이 전해졌다. Sphere Planned For Orlando",
+        "url": "https://stereogum.com/2542194/sphere-planned-for-orlando/news/",
+        "published_date": "2026-12-16 17:46:23",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Mdou Moctar Sets Solo U.S. Tour Dates",
+        "summary": "Mdou의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://pitchfork.com/story/mdou-moctar-sets-solo-us-tour-dates/",
+        "published_date": "2026-12-16 17:43:00",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Nicole Atkins on the Beauty of Drama, Finding Her Way Back to Music, and Working with Wilco’s Pat Sansone: Podcast",
+        "summary": "Nicole Atkins와 관련된 주요 음악 업계 소식이 전해졌다. Nicole Atkins on the Beauty of Drama, Finding Her Way Back t...",
+        "url": "https://consequence.net/2026/12/nicole-atkins-drama-interview-podcast/",
+        "published_date": "2026-12-16 17:20:53",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Cameo Co-Founder Nathan Leftenant Dead At 73",
+        "summary": "Cameo와 관련된 주요 음악 업계 소식이 전해졌다. Cameo Co-Founder Nathan Leftenant Dead At 73",
+        "url": "https://stereogum.com/2542133/cameo-co-founder-nathan-leftenant-dead-at-73/news/",
+        "published_date": "2026-12-16 17:17:10",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "New Spinal Tap-Inspired Study Reveals Metal Vocalists Die at Higher Rate Than Drummers",
+        "summary": "New가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://consequence.net/2026/12/spinal-tap-study-metal-vocalists-die-at-higher-rate-than-drummers/",
+        "published_date": "2026-12-16 17:09:28",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Doechii Responds to Gotye’s “Anxiety” Sample Lawsuit, Blames Capitol Records",
+        "summary": "Doechii와 관련된 주요 음악 업계 소식이 전해졌다. Doechii Responds to Gotye’s “Anxiety” Sample Lawsuit, Blames...",
+        "url": "https://consequence.net/2026/12/doechii-statement-gotye-anxiety-sample-lawsuit/",
+        "published_date": "2026-12-16 17:05:21",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "UMG’s Capitol aims for ‘amicable resolution’ in Gotye vs. Doechii dispute, as Top Dawg Entertainment claims it learned sample hadn’t been paid for only after reading the lawsuit",
+        "summary": "UMG’s가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://www.musicbusinessworldwide.com/umgs-capitol-aims-for-amicable-resolution-in-gotye-vs-doechii-dispute-as-top-dawg-entertainment-claims-it-learned-sample-hadnt-been-paid-for-only-after-reading-the-lawsuit/",
+        "published_date": "2026-12-16 17:05:19",
         "category": "interview",
         "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Weezer follow Geese in teaming up with Sub Sun to design sunglasses",
+        "summary": "Weezer와 관련된 주요 음악 업계 소식이 전해졌다. Weezer follow Geese in teaming up with Sub Sun to design sun...",
+        "url": "https://www.nme.com/news/music/weezer-follow-geese-in-teaming-up-with-sub-sun-to-design-sunglasses-3979136",
+        "published_date": "2026-12-16 17:03:38",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Doechii’s Label TDE Responds To Gotye’s “Anxiety” Lawsuit, Says It’s Capitol’s Responsibility",
+        "summary": "Doechii’s와 관련된 주요 음악 업계 소식이 전해졌다. Doechii’s Label TDE Responds To Gotye’s “Anxiety” Lawsuit, S...",
+        "url": "https://stereogum.com/2542125/doechiis-label-tde-responds-to-gotyes-anxiety-lawsuit-says-its-capitols-responsibility/news/",
+        "published_date": "2026-12-16 16:49:47",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Converge’s Saddest Day Fest Wasn’t Sad At All",
+        "summary": "Converge’s와 관련된 주요 음악 업계 소식이 전해졌다. Converge’s Saddest Day Fest Wasn’t Sad At All",
+        "url": "https://stereogum.com/2541623/converges-saddest-day-fest-wasnt-sad-at-all/reviews/concert-review/",
+        "published_date": "2026-12-16 16:19:10",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Justin Timberlake addresses Britney Spears’ abortion, claiming he was “misconstrued” in her memoir",
+        "summary": "Justin와 관련된 주요 음악 업계 소식이 전해졌다. Justin Timberlake addresses Britney Spears’ abortion, claimi...",
+        "url": "https://www.nme.com/news/music/justin-timberlake-addresses-britney-spears-abortion-says-he-was-misconstrued-in-memoir-3979130",
+        "published_date": "2026-12-16 16:16:29",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Deftones Get Sacramento’s Key to the City… Again",
+        "summary": "Deftones와 관련된 주요 음악 업계 소식이 전해졌다. Deftones Get Sacramento’s Key to the City… Again",
+        "url": "https://consequence.net/2026/12/deftones-sacramento-key-to-city-again/",
+        "published_date": "2026-12-16 16:15:59",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Deryck Whibley Turns Sum 41’s “Fat Lip” Into Acoustic Anthem for Debut Solo Album: Stream",
+        "summary": "Deryck Whibley가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://consequence.net/2026/12/deryck-whibley-sum-41-fat-lip-acoustic/",
+        "published_date": "2026-12-16 16:06:26",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "FKA twigs Makes Hot 100 Debut With Don Toliver & Tame Impala Collab",
+        "summary": "FKA의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://stereogum.com/2542119/fka-twigs-makes-hot-100-debut-with-don-toliver-tame-impala-collab/news/",
+        "published_date": "2026-12-16 15:58:18",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Dolly Parton to Receive Posthumous Award Honoring Military and Veteran Support",
+        "summary": "Dolly와 관련된 주요 음악 업계 소식이 전해졌다. Dolly Parton to Receive Posthumous Award Honoring Military a...",
+        "url": "https://www.rollingstone.com/music/music-news/dolly-parton-posthumous-honor-military-veteran-support-1235676928/",
+        "published_date": "2026-12-16 15:54:54",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Hans Zimmer Leads Epic Performance of “Desert Chant” from Dune: Part Three on Fallon: Watch",
+        "summary": "Hans와 관련된 주요 음악 업계 소식이 전해졌다. Hans Zimmer Leads Epic Performance of “Desert Chant” from Du...",
+        "url": "https://consequence.net/2026/12/hans-zimmer-desert-chant-dune-part-three-tonight-show-fallon/",
+        "published_date": "2026-12-16 15:47:49",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Download Sorry’s New Surprise Mixtape Ass",
+        "summary": "Download와 관련된 주요 음악 업계 소식이 전해졌다. Download Sorry’s New Surprise Mixtape Ass",
+        "url": "https://stereogum.com/2542121/download-sorrys-new-surprise-mixtape-ass/music/",
+        "published_date": "2026-12-16 15:44:07",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "New Full-Size Sphere to Be Built at Universal Orlando Resort",
+        "summary": "New와 관련된 주요 음악 업계 소식이 전해졌다. New Full-Size Sphere to Be Built at Universal Orlando Resort",
+        "url": "https://consequence.net/2026/12/sphere-universal-orlando-resort/",
+        "published_date": "2026-12-16 15:12:06",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Phoebe Bridgers’ Lost Demos Are Now On Streaming",
+        "summary": "Phoebe와 관련된 주요 음악 업계 소식이 전해졌다. Phoebe Bridgers’ Lost Demos Are Now On Streaming",
+        "url": "https://stereogum.com/2542109/phoebe-bridgers-lost-demos-are-now-on-streaming/news/",
+        "published_date": "2026-12-16 15:11:06",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "David Bowie Honored By United Nations, Hogwarts",
+        "summary": "David와 관련된 주요 음악 업계 소식이 전해졌다. David Bowie Honored By United Nations, Hogwarts",
+        "url": "https://stereogum.com/2542111/david-bowie-honored-by-united-nations-hogwarts/news/",
+        "published_date": "2026-12-16 15:07:58",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Phoebe Bridgers Releases lost demos Collection on DSPs: Stream",
+        "summary": "Phoebe Bridgers와 관련된 주요 음악 업계 소식이 전해졌다. Phoebe Bridgers Releases lost demos Collection on DSPs: Stre...",
+        "url": "https://consequence.net/2026/12/phoebe-bridgers-lost-demos-stream/",
+        "published_date": "2026-12-16 15:06:42",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Doechii’s Label TDE Responds in Gotye Suit, Says Capitol Records Was ‘Responsible’ For Payments",
+        "summary": "Doechii’s와 관련된 주요 음악 업계 소식이 전해졌다. Doechii’s Label TDE Responds in Gotye Suit, Says Capitol Rec...",
+        "url": "https://www.rollingstone.com/music/music-news/doechii-label-tde-gotye-lawsuit-response-1235676918/",
+        "published_date": "2026-12-16 14:52:11",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
+        "summary": "Sex와 관련된 주요 음악 업계 소식이 전해졌다. Sex Pistols Guitarist Steve Jones Hospitalized",
+        "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
+        "published_date": "2026-12-16 14:48:05",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "David Byrne, Jason Isbell, Clairo, & More Play The Ally Coalition Talent Show 2026",
+        "summary": "David와 관련된 주요 음악 업계 소식이 전해졌다. David Byrne, Jason Isbell, Clairo, & More Play The Ally Coal...",
+        "url": "https://stereogum.com/2542103/david-byrne-jason-isbell-clairo-more-play-the-ally-coalition-talent-show-2026/news/",
+        "published_date": "2026-12-16 14:41:02",
+        "category": "interview",
+        "source": "www.stereogum.com"
       }
     ],
     "insight": []
@@ -419,13 +419,13 @@
       "interview": 50
     },
     "by_source": {
-      "consequenceofsound.net": 11,
+      "consequenceofsound.net": 13,
+      "www.stereogum.com": 12,
       "www.billboard.com": 10,
-      "www.musicbusinessworldwide.com": 7,
-      "www.nme.com": 7,
-      "www.rollingstone.com": 7,
-      "www.stereogum.com": 5,
-      "pitchfork.com": 3
+      "www.rollingstone.com": 8,
+      "pitchfork.com": 3,
+      "www.musicbusinessworldwide.com": 2,
+      "www.nme.com": 2
     },
     "members_only_count": 0
   }
