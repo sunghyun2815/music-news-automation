@@ -1,0 +1,432 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-19T05:53:44.949537",
+    "total_news": 50,
+    "last_updated": "2026-12-19T05:53:44.949544",
+    "version": "2.0",
+    "compatible_with": "NewsSection.tsx"
+  },
+  "news": {
+    "all_articles": [],
+    "news": [],
+    "interview": [
+      {
+        "title": "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
+        "summary": "Rolling와 관련된 주요 음악 업계 소식이 전해졌다. Rolling Stones Celebrate Keith Richards’ Birthday and His En...",
+        "url": "https://www.rollingstone.com/music/music-news/rolling-stones-celebrate-keith-richards-birthday-mick-jagger-1235680081/",
+        "published_date": "2026-12-19 05:05:40",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
+        "summary": "Ring와 관련된 주요 음악 업계 소식이 전해졌다. Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Insi...",
+        "url": "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
+        "published_date": "2026-12-19 01:56:44",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford",
+        "summary": "Niall와 관련된 주요 음악 업계 소식이 전해졌다. Niall Horan Cancels Shows in Denver, Houston, Phoenix, New O...",
+        "url": "https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/",
+        "published_date": "2026-12-19 01:51:04",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
+        "summary": "In가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
+        "published_date": "2026-12-19 01:49:24",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
+        "summary": "Sia Revives와 관련된 주요 음악 업계 소식이 전해졌다. Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Cas...",
+        "url": "https://www.billboard.com/culture/tv-film/sia-survivor-prize-winner-ori-jean-charles-1236410625/",
+        "published_date": "2026-12-19 01:42:49",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Which New Music Release Is Your Favorite This Week? Vote!",
+        "summary": "From와 관련된 주요 음악 업계 소식이 전해졌다. From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Whic...",
+        "url": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-vybz-kartel-new-music-poll-1236410579/",
+        "published_date": "2026-12-19 00:45:27",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
+        "summary": "Lizzo Sued와 관련된 주요 음악 업계 소식이 전해졌다. Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hur...",
+        "url": "https://www.billboard.com/pro/lizzo-lawsuit-big-freedia-interpolation-rap-mixtape/",
+        "published_date": "2026-12-19 00:35:46",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
+        "summary": "Ex-Spotify Music와 관련된 주요 음악 업계 소식이 전해졌다. Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, ...",
+        "url": "https://www.billboard.com/pro/ex-spotify-music-head-jeremy-erlich-alta-jennie/",
+        "published_date": "2026-12-19 00:04:14",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now",
+        "summary": "Snoop와 관련된 주요 음악 업계 소식이 전해졌다. Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Tre...",
+        "url": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-oh-christmas-trees-ep-1236410588/",
+        "published_date": "2026-12-19 00:01:31",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "BTS Pilgrimage: ARMY Visits Iconic BTS Spots in Korea | Billboard News Special",
+        "summary": "BTS와 관련된 주요 음악 업계 소식이 전해졌다. BTS Pilgrimage: ARMY Visits Iconic BTS Spots in Korea | Bill...",
+        "url": "https://www.billboard.com/video/bts-pilgrimage-army-visits-iconic-bts-spots-in-korea/",
+        "published_date": "2026-12-18 23:59:55",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split",
+        "summary": "Nick와 관련된 주요 음악 업계 소식이 전해졌다. Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense o...",
+        "url": "https://www.billboard.com/music/rb-hip-hop/nick-cannon-mariah-carey-divorce-ego-split-raising-cannons-1236410521/",
+        "published_date": "2026-12-18 23:14:05",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Criterion Collection Picks: Here’s How to Shop the Best December 2026 Titles Online",
+        "summary": "Criterion와 관련된 주요 음악 업계 소식이 전해졌다. Criterion Collection Picks: Here’s How to Shop the Best Dece...",
+        "url": "https://www.billboard.com/culture/product-recommendations/criterion-collection-picks-december-2026-buy-shop-online-1236409222/",
+        "published_date": "2026-12-18 22:52:39",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Dune: Part Three 4K Limited Steelbook Is Already Availab...",
+        "url": "https://consequence.net/2026/12/dune-3-4k-limited-edition-steelbook/",
+        "published_date": "2026-12-18 22:14:37",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Interpol Announce New North American Tour Dates",
+        "summary": "Interpol의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/interpol-north-american-tour-dates/",
+        "published_date": "2026-12-18 21:44:16",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+        "summary": "Lou Reed가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+        "published_date": "2026-12-18 20:46:03",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Rammstein Drummer Christoph Schneider Plays Shinedown Hit as He Hears It for First Time",
+        "summary": "Rammstein가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://consequence.net/2026/12/rammstein-christoph-schneider-shinedown-drumeo/",
+        "published_date": "2026-12-18 20:15:26",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Remember Those Empty Boxes Beyoncé Sold for $948? They’re Full of Exclusive Vinyl Records",
+        "summary": "Remember Those와 관련된 주요 음악 업계 소식이 전해졌다. Remember Those Empty Boxes Beyoncé Sold for $948? They’re Fu...",
+        "url": "https://www.rollingstone.com/music/music-news/beyonce-empty-wood-boxes-contain-exclusive-vinyl-1235679475/",
+        "published_date": "2026-12-18 20:12:34",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Daddy Yankee on the Personal Toll of Taking Reggaeton Global: “I Had a Whole Genre on My Shoulders”",
+        "summary": "Daddy와 관련된 주요 음악 업계 소식이 전해졌다. Daddy Yankee on the Personal Toll of Taking Reggaeton Global...",
+        "url": "https://consequence.net/2026/12/daddy-yankee-toll-taking-reggaeton-global/",
+        "published_date": "2026-12-18 19:59:09",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "The 5 Best Songs Of The Week",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The 5 Best Songs Of The Week",
+        "url": "https://stereogum.com/2552800/the-5-best-songs-of-the-week-656/lists/the-5-best-songs-of-the-week/",
+        "published_date": "2026-12-18 19:43:45",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Man Pleads Guilty to Urinating on Family at Morgan Wallen Concert",
+        "summary": "Man의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/morgan-wallen-concert-urinate-guilty/",
+        "published_date": "2026-12-18 19:12:33",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Anitta and Los Tigres del Norte Join Star-Studded Soundtrack to Mexican Boxing Film Campeón Gabacho",
+        "summary": "Anitta and가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://consequence.net/2026/12/anitta-los-tigres-del-norte-campeon-gabacho/",
+        "published_date": "2026-12-18 19:12:31",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads",
+        "summary": "Universal와 관련된 주요 음악 업계 소식이 전해졌다. Universal sues mushroom coffee brand Ryze over ‘hundreds’ of...",
+        "url": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/",
+        "published_date": "2026-12-18 18:53:59",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Lou Reed to Be Posthumously Inducted Into Songwriters Hall of Fame",
+        "summary": "Lou와 관련된 주요 음악 업계 소식이 전해졌다. Lou Reed to Be Posthumously Inducted Into Songwriters Hall o...",
+        "url": "https://consequence.net/2026/12/lou-reed-posthumously-inducted-into-songwriters-hall-of-fame/",
+        "published_date": "2026-12-18 18:43:00",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "John Maus Releases First Part Of Mausoleum Compilation",
+        "summary": "John가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://stereogum.com/2571595/john-maus-releases-first-part-of-mausoleum-compilation/music/",
+        "published_date": "2026-12-18 18:41:59",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Will Smith Says “AI Is the Future of Humanity”: It Will “Slam Us Into the End of Rationality”",
+        "summary": "Will와 관련된 주요 음악 업계 소식이 전해졌다. Will Smith Says “AI Is the Future of Humanity”: It Will “Sla...",
+        "url": "https://consequence.net/2026/12/will-smith-ai-future-of-humanity/",
+        "published_date": "2026-12-18 18:30:18",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Lou Reed Posthumously Named Songwriters Hall of Fame Inductee",
+        "summary": "Lou와 관련된 주요 음악 업계 소식이 전해졌다. Lou Reed Posthumously Named Songwriters Hall of Fame Inducte...",
+        "url": "https://www.rollingstone.com/music/music-news/lou-reed-songwriters-hall-of-fame-posthumous-inductee-1235679322/",
+        "published_date": "2026-12-18 18:23:06",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Shakira Enlists Howard G. Buffett in Effort to Build 33 Schools in Earthquake-Hit Colombia",
+        "summary": "Shakira와 관련된 주요 음악 업계 소식이 전해졌다. Shakira Enlists Howard G. Buffett in Effort to Build 33 Scho...",
+        "url": "https://consequence.net/2026/12/shakira-warren-g-buffett-colombia-earthquakes/",
+        "published_date": "2026-12-18 18:12:03",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Soulfly Announce Spring 2027 US Tour with Nailbomb and Incite",
+        "summary": "Soulfly의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/soulfly-spring-2027-us-tour/",
+        "published_date": "2026-12-18 18:05:09",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Stream On This Week: Coyotes, Traitors, Ray Gunns, and Some Drunk Holiday Cheer!",
+        "summary": "Stream와 관련된 주요 음악 업계 소식이 전해졌다. Stream On This Week: Coyotes, Traitors, Ray Gunns, and Some ...",
+        "url": "https://consequence.net/2026/12/stream-on-coyote-vs-acme-traitors-ray-gunn/",
+        "published_date": "2026-12-18 18:00:29",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Dune: Part Three Screenings in China Canceled Because of Dalai Lama-Inspired Costume",
+        "summary": "Dune:와 관련된 주요 음악 업계 소식이 전해졌다. Dune: Part Three Screenings in China Canceled Because of Dal...",
+        "url": "https://consequence.net/2026/12/dune-3-china-screening-canceled-dalai-lama/",
+        "published_date": "2026-12-18 17:47:57",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Immersion – “Calling Time (On Old Religions)”",
+        "summary": "Immersion와 관련된 주요 음악 업계 소식이 전해졌다. Immersion – “Calling Time (On Old Religions)”",
+        "url": "https://stereogum.com/2571531/immersion-calling-time-on-old-religions/music/",
+        "published_date": "2026-12-18 17:39:23",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatr...",
+        "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/",
+        "published_date": "2026-12-18 17:33:20",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Petra – “17,50”",
+        "summary": "Petra와 관련된 주요 음악 업계 소식이 전해졌다. Petra – “17,50”",
+        "url": "https://stereogum.com/2571387/petra-1750/music/",
+        "published_date": "2026-12-18 17:21:34",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Moontype – “Santa Baby 2” & “Lover Like The Corn”",
+        "summary": "Moontype와 관련된 주요 음악 업계 소식이 전해졌다. Moontype – “Santa Baby 2” & “Lover Like The Corn”",
+        "url": "https://stereogum.com/2571527/moontype-santa-baby-2-lover-like-the-corn/music/",
+        "published_date": "2026-12-18 17:21:23",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
+        "summary": "EMPIRE와 관련된 주요 음악 업계 소식이 전해졌다. EMPIRE sues Create Music Group over Lucki recordings, allegi...",
+        "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
+        "published_date": "2026-12-18 17:20:45",
+        "category": "interview",
+        "source": "www.musicbusinessworldwide.com"
+      },
+      {
+        "title": "Ryan Gosling & Zach Shields Share First Dead Man’s Bones Live Performance In 16 Years",
+        "summary": "Ryan의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://stereogum.com/2571464/ryan-gosling-zach-shields-share-first-dead-mans-bones-live-performance-in-16-years/news/",
+        "published_date": "2026-12-18 17:13:56",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Fcukers Release Deluxe Album Ö.2: Stream",
+        "summary": "Fcukers와 관련된 주요 음악 업계 소식이 전해졌다. Fcukers Release Deluxe Album Ö.2: Stream",
+        "url": "https://consequence.net/2026/12/fcukers-release-deluxe-album-o-2-stream/",
+        "published_date": "2026-12-18 17:00:51",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Rihanna Shooting Suspect Used ChatGPT To Plan Attack, Testimony Says",
+        "summary": "Rihanna와 관련된 주요 음악 업계 소식이 전해졌다. Rihanna Shooting Suspect Used ChatGPT To Plan Attack, Testim...",
+        "url": "https://stereogum.com/2571463/rihanna-shooting-suspect-used-chatgpt-to-plan-attack-testimony-says/news/",
+        "published_date": "2026-12-18 16:56:38",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "earthsignchels – “I Like It”",
+        "summary": "earthsignchels와 관련된 주요 음악 업계 소식이 전해졌다. earthsignchels – “I Like It”",
+        "url": "https://stereogum.com/2571519/earthsignchels-i-like-it/music/",
+        "published_date": "2026-12-18 16:51:27",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Grimes teases ‘Easy Listening’ – another new album of “100 per cent lo-fi euphoria” and an “apology” for the “tech horror” of ‘Psyopera’",
+        "summary": "Grimes와 관련된 주요 음악 업계 소식이 전해졌다. Grimes teases ‘Easy Listening’ – another new album of “100 p...",
+        "url": "https://www.nme.com/news/music/grimes-teases-easy-listening-another-new-album-of-100-per-cent-lo-fi-euphoria-and-an-apology-for-the-tech-horror-of-psyopera-3979354",
+        "published_date": "2026-12-18 16:37:39",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Fat Dog Cover Missy Elliott",
+        "summary": "Fat와 관련된 주요 음악 업계 소식이 전해졌다. Fat Dog Cover Missy Elliott",
+        "url": "https://stereogum.com/2571465/fat-dog-cover-missy-elliott/news/",
+        "published_date": "2026-12-18 16:26:00",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Amazon’s New Kindle Paperwhite Hits First Major Price Drop Ahead of Christmas",
+        "summary": "Amazon’s와 관련된 주요 음악 업계 소식이 전해졌다. Amazon’s New Kindle Paperwhite Hits First Major Price Drop A...",
+        "url": "https://consequence.net/2026/12/best-holiday-kindle-deals-2026/",
+        "published_date": "2026-12-18 16:07:00",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Randy Newman Releases New Song About Taylor Swift, “Take Me Back (My Night of Glory)”: Stream",
+        "summary": "Randy가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://consequence.net/2026/12/randy-newman-take-me-back-my-night-of-glory-song-about-taylor-swift-stream/",
+        "published_date": "2026-12-18 16:00:58",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Now Bfb Da Packman Samples Gotye On New Single “Body”",
+        "summary": "Now와 관련된 주요 음악 업계 소식이 전해졌다. Now Bfb Da Packman Samples Gotye On New Single “Body”",
+        "url": "https://stereogum.com/2571391/now-bfb-da-packman-samples-gotye-on-new-single-body/music/",
+        "published_date": "2026-12-18 15:58:50",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Big Freedia Sues Lizzo For Copyright Infringement",
+        "summary": "Big와 관련된 주요 음악 업계 소식이 전해졌다. Big Freedia Sues Lizzo For Copyright Infringement",
+        "url": "https://stereogum.com/2571311/big-freedia-sues-lizzo-for-copyright-infringement/news/",
+        "published_date": "2026-12-18 15:40:05",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Axl Rose explains viral altercation with fan, saying a “physical boundary was crossed”",
+        "summary": "Axl와 관련된 주요 음악 업계 소식이 전해졌다. Axl Rose explains viral altercation with fan, saying a “phys...",
+        "url": "https://www.nme.com/news/music/axl-rose-explains-viral-altercation-with-fan-saying-a-physical-boundary-was-crossed-3979340",
+        "published_date": "2026-12-18 15:38:00",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "MIKE Announces New Album hang in there, it gets worse: Hear “A Little More” (Feat. Max B)",
+        "summary": "MIKE가 새 앨범 발매 소식을 공개했다. 팬들과 업계의 큰 관심을 받고 있다.",
+        "url": "https://stereogum.com/2541628/mike-announces-new-album-hang-in-there-it-gets-worse-hear-a-little-more-feat-max-b/music/",
+        "published_date": "2026-12-18 15:33:59",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Justin Timberlake Reveals He Was Abused As A Child, Disputes Britney Spears’ Abortion Account",
+        "summary": "Justin가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://stereogum.com/2571305/justin-timberlake-reveals-he-was-abused-as-a-child-disputes-britney-spears-abortion-account/news/",
+        "published_date": "2026-12-18 15:16:47",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Sex Pistols Cancel London Concerts Following Steve Jones’ Hospitalization",
+        "summary": "Sex의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.rollingstone.com/music/music-news/sex-pistols-cancel-london-concerts-steve-jones-recovery-1235679051/",
+        "published_date": "2026-12-18 15:05:15",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Man Pleads Guilty To Urinating On Family At Morgan Wallen Concert",
+        "summary": "Man의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://stereogum.com/2571224/man-pleads-guilty-to-urinating-on-family-at-morgan-wallen-concert/news/",
+        "published_date": "2026-12-18 15:04:47",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      }
+    ],
+    "insight": []
+  },
+  "summary": {
+    "total_count": 50,
+    "by_category": {
+      "interview": 50
+    },
+    "by_source": {
+      "consequenceofsound.net": 15,
+      "www.stereogum.com": 14,
+      "www.billboard.com": 10,
+      "www.rollingstone.com": 5,
+      "www.musicbusinessworldwide.com": 3,
+      "www.nme.com": 2,
+      "pitchfork.com": 1
+    },
+    "members_only_count": 0
+  }
+}
