@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T05:51:34.956897",
+    "generated_at": "2026-12-21T06:47:09.895623",
     "total_news": 50,
-    "last_updated": "2026-12-20T05:51:34.956906",
+    "last_updated": "2026-12-21T06:47:09.895630",
     "version": "2.0",
     "compatible_with": "NewsSection.tsx"
   },
@@ -10,6 +10,214 @@
     "all_articles": [],
     "news": [],
     "interview": [
+      {
+        "title": "Frankie Valli, Four Seasons Leader and ‘Can’t Take My Eyes Off You’ Singer, Dies at 92",
+        "summary": "Frankie와 관련된 주요 음악 업계 소식이 전해졌다. Frankie Valli, Four Seasons Leader and ‘Can’t Take My Eyes O...",
+        "url": "https://www.billboard.com/music/pop/frankie-valli-death-four-seasons-leader-1236406870/",
+        "published_date": "2026-12-21 04:49:16",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Frankie Valli, Four Seasons Singer and Doo-Wop Pioneer, Dead at 92",
+        "summary": "Frankie와 관련된 주요 음악 업계 소식이 전해졌다. Frankie Valli, Four Seasons Singer and Doo-Wop Pioneer, Dead...",
+        "url": "https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-dead-obituary-1234810061/",
+        "published_date": "2026-12-21 04:25:58",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Frankie Valli Dead at 92",
+        "summary": "Frankie와 관련된 주요 음악 업계 소식이 전해졌다. Frankie Valli Dead at 92",
+        "url": "https://consequence.net/2026/12/frankie-valli-dead-at-92/",
+        "published_date": "2026-12-21 04:19:19",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Gallows reunite with Frank Carter for two new singles and Brixton Academy comeback show",
+        "summary": "Gallows와 관련된 주요 음악 업계 소식이 전해졌다. Gallows reunite with Frank Carter for two new singles and Br...",
+        "url": "https://www.nme.com/news/music/gallows-reunite-frank-carter-two-new-singles-brixton-academy-comeback-show-3979414",
+        "published_date": "2026-12-21 00:00:14",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "HBCU Honors 2026: Here’s Where to Watch the Awards Celebration Online Free",
+        "summary": "HBCU와 관련된 주요 음악 업계 소식이 전해졌다. HBCU Honors 2026: Here’s Where to Watch the Awards Celebrati...",
+        "url": "https://www.billboard.com/culture/product-recommendations/hbcu-honors-2026-december-how-to-watch-live-online-free-1236410060/",
+        "published_date": "2026-12-20 22:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist",
+        "summary": "Six와 관련된 주요 음악 업계 소식이 전해졌다. Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecom...",
+        "url": "https://consequence.net/2026/12/six-sex-buenos-aires-homecoming-review/",
+        "published_date": "2026-12-20 21:56:00",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music",
+        "summary": "Fans와 관련된 주요 음악 업계 소식이 전해졌다. Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favor...",
+        "url": "https://www.billboard.com/music/music-news/stray-kids-irreplaceable-best-new-music-poll-results-1236410864/",
+        "published_date": "2026-12-20 21:34:19",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’",
+        "summary": "Olivia가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-6th-wk-no1-billboard200-you-seem-pretty-sad-1236410914/",
+        "published_date": "2026-12-20 20:00:08",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After ‘Busy 2026’",
+        "summary": "Al와 관련된 주요 음악 업계 소식이 전해졌다. Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After...",
+        "url": "https://www.rollingstone.com/music/music-news/al-jardine-taking-some-time-off-busy-2026-1235680315/",
+        "published_date": "2026-12-20 19:46:29",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Festival Apologizes After Rogue Drone Flies Into Chainsmokers Singer’s Head",
+        "summary": "Festival와 관련된 주요 음악 업계 소식이 전해졌다. Festival Apologizes After Rogue Drone Flies Into Chainsmoker...",
+        "url": "https://stereogum.com/2574164/festival-apologizes-after-rogue-drone-flies-into-chainsmokers-singers-head/news/",
+        "published_date": "2026-12-20 18:11:14",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "“Dunesday” Makes Box Office History with $443 Million Domestic Haul",
+        "summary": "“Dunesday”와 관련된 주요 음악 업계 소식이 전해졌다. “Dunesday” Makes Box Office History with $443 Million Domest...",
+        "url": "https://consequence.net/2026/12/dunesday-box-office-avengers-doomsday-dune-part-three/",
+        "published_date": "2026-12-20 17:50:17",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Kendrick Lamar’s Movie with the South Park Guys Is No More",
+        "summary": "Kendrick와 관련된 주요 음악 업계 소식이 전해졌다. Kendrick Lamar’s Movie with the South Park Guys Is No More",
+        "url": "https://pitchfork.com/story/kendrick-lamars-movie-with-the-south-park-guys-is-no-more/",
+        "published_date": "2026-12-20 17:42:16",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Timothée Chalamet & Pete Davidson’s ‘SNL’ Rap Duo Returns",
+        "summary": "Timothée와 관련된 주요 음악 업계 소식이 전해졌다. Timothée Chalamet & Pete Davidson’s ‘SNL’ Rap Duo Returns",
+        "url": "https://www.billboard.com/culture/tv-film/timothee-chalamet-snl-rapper-smokecheddathaassgetta-returns-1236410892/",
+        "published_date": "2026-12-20 17:14:17",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Fievel Is Glauque Is Done",
+        "summary": "Fievel와 관련된 주요 음악 업계 소식이 전해졌다. Fievel Is Glauque Is Done",
+        "url": "https://stereogum.com/2574012/fievel-is-glauque-is-done/news/",
+        "published_date": "2026-12-20 16:19:34",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Chainsmokers’ Drew Taggart Hit in Head by Drone at India...",
+        "url": "https://consequence.net/2026/12/the-chainsmokers-guy-hit-by-drone/",
+        "published_date": "2026-12-20 16:12:01",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "How Beavis and Butt-Head Slacked Their Way to the White House in Do America",
+        "summary": "How와 관련된 주요 음악 업계 소식이 전해졌다. How Beavis and Butt-Head Slacked Their Way to the White Hous...",
+        "url": "https://consequence.net/2026/12/how-beavis-and-butt-head-slacked-their-way-to-the-white-house-in-do-america/",
+        "published_date": "2026-12-20 15:50:06",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Eem Triplin Anonymously Appears On Local News Talking About Dunesday",
+        "summary": "Eem와 관련된 주요 음악 업계 소식이 전해졌다. Eem Triplin Anonymously Appears On Local News Talking About ...",
+        "url": "https://stereogum.com/2573949/eem-triplin-anonymously-appears-on-local-news-talking-about-dunesday/news/",
+        "published_date": "2026-12-20 15:09:06",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Charli XCX Returns To SNL With Dev Hynes, Timothée Chalamet Goes Off-Script With AI Safety Speech",
+        "summary": "Charli와 관련된 주요 음악 업계 소식이 전해졌다. Charli XCX Returns To SNL With Dev Hynes, Timothée Chalamet ...",
+        "url": "https://stereogum.com/2573824/charli-xcx-returns-to-snl-with-dev-hynes-timothee-chalamet-goes-off-script-with-ai-safety-speech/news/",
+        "published_date": "2026-12-20 14:43:21",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Watch Charli XCX Play the Last SNL of the Year",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Charli XCX Play the Last SNL of the Year",
+        "url": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
+        "published_date": "2026-12-20 14:40:54",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Charli xcx Gives Saturday Night Live a Gothic Christmas",
+        "summary": "Charli의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/charli-xcx-performs-on-saturday-night-live-watch/",
+        "published_date": "2026-12-20 14:21:18",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Watch Charli XCX perform ‘Camera’, ‘Wall Of Sound’ and ‘House’ on ‘Saturday Night Live’",
+        "summary": "Watch의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410",
+        "published_date": "2026-12-20 10:38:33",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Martin Shkreli’s lawyers reportedly want out of Wu-Tang Clan ‘Once Upon A Time In Shaolin’ lawsuit due to unpaid bills",
+        "summary": "Martin와 관련된 주요 음악 업계 소식이 전해졌다. Martin Shkreli’s lawyers reportedly want out of Wu-Tang Clan...",
+        "url": "https://www.nme.com/news/music/martin-shkreli-lawyers-want-out-wu-tang-shaolin-lawsuit-unpaid-bills-3979406",
+        "published_date": "2026-12-20 09:43:18",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Liam Gallagher responds to reports of Noel working on over 50 tracks for new solo album",
+        "summary": "Liam Gallagher가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.nme.com/news/music/liam-gallagher-responds-reports-noel-working-over-50-tracks-new-solo-album-3979402",
+        "published_date": "2026-12-20 08:43:51",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
+        "summary": "‘SNL’: Watch와 관련된 주요 음악 업계 소식이 전해졌다. ‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthe...",
+        "url": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
+        "published_date": "2026-12-20 08:17:17",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
+        "summary": "Charli xcx와 관련된 주요 음악 업계 소식이 전해졌다. Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘...",
+        "url": "https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/",
+        "published_date": "2026-12-20 07:44:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Timothee Chalamet Closes SNL with Passionate Plea for AI Safety",
+        "summary": "Timothee와 관련된 주요 음악 업계 소식이 전해졌다. Timothee Chalamet Closes SNL with Passionate Plea for AI Saf...",
+        "url": "https://consequence.net/2026/12/timothee-chalamet-snl-ai-safety/",
+        "published_date": "2026-12-20 06:33:07",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
       {
         "title": "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
         "summary": "Yelawolf on와 관련된 주요 음악 업계 소식이 전해졌다. Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying...",
@@ -68,7 +276,7 @@
       },
       {
         "title": "Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Feels Like’ in Los Angeles",
-        "summary": "Watch Gracie가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Fe...",
         "url": "https://www.rollingstone.com/music/music-news/gracie-abrams-performs-surprise-brush-fire-feels-like-l-a-1235680114/",
         "published_date": "2026-12-19 18:02:02",
         "category": "interview",
@@ -115,14 +323,6 @@
         "source": "consequenceofsound.net"
       },
       {
-        "title": "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
-        "summary": "Goyo와 관련된 주요 음악 업계 소식이 전해졌다. Goyo Nurtures the Next Generation of Colombian Musicians & M...",
-        "url": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
-        "published_date": "2026-12-19 15:00:00",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
         "title": "Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute Ticket Options",
         "summary": "Olivia와 관련된 주요 음악 업계 소식이 전해졌다. Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute...",
         "url": "https://consequence.net/2026/12/olivia-rodrigo-las-vegas-t-mobile-arena-last-minute-tickets-set-times-opener/",
@@ -163,22 +363,6 @@
         "source": "www.nme.com"
       },
       {
-        "title": "Niall Horan Cancels Five Dates on 2027 ‘Dinner Party’ North American Tour",
-        "summary": "Niall의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/",
-        "published_date": "2026-12-19 07:24:32",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
-        "summary": "Axl와 관련된 주요 음악 업계 소식이 전해졌다. Axl Rose’s Rep Speaks Out Following Alleged Altercation With...",
-        "url": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
-        "published_date": "2026-12-19 07:21:27",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
         "title": "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
         "summary": "Rolling와 관련된 주요 음악 업계 소식이 전해졌다. Rolling Stones Celebrate Keith Richards’ Birthday and His En...",
         "url": "https://www.rollingstone.com/music/music-news/rolling-stones-celebrate-keith-richards-birthday-mick-jagger-1235680081/",
@@ -187,36 +371,12 @@
         "source": "www.rollingstone.com"
       },
       {
-        "title": "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
-        "summary": "Ring와 관련된 주요 음악 업계 소식이 전해졌다. Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Insi...",
-        "url": "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
-        "published_date": "2026-12-19 01:56:44",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
         "title": "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford",
         "summary": "Niall와 관련된 주요 음악 업계 소식이 전해졌다. Niall Horan Cancels Shows in Denver, Houston, Phoenix, New O...",
         "url": "https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/",
         "published_date": "2026-12-19 01:51:04",
         "category": "interview",
         "source": "www.rollingstone.com"
-      },
-      {
-        "title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
-        "summary": "In가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
-        "url": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
-        "published_date": "2026-12-19 01:49:24",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
-        "summary": "Sia와 관련된 주요 음악 업계 소식이 전해졌다. Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Cas...",
-        "url": "https://www.billboard.com/culture/tv-film/sia-survivor-prize-winner-ori-jean-charles-1236410625/",
-        "published_date": "2026-12-19 01:42:49",
-        "category": "interview",
-        "source": "www.billboard.com"
       },
       {
         "title": "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
@@ -249,166 +409,6 @@
         "published_date": "2026-12-18 20:15:26",
         "category": "interview",
         "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Remember Those Empty Boxes Beyoncé Sold for $948? They’re Full of Exclusive Vinyl Records",
-        "summary": "Remember와 관련된 주요 음악 업계 소식이 전해졌다. Remember Those Empty Boxes Beyoncé Sold for $948? They’re Fu...",
-        "url": "https://www.rollingstone.com/music/music-news/beyonce-empty-wood-boxes-contain-exclusive-vinyl-1235679475/",
-        "published_date": "2026-12-18 20:12:34",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Daddy Yankee on the Personal Toll of Taking Reggaeton Global: “I Had a Whole Genre on My Shoulders”",
-        "summary": "Daddy와 관련된 주요 음악 업계 소식이 전해졌다. Daddy Yankee on the Personal Toll of Taking Reggaeton Global...",
-        "url": "https://consequence.net/2026/12/daddy-yankee-toll-taking-reggaeton-global/",
-        "published_date": "2026-12-18 19:59:09",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "The 5 Best Songs Of The Week",
-        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The 5 Best Songs Of The Week",
-        "url": "https://stereogum.com/2552800/the-5-best-songs-of-the-week-656/lists/the-5-best-songs-of-the-week/",
-        "published_date": "2026-12-18 19:43:45",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Man Pleads Guilty to Urinating on Family at Morgan Wallen Concert",
-        "summary": "Man의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://consequence.net/2026/12/morgan-wallen-concert-urinate-guilty/",
-        "published_date": "2026-12-18 19:12:33",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Anitta and Los Tigres del Norte Join Star-Studded Soundtrack to Mexican Boxing Film Campeón Gabacho",
-        "summary": "Anitta와 관련된 주요 음악 업계 소식이 전해졌다. Anitta and Los Tigres del Norte Join Star-Studded Soundtrack...",
-        "url": "https://consequence.net/2026/12/anitta-los-tigres-del-norte-campeon-gabacho/",
-        "published_date": "2026-12-18 19:12:31",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads",
-        "summary": "Universal와 관련된 주요 음악 업계 소식이 전해졌다. Universal sues mushroom coffee brand Ryze over ‘hundreds’ of...",
-        "url": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/",
-        "published_date": "2026-12-18 18:53:59",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
-      },
-      {
-        "title": "Lou Reed to Be Posthumously Inducted Into Songwriters Hall of Fame",
-        "summary": "Lou와 관련된 주요 음악 업계 소식이 전해졌다. Lou Reed to Be Posthumously Inducted Into Songwriters Hall o...",
-        "url": "https://consequence.net/2026/12/lou-reed-posthumously-inducted-into-songwriters-hall-of-fame/",
-        "published_date": "2026-12-18 18:43:00",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "John Maus Releases First Part Of Mausoleum Compilation",
-        "summary": "John가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
-        "url": "https://stereogum.com/2571595/john-maus-releases-first-part-of-mausoleum-compilation/music/",
-        "published_date": "2026-12-18 18:41:59",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Will Smith Says “AI Is the Future of Humanity”: It Will “Slam Us Into the End of Rationality”",
-        "summary": "Will와 관련된 주요 음악 업계 소식이 전해졌다. Will Smith Says “AI Is the Future of Humanity”: It Will “Sla...",
-        "url": "https://consequence.net/2026/12/will-smith-ai-future-of-humanity/",
-        "published_date": "2026-12-18 18:30:18",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Lou Reed Posthumously Named Songwriters Hall of Fame Inductee",
-        "summary": "Lou와 관련된 주요 음악 업계 소식이 전해졌다. Lou Reed Posthumously Named Songwriters Hall of Fame Inducte...",
-        "url": "https://www.rollingstone.com/music/music-news/lou-reed-songwriters-hall-of-fame-posthumous-inductee-1235679322/",
-        "published_date": "2026-12-18 18:23:06",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Shakira Enlists Howard G. Buffett in Effort to Build 33 Schools in Earthquake-Hit Colombia",
-        "summary": "Shakira와 관련된 주요 음악 업계 소식이 전해졌다. Shakira Enlists Howard G. Buffett in Effort to Build 33 Scho...",
-        "url": "https://consequence.net/2026/12/shakira-warren-g-buffett-colombia-earthquakes/",
-        "published_date": "2026-12-18 18:12:03",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Soulfly Announce Spring 2027 US Tour with Nailbomb and Incite",
-        "summary": "Soulfly의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://consequence.net/2026/12/soulfly-spring-2027-us-tour/",
-        "published_date": "2026-12-18 18:05:09",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Stream On This Week: Coyotes, Traitors, Ray Gunns, and Some Drunk Holiday Cheer!",
-        "summary": "Stream와 관련된 주요 음악 업계 소식이 전해졌다. Stream On This Week: Coyotes, Traitors, Ray Gunns, and Some ...",
-        "url": "https://consequence.net/2026/12/stream-on-coyote-vs-acme-traitors-ray-gunn/",
-        "published_date": "2026-12-18 18:00:29",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Dune: Part Three Screenings in China Canceled Because of Dalai Lama-Inspired Costume",
-        "summary": "Dune:와 관련된 주요 음악 업계 소식이 전해졌다. Dune: Part Three Screenings in China Canceled Because of Dal...",
-        "url": "https://consequence.net/2026/12/dune-3-china-screening-canceled-dalai-lama/",
-        "published_date": "2026-12-18 17:47:57",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Immersion – “Calling Time (On Old Religions)”",
-        "summary": "Immersion와 관련된 주요 음악 업계 소식이 전해졌다. Immersion – “Calling Time (On Old Religions)”",
-        "url": "https://stereogum.com/2571531/immersion-calling-time-on-old-religions/music/",
-        "published_date": "2026-12-18 17:39:23",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing",
-        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatr...",
-        "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/",
-        "published_date": "2026-12-18 17:33:20",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
-      },
-      {
-        "title": "Petra – “17,50”",
-        "summary": "Petra와 관련된 주요 음악 업계 소식이 전해졌다. Petra – “17,50”",
-        "url": "https://stereogum.com/2571387/petra-1750/music/",
-        "published_date": "2026-12-18 17:21:34",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Moontype – “Santa Baby 2” & “Lover Like The Corn”",
-        "summary": "Moontype와 관련된 주요 음악 업계 소식이 전해졌다. Moontype – “Santa Baby 2” & “Lover Like The Corn”",
-        "url": "https://stereogum.com/2571527/moontype-santa-baby-2-lover-like-the-corn/music/",
-        "published_date": "2026-12-18 17:21:23",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
-        "summary": "EMPIRE와 관련된 주요 음악 업계 소식이 전해졌다. EMPIRE sues Create Music Group over Lucki recordings, allegi...",
-        "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
-        "published_date": "2026-12-18 17:20:45",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
-      },
-      {
-        "title": "Ryan Gosling & Zach Shields Share First Dead Man’s Bones Live Performance In 16 Years",
-        "summary": "Ryan의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://stereogum.com/2571464/ryan-gosling-zach-shields-share-first-dead-mans-bones-live-performance-in-16-years/news/",
-        "published_date": "2026-12-18 17:13:56",
-        "category": "interview",
-        "source": "www.stereogum.com"
       }
     ],
     "insight": []
@@ -419,13 +419,12 @@
       "interview": 50
     },
     "by_source": {
-      "consequenceofsound.net": 15,
-      "www.stereogum.com": 12,
+      "consequenceofsound.net": 13,
       "www.billboard.com": 10,
-      "www.rollingstone.com": 5,
-      "www.nme.com": 4,
-      "www.musicbusinessworldwide.com": 3,
-      "pitchfork.com": 1
+      "www.stereogum.com": 10,
+      "www.nme.com": 8,
+      "www.rollingstone.com": 6,
+      "pitchfork.com": 3
     },
     "members_only_count": 0
   }
