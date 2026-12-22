@@ -1,0 +1,431 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-22T07:15:37.068480",
+    "total_news": 50,
+    "last_updated": "2026-12-22T07:15:37.068488",
+    "version": "2.0",
+    "compatible_with": "NewsSection.tsx"
+  },
+  "news": {
+    "all_articles": [],
+    "news": [],
+    "interview": [
+      {
+        "title": "Jay-Z’s Super Bowl Halftime Trailer Stars Daughter Rumi Carter",
+        "summary": "Jay-Z’s와 관련된 주요 음악 업계 소식이 전해졌다. Jay-Z’s Super Bowl Halftime Trailer Stars Daughter Rumi Cart...",
+        "url": "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-trailer-rumi-carter-1236411773/",
+        "published_date": "2026-12-22 06:04:03",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Jay-Z and Beyoncé’s Daughter Rumi Carter Narrates Trailer for Super Bowl LXI Halftime Show",
+        "summary": "Jay-Z와 관련된 주요 음악 업계 소식이 전해졌다. Jay-Z and Beyoncé’s Daughter Rumi Carter Narrates Trailer fo...",
+        "url": "https://www.rollingstone.com/music/music-news/jay-z-beyonce-daughter-rumi-carter-super-bowl-trailer-1235681520/",
+        "published_date": "2026-12-22 04:31:12",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Sony’s WH-1000XM6 Headphones Return to Record-Low $338 Ahead of Christmas",
+        "summary": "Sony’s와 관련된 주요 음악 업계 소식이 전해졌다. Sony’s WH-1000XM6 Headphones Return to Record-Low $338 Ahead...",
+        "url": "https://consequence.net/2026/12/sony-wh-1000xm6-christmas-deal-2026/",
+        "published_date": "2026-12-22 03:54:42",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Best Last-Minute Christmas Headphone Deals on Sony, Bose, and Beats",
+        "summary": "Best와 관련된 주요 음악 업계 소식이 전해졌다. Best Last-Minute Christmas Headphone Deals on Sony, Bose, an...",
+        "url": "https://consequence.net/2026/12/best-holiday-headphone-deals-2026/",
+        "published_date": "2026-12-22 03:33:42",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries",
+        "summary": "Britney와 관련된 주요 음악 업계 소식이 전해졌다. Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Ti...",
+        "url": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/",
+        "published_date": "2026-12-22 02:53:11",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More",
+        "summary": "TINI와 관련된 주요 음악 업계 소식이 전해졌다. TINI & Rodrigo De Paul Wedding Photos Shared by Guests Inclu...",
+        "url": "https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-lele-pons-greeicy-1236411708/",
+        "published_date": "2026-12-22 02:05:52",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The 40 Best Last-Minute Christmas Gifts for Parents to Shop ...",
+        "url": "https://www.billboard.com/culture/product-recommendations/best-christmas-gifts-for-parents-2026-buy-shop-online-1236374289/",
+        "published_date": "2026-12-22 01:18:55",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Britney Spears Defends Justin Timberlake & Calls Out Anyone ‘Trying to Make Us Go Head-to-Head’ After His Docuseries",
+        "summary": "Britney와 관련된 주요 음악 업계 소식이 전해졌다. Britney Spears Defends Justin Timberlake & Calls Out Anyone ...",
+        "url": "https://www.billboard.com/music/pop/britney-spears-defends-justin-timberlake-memoir-regrets-1236411685/",
+        "published_date": "2026-12-22 01:00:44",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: ‘Music Has Given Me a Beautiful Life’",
+        "summary": "Sergio가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://www.billboard.com/music/latin/sergio-dias-os-mutantes-retires-atypical-parkinsonism-1236411664/",
+        "published_date": "2026-12-22 00:01:12",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Nancy Sinatra, Barry Gibb, and More Remember Frankie Valli: ‘One of the Greatest Singers of All Time’",
+        "summary": "Nancy와 관련된 주요 음악 업계 소식이 전해졌다. Nancy Sinatra, Barry Gibb, and More Remember Frankie Valli: ...",
+        "url": "https://www.rollingstone.com/music/music-news/frankie-valli-tributes-nancy-sinatra-barry-gibb-1235681143/",
+        "published_date": "2026-12-21 23:17:10",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
+        "summary": "The가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/",
+        "published_date": "2026-12-21 22:38:25",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup: Here’s What They Will Sing",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’...",
+        "url": "https://www.billboard.com/music/music-news/womack-sisters-dick-clarks-new-years-rockin-eve-2026-lineup-1236411630/",
+        "published_date": "2026-12-21 22:34:53",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Chairlift’s Patrick Wimberly Announces New Digital Album Format ALBM",
+        "summary": "Chairlift’s가 새 앨범 발매 소식을 공개했다. 팬들과 업계의 큰 관심을 받고 있다.",
+        "url": "https://stereogum.com/2575902/chairlifts-patrick-wimberly-announces-new-digital-album-format-albm/news/",
+        "published_date": "2026-12-21 21:58:10",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina",
+        "summary": "Paulo와 관련된 주요 음악 업계 소식이 전해졌다. Paulo Londra & Martina Quetglas Marry in an Intimate Ceremon...",
+        "url": "https://www.billboard.com/music/latin/paulo-londra-martina-quetglas-married-1236411502/",
+        "published_date": "2026-12-21 21:11:25",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Chris...",
+        "url": "https://pitchfork.com/story/the-waitresses-chris-butler-gwen-stefani-ripped-off-christmas-wrapping/",
+        "published_date": "2026-12-21 20:45:28",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott",
+        "summary": "Every와 관련된 주요 음악 업계 소식이 전해졌다. Every Woman Nick Cannon Has Had Kids With, From Mariah Carey...",
+        "url": "https://www.billboard.com/lists/nick-cannon-baby-mamas-women-he-has-kids-with/",
+        "published_date": "2026-12-21 20:44:59",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis",
+        "summary": "Os와 관련된 주요 음악 업계 소식이 전해졌다. Os Mutantes Co-Founder Sérgio Dias Retires From Music Follow...",
+        "url": "https://www.rollingstone.com/music/music-news/os-mutantes-sergio-dias-retirement-atypical-parkinsonism-1235680797/",
+        "published_date": "2026-12-21 20:44:57",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Frankie Valli’s Cause of Death Revealed",
+        "summary": "Frankie와 관련된 주요 음악 업계 소식이 전해졌다. Frankie Valli’s Cause of Death Revealed",
+        "url": "https://www.rollingstone.com/music/music-news/frankie-valli-cause-of-death-revealed-1235681073/",
+        "published_date": "2026-12-21 20:33:23",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "The Best Home Saunas To Turn Your Home Into a Relaxing Spa",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Best Home Saunas To Turn Your Home Into a Relaxing Spa",
+        "url": "https://www.billboard.com/culture/product-recommendations/best-home-saunas-to-buy-1235610169/",
+        "published_date": "2026-12-21 20:31:54",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Mike Patton Mourns Sudden Passing of Former NHL Goalie Antti Niemi",
+        "summary": "Mike와 관련된 주요 음악 업계 소식이 전해졌다. Mike Patton Mourns Sudden Passing of Former NHL Goalie Antti...",
+        "url": "https://consequence.net/2026/12/mike-patton-mourns-former-nhl-goalie-antti-niemi/",
+        "published_date": "2026-12-21 20:04:03",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life",
+        "summary": "Jason와 관련된 주요 음악 업계 소식이 전해졌다. Jason Momoa Calls “Back to the Beginning” One of the Greates...",
+        "url": "https://consequence.net/2026/12/jason-momoa-back-to-the-beginning-greatest-moment/",
+        "published_date": "2026-12-21 19:40:15",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Os Mutantes’ Sérgio Dias Announces Retirement From Performing",
+        "summary": "Os가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://stereogum.com/2575644/os-mutantes-sergio-dias-announces-retirement-from-performing/news/",
+        "published_date": "2026-12-21 18:43:13",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Jack Black and The Rock Blown Away by “Final Countdown” Flashmob Performance at Jumanji Premiere",
+        "summary": "Jack Black와 관련된 주요 음악 업계 소식이 전해졌다. Jack Black and The Rock Blown Away by “Final Countdown” Flas...",
+        "url": "https://consequence.net/2026/12/jack-black-the-rock-final-countdown-flashmob-jumanji-premiere/",
+        "published_date": "2026-12-21 18:32:13",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Bask In The Low-Key Splendor Of Danny Paul Grody’s Furniture Music III",
+        "summary": "Bask와 관련된 주요 음악 업계 소식이 전해졌다. Bask In The Low-Key Splendor Of Danny Paul Grody’s Furniture...",
+        "url": "https://stereogum.com/2575640/bask-in-the-low-key-splendor-of-danny-paul-grodys-furniture-music-iii/music/",
+        "published_date": "2026-12-21 18:26:21",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Taskmaster Announces 2027-2028 North American Live Tour Dates",
+        "summary": "Taskmaster가 새로운 투어 계획을 발표했다. 콘서트 일정이 곧 공개될 예정이다.",
+        "url": "https://consequence.net/2026/12/taskmaster-live-tour-dates-north-america/",
+        "published_date": "2026-12-21 18:06:45",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Faye Wong, a Phoebe Bridgers Remix, and More: This Week’s Pitchfork Selects Playlist",
+        "summary": "Faye Wong,와 관련된 주요 음악 업계 소식이 전해졌다. Faye Wong, a Phoebe Bridgers Remix, and More: This Week’s Pi...",
+        "url": "https://pitchfork.com/story/faye-wong-a-phoebe-bridgers-remix-and-more-this-weeks-pitchfork-selects-playlist/",
+        "published_date": "2026-12-21 17:40:42",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Knifeplay Update Christmas EP With Cover Of “There’s Always Tomorrow” From Rudolph The Red-Nosed Reindeer",
+        "summary": "Knifeplay와 관련된 주요 음악 업계 소식이 전해졌다. Knifeplay Update Christmas EP With Cover Of “There’s Always ...",
+        "url": "https://stereogum.com/2575573/knifeplay-update-christmas-ep-with-cover-of-theres-always-tomorrow-from-rudolph-the-red-nosed-reindeer/music/",
+        "published_date": "2026-12-21 17:21:51",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "The Smashing Pumpkins to perform on ‘Dick Clark’s New Year’s Rockin’ Eve’ – with My Chemical Romance’s Frank Iero on guitar",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Smashing Pumpkins to perform on ‘Dick Clark’s New Year’s...",
+        "url": "https://www.nme.com/news/music/the-smashing-pumpkins-to-perform-on-dick-clarks-new-years-rockin-eve-with-my-chemical-romances-frank-iero-on-guitar-3979551",
+        "published_date": "2026-12-21 17:17:25",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Smashing Pumpkins to Play Dick Clark’s New Year’s Rockin’ Eve with My Chemical Romance Guitarist",
+        "summary": "Smashing와 관련된 주요 음악 업계 소식이 전해졌다. Smashing Pumpkins to Play Dick Clark’s New Year’s Rockin’ Ev...",
+        "url": "https://consequence.net/2026/12/smashing-pumpkins-dick-clarks-new-years-rockin-eve-mcr/",
+        "published_date": "2026-12-21 17:09:43",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Track Star Has Found Its Ultimate Ringer in a Six-Year-Old Kid Named Jonah",
+        "summary": "Track Star가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://consequence.net/2026/12/track-star-jonah/",
+        "published_date": "2026-12-21 16:50:42",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Frank Carter Reunites With Gallows Following Abbreviated Sex Pistols Farewell",
+        "summary": "Frank와 관련된 주요 음악 업계 소식이 전해졌다. Frank Carter Reunites With Gallows Following Abbreviated Sex...",
+        "url": "https://stereogum.com/2575515/frank-carter-reunites-with-gallows-following-abbreviated-sex-pistols-farewell/music/",
+        "published_date": "2026-12-21 16:40:39",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Sierra Hull & S.G. Goodman on Dolly Parton, the Butthole Surfers, and Breaking Genre Boundaries: Podcast",
+        "summary": "Sierra Hull와 관련된 주요 음악 업계 소식이 전해졌다. Sierra Hull & S.G. Goodman on Dolly Parton, the Butthole Sur...",
+        "url": "https://consequence.net/2026/12/sierra-hull-sg-goodman-interview-podcast/",
+        "published_date": "2026-12-21 16:25:26",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Singer James LaBrie Says New Dream Theater Album Arriving in September 2027",
+        "summary": "Singer James가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://consequence.net/2026/12/dream-theater-new-album-september-2027/",
+        "published_date": "2026-12-21 16:12:06",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "How Much Art Announce Debut EP Public Relations: Hear “How Much Art (II)”",
+        "summary": "How와 관련된 주요 음악 업계 소식이 전해졌다. How Much Art Announce Debut EP Public Relations: Hear “How M...",
+        "url": "https://stereogum.com/2575508/how-much-art-announce-debut-ep-public-relations-hear-how-much-art-ii/music/",
+        "published_date": "2026-12-21 16:09:20",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Even RUSH Think Angine de Poitrine Are “Addictive to Watch”",
+        "summary": "Even와 관련된 주요 음악 업계 소식이 전해졌다. Even RUSH Think Angine de Poitrine Are “Addictive to Watch”",
+        "url": "https://consequence.net/2026/12/angine-de-poitrine-rush-interview/",
+        "published_date": "2026-12-21 15:59:28",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Frankie Valli’s Four Seasons Bandmate Bob Gaudio Pays Tribute: ‘There Was No Voice Like His’",
+        "summary": "Frankie와 관련된 주요 음악 업계 소식이 전해졌다. Frankie Valli’s Four Seasons Bandmate Bob Gaudio Pays Tribut...",
+        "url": "https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-bob-gaudio-tribute-1235680436/",
+        "published_date": "2026-12-21 15:54:10",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Faith No More Perform 18-Song Set at First Show in More Than a Decade: Setlist",
+        "summary": "Faith와 관련된 주요 음악 업계 소식이 전해졌다. Faith No More Perform 18-Song Set at First Show in More Than...",
+        "url": "https://consequence.net/2026/12/faith-no-more-first-show-more-than-a-decade-setlist/",
+        "published_date": "2026-12-21 15:52:28",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
+        "summary": "A와 관련된 주요 음악 업계 소식이 전해졌다. A Drone Hit a Chainsmoker in the Head During a Festival Perf...",
+        "url": "https://www.rollingstone.com/music/music-news/the-chainsmokers-drew-taggart-drone-festival-1235680404/",
+        "published_date": "2026-12-21 15:37:27",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "The Waitresses’ Chris Butler On “Christmas Wrapping” Copycats, Loving Olivia Rodrigo, And The Royalties That Bought Jeffrey Dahmer’s Childhood Home",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Waitresses’ Chris Butler On “Christmas Wrapping” Copycat...",
+        "url": "https://stereogum.com/2571379/the-waitresses-chris-butler-on-christmas-wrapping-copycats-loving-olivia-rodrigo-and-the-royalties-that-bought-jeffrey-dahmers-childhood-home/interviews/qa/",
+        "published_date": "2026-12-21 15:30:00",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Kendrick Lamar’s movie with ‘South Park’ creators no longer going ahead",
+        "summary": "Kendrick와 관련된 주요 음악 업계 소식이 전해졌다. Kendrick Lamar’s movie with ‘South Park’ creators no longer ...",
+        "url": "https://www.nme.com/news/film/kendrick-lamars-movie-with-south-park-creators-no-longer-going-ahead-3979520",
+        "published_date": "2026-12-21 15:25:58",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Frankie Valli Dead At 92",
+        "summary": "Frankie와 관련된 주요 음악 업계 소식이 전해졌다. Frankie Valli Dead At 92",
+        "url": "https://stereogum.com/2575413/frankie-valli-dead-at-92/news/",
+        "published_date": "2026-12-21 15:25:06",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Of Course, Rosalía’s LUX Concert Film Is a Mesmerizing Watch: Review",
+        "summary": "Of의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/rosalia-lux-concert-film-review/",
+        "published_date": "2026-12-21 15:20:38",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Fievel Is Glauque Break Up",
+        "summary": "Fievel와 관련된 주요 음악 업계 소식이 전해졌다. Fievel Is Glauque Break Up",
+        "url": "https://pitchfork.com/story/fievel-is-glauque-break-up/",
+        "published_date": "2026-12-21 14:55:23",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Frankie Valli Dies at 92",
+        "summary": "Frankie Valli와 관련된 주요 음악 업계 소식이 전해졌다. Frankie Valli Dies at 92",
+        "url": "https://pitchfork.com/story/frankie-valli-dies-at-92/",
+        "published_date": "2026-12-21 14:54:22",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show",
+        "summary": "Gallows와 관련된 주요 음악 업계 소식이 전해졌다. Gallows Reunite with Frank Carter, Release Two Songs and Ann...",
+        "url": "https://consequence.net/2026/12/gallows-reunite-frank-carter/",
+        "published_date": "2026-12-21 14:47:49",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "One in five songs listened to this week will be Christmas songs",
+        "summary": "One와 관련된 주요 음악 업계 소식이 전해졌다. One in five songs listened to this week will be Christmas so...",
+        "url": "https://www.nme.com/news/music/one-in-five-songs-listened-to-this-week-will-be-christmas-songs-3979521",
+        "published_date": "2026-12-21 14:42:16",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "The Number Ones: Nicki Minaj’s “Super Freaky Girl”",
+        "summary": "The가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://stereogum.com/2534832/the-number-ones-nicki-minajs-super-freaky-girl/columns/the-number-ones/",
+        "published_date": "2026-12-21 14:34:29",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Lily Allen admits she has no desire “to be bigger” as she reflects on “wild ride” of ‘West End Girl’",
+        "summary": "Lily와 관련된 주요 음악 업계 소식이 전해졌다. Lily Allen admits she has no desire “to be bigger” as she re...",
+        "url": "https://www.nme.com/news/music/lily-allen-admits-she-has-no-desire-to-be-bigger-as-she-reflects-on-wild-ride-of-west-end-girl-3979499",
+        "published_date": "2026-12-21 14:18:12",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Ticketmaster’s Holiday Sale Offers Half-Price and Two-for-One Tickets",
+        "summary": "Ticketmaster’s와 관련된 주요 음악 업계 소식이 전해졌다. Ticketmaster’s Holiday Sale Offers Half-Price and Two-for-On...",
+        "url": "https://consequence.net/2026/12/ticketmaster-holiday-ticket-deal-2026/",
+        "published_date": "2026-12-21 14:09:22",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Oasis fan accused of exaggerating hearing loss after attending reunion gig awarded over £1million in NHS compensation",
+        "summary": "Oasis와 관련된 주요 음악 업계 소식이 전해졌다. Oasis fan accused of exaggerating hearing loss after attendi...",
+        "url": "https://www.nme.com/news/music/oasis-fan-accused-exaggerating-hearing-loss-reunion-gig-awarded-1million-nhs-3979513",
+        "published_date": "2026-12-21 13:32:21",
+        "category": "interview",
+        "source": "www.nme.com"
+      }
+    ],
+    "insight": []
+  },
+  "summary": {
+    "total_count": 50,
+    "by_category": {
+      "interview": 50
+    },
+    "by_source": {
+      "consequenceofsound.net": 15,
+      "www.billboard.com": 9,
+      "www.stereogum.com": 9,
+      "www.rollingstone.com": 8,
+      "www.nme.com": 5,
+      "pitchfork.com": 4
+    },
+    "members_only_count": 0
+  }
+}
