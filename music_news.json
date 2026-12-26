@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-25T07:19:23.040445",
+    "generated_at": "2026-12-26T06:56:54.494881",
     "total_news": 50,
-    "last_updated": "2026-12-25T07:19:23.040455",
+    "last_updated": "2026-12-26T06:56:54.494889",
     "version": "2.0",
     "compatible_with": "NewsSection.tsx"
   },
@@ -10,6 +10,134 @@
     "all_articles": [],
     "news": [],
     "interview": [
+      {
+        "title": "Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game: Watch",
+        "summary": "Zakk와 관련된 주요 음악 업계 소식이 전해졌다. Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game:...",
+        "url": "https://consequence.net/2026/12/zakk-wylde-shreds-national-anthem-seahawks-rams-game/",
+        "published_date": "2026-12-26 01:47:22",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free",
+        "summary": "Los의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/",
+        "published_date": "2026-12-25 23:15:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Jane Remover – “Push”",
+        "summary": "Jane와 관련된 주요 음악 업계 소식이 전해졌다. Jane Remover – “Push”",
+        "url": "https://stereogum.com/2644808/jane-remover-push/music/",
+        "published_date": "2026-12-25 19:08:47",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Harry Potter the TV Show Is a Poison Pill of Nostalgia",
+        "summary": "Harry와 관련된 주요 음악 업계 소식이 전해졌다. Harry Potter the TV Show Is a Poison Pill of Nostalgia",
+        "url": "https://consequence.net/2026/12/harry-potter-tv-show-jk-rowling/",
+        "published_date": "2026-12-25 17:00:39",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Califone Surprise-Release Deceleration Three 23 Years After Previous Installment",
+        "summary": "Califone와 관련된 주요 음악 업계 소식이 전해졌다. Califone Surprise-Release Deceleration Three 23 Years After ...",
+        "url": "https://stereogum.com/2644799/califone-surprise-release-deceleration-three-23-years-after-previous-installment/music/",
+        "published_date": "2026-12-25 16:47:56",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Forever No. 1: Frankie Valli, ‘Grease’",
+        "summary": "Forever와 관련된 주요 음악 업계 소식이 전해졌다. Forever No. 1: Frankie Valli, ‘Grease’",
+        "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
+        "published_date": "2026-12-25 15:12:55",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One",
+        "summary": "Wham!’s가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
+        "published_date": "2026-12-25 15:10:10",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
+        "summary": "Norbert Putnam,와 관련된 주요 음악 업계 소식이 전해졌다. Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Pr...",
+        "url": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/",
+        "published_date": "2026-12-25 15:04:04",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
+        "summary": "Fuerza와 관련된 주요 음악 업계 소식이 전해졌다. Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino &...",
+        "url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
+        "published_date": "2026-12-25 15:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
+        "summary": "‘Dunk와 관련된 주요 음악 업계 소식이 전해졌다. ‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knick...",
+        "url": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
+        "published_date": "2026-12-25 15:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Was Mariah Carey’s 1996 the End of the First Part of Her Career? (Greatest Pop Stars Podcast)",
+        "summary": "Was Mariah와 관련된 주요 음악 업계 소식이 전해졌다. Was Mariah Carey’s 1996 the End of the First Part of Her Car...",
+        "url": "https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/",
+        "published_date": "2026-12-25 14:55:52",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Cloud Nothings’ Dylan Baldi Shares Demos Comp What Can I Even Do With These",
+        "summary": "Cloud와 관련된 주요 음악 업계 소식이 전해졌다. Cloud Nothings’ Dylan Baldi Shares Demos Comp What Can I Eve...",
+        "url": "https://stereogum.com/2644701/cloud-nothings-dylan-baldi-shares-demos-comp-what-can-i-even-do-with-these/music/",
+        "published_date": "2026-12-25 14:13:10",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Lana Del Rey Previews New Ballad, Promises More On New Year’s Eve",
+        "summary": "Lana와 관련된 주요 음악 업계 소식이 전해졌다. Lana Del Rey Previews New Ballad, Promises More On New Year’...",
+        "url": "https://stereogum.com/2644697/lana-del-rey-previews-new-ballad-promises-more-on-new-years-eve/news/",
+        "published_date": "2026-12-25 14:01:45",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "NBA on Christmas Day 2026: Here’s Where to Watch Games Live Online Free",
+        "summary": "NBA의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/culture/product-recommendations/nba-on-christmas-day-watch-games-live-espn-online-free-1236411305/",
+        "published_date": "2026-12-25 14:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Disney Parks Magical Christmas Day Parade 2026: Here’s Where to Watch Online for Free",
+        "summary": "Disney와 관련된 주요 음악 업계 소식이 전해졌다. Disney Parks Magical Christmas Day Parade 2026: Here’s Where...",
+        "url": "https://www.billboard.com/culture/product-recommendations/disney-parks-magical-christmas-day-parade-2026-watch-free-1236413003/",
+        "published_date": "2026-12-25 13:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Rosalía releases ‘Lux’ world tour concert film for Christmas – here’s how to watch",
+        "summary": "Rosalía가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904",
+        "published_date": "2026-12-25 08:04:39",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
       {
         "title": "U2’s Bono and The Edge release Christmas special featuring unseen Glen Hansard performances",
         "summary": "U2’s의 새로운 협업 프로젝트 소식이 공개되었다. 음악 팬들의 기대감이 높아지고 있다.",
@@ -59,14 +187,6 @@
         "source": "pitchfork.com"
       },
       {
-        "title": "JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’",
-        "summary": "JISOO가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
-        "url": "https://www.billboard.com/music/pop/jisoo-blur-debut-solo-album-release-date-1236413508/",
-        "published_date": "2026-12-24 21:43:58",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
         "title": "Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
         "summary": "Robert와 관련된 주요 음악 업계 소식이 전해졌다. Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 7...",
         "url": "https://www.rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433/",
@@ -75,60 +195,12 @@
         "source": "www.rollingstone.com"
       },
       {
-        "title": "Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut",
-        "summary": "Noah의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.billboard.com/music/chart-beat/noah-kahan-live-from-the-great-divide-no-1-billboard-chart-1236413441/",
-        "published_date": "2026-12-24 20:02:09",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
         "title": "From Pearl Jam to Phish, Nugs’ $100 Holiday Deal Gets You Unlimited Access to Stream Live Shows Online",
         "summary": "From의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
         "url": "https://www.rollingstone.com/music/music-news/nugs-subscription-deal-offer-dec-2026-live-concert-streaming-1235683430/",
         "published_date": "2026-12-24 19:40:57",
         "category": "interview",
         "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’",
-        "summary": "Brooks와 관련된 주요 음악 업계 소식이 전해졌다. Brooks & Dunn Share Details About New Album: ‘It’s a Real Ch...",
-        "url": "https://www.billboard.com/music/country/brooks-dunn-new-album-details-interview-new-years-eve-1236413359/",
-        "published_date": "2026-12-24 19:33:06",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "2 Chainz Teases Two New Albums for 2027: ‘They’re Done’",
-        "summary": "2와 관련된 주요 음악 업계 소식이 전해졌다. 2 Chainz Teases Two New Albums for 2027: ‘They’re Done’",
-        "url": "https://www.billboard.com/music/rb-hip-hop/2-chainz-new-music-2027-1236413344/",
-        "published_date": "2026-12-24 18:21:12",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Tragedy Khadafi, New York Rap Architect, Dies at 55",
-        "summary": "Tragedy와 관련된 주요 음악 업계 소식이 전해졌다. Tragedy Khadafi, New York Rap Architect, Dies at 55",
-        "url": "https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/",
-        "published_date": "2026-12-24 17:47:39",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’",
-        "summary": "Forever와 관련된 주요 음악 업계 소식이 전해졌다. Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’",
-        "url": "https://www.billboard.com/music/chart-beat/frankie-valli-my-eyes-adored-you-forever-number-one-1236413082/",
-        "published_date": "2026-12-24 17:35:58",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "‘One-Punch Man’ Vol. 38 Tops Billboard Japan Book Hot 100",
-        "summary": "‘One-Punch가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
-        "url": "https://www.billboard.com/music/chart-beat/one-punch-man-vol-38-japan-book-hot-100-1236413338/",
-        "published_date": "2026-12-24 17:32:56",
-        "category": "interview",
-        "source": "www.billboard.com"
       },
       {
         "title": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
@@ -337,78 +409,6 @@
         "published_date": "2026-12-23 16:34:36",
         "category": "interview",
         "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Queensbridge Rapper Tragedy Khadafi Dead At 55",
-        "summary": "Queensbridge와 관련된 주요 음악 업계 소식이 전해졌다. Queensbridge Rapper Tragedy Khadafi Dead At 55",
-        "url": "https://stereogum.com/2639784/queensbridge-rapper-tragedy-khadafi-dead-at-55/news/",
-        "published_date": "2026-12-23 16:32:07",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Wham! lead in race for 2026 UK Christmas Number One – see all the contenders",
-        "summary": "Wham!가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
-        "url": "https://www.nme.com/news/music/wham-lead-in-race-for-2026-uk-christmas-number-one-see-all-the-contenders-3979795",
-        "published_date": "2026-12-23 15:49:27",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Obsession Director Curry Barker Unveils Trailer for Next Movie Anything But Ghosts: Watch",
-        "summary": "Obsession가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
-        "url": "https://consequence.net/2026/12/anything-but-ghosts-trailer-curry-barker/",
-        "published_date": "2026-12-23 15:19:59",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "The Blue Nile Co-Founder Robert Bell Dead At 74",
-        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Blue Nile Co-Founder Robert Bell Dead At 74",
-        "url": "https://stereogum.com/2639768/the-blue-nile-co-founder-robert-bell-dead-at-74/news/",
-        "published_date": "2026-12-23 14:52:49",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Robert Bell, founding member of The Blue Nile, dies aged 74",
-        "summary": "Robert Bell,와 관련된 주요 음악 업계 소식이 전해졌다. Robert Bell, founding member of The Blue Nile, dies aged 74",
-        "url": "https://www.nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
-        "published_date": "2026-12-23 14:36:20",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Charli XCX Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
-        "summary": "Charli와 관련된 주요 음악 업계 소식이 전해졌다. Charli XCX Rebukes Sky Ferreira’s “Destructive” Claims Over ...",
-        "url": "https://pitchfork.com/story/charli-xcx-rebukes-sky-ferreiras-destructive-claims-over-wuthering-heights-demos/",
-        "published_date": "2026-12-23 12:25:25",
-        "category": "interview",
-        "source": "pitchfork.com"
-      },
-      {
-        "title": "Lizzo sued by Big Freedia over ‘unlicensed’ interpolation and voice sample on ‘My Face Hurts From Smiling’ mixtape",
-        "summary": "Lizzo와 관련된 주요 음악 업계 소식이 전해졌다. Lizzo sued by Big Freedia over ‘unlicensed’ interpolation an...",
-        "url": "https://www.musicbusinessworldwide.com/lizzo-sued-by-big-freedia-over-unlicensed-interpolation-and-voice-sample-on-my-face-hurts-from-smiling-mixtape/",
-        "published_date": "2026-12-23 09:49:31",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
-      },
-      {
-        "title": "US musicians’ union moves to expand AI lawsuit against Universal and Warner, citing Universal’s Spotify and TYGER deals",
-        "summary": "US musicians’가 새로운 음악 계약을 체결했다고 발표되었다. 이번 파트너십은 아티스트의 향후 활동에 긍정적 영향을 미칠 전망이다.",
-        "url": "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/",
-        "published_date": "2026-12-23 09:49:14",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
-      },
-      {
-        "title": "Chuck Schumer warns StubHub he’ll call in the FTC unless it drops new arbitration terms",
-        "summary": "Chuck가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
-        "url": "https://www.musicbusinessworldwide.com/chuck-schumer-warns-stubhub-hell-call-in-the-ftc-unless-it-drops-new-arbitration-terms/",
-        "published_date": "2026-12-23 09:48:55",
-        "category": "interview",
-        "source": "www.musicbusinessworldwide.com"
       }
     ],
     "insight": []
@@ -419,13 +419,12 @@
       "interview": 50
     },
     "by_source": {
-      "www.nme.com": 10,
+      "consequenceofsound.net": 11,
       "www.billboard.com": 10,
-      "consequenceofsound.net": 10,
-      "www.stereogum.com": 8,
-      "pitchfork.com": 5,
-      "www.rollingstone.com": 4,
-      "www.musicbusinessworldwide.com": 3
+      "www.stereogum.com": 10,
+      "www.nme.com": 10,
+      "www.rollingstone.com": 5,
+      "pitchfork.com": 4
     },
     "members_only_count": 0
   }
