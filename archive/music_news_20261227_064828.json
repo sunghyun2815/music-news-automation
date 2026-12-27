@@ -1,0 +1,431 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-27T06:48:28.001502",
+    "total_news": 50,
+    "last_updated": "2026-12-27T06:48:28.001510",
+    "version": "2.0",
+    "compatible_with": "NewsSection.tsx"
+  },
+  "news": {
+    "all_articles": [],
+    "news": [],
+    "interview": [
+      {
+        "title": "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
+        "summary": "Greg와 관련된 주요 음악 업계 소식이 전해졌다. Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, D...",
+        "url": "https://consequence.net/2026/12/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead/",
+        "published_date": "2026-12-27 02:18:14",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
+        "summary": "Lana와 관련된 주요 음악 업계 소식이 전해졌다. Lana Del Rey Teases New Ballad, Says There’s More to Come on...",
+        "url": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
+        "published_date": "2026-12-27 00:18:23",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
+        "summary": "Ye와 관련된 주요 음악 업계 소식이 전해졌다. Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Stud...",
+        "url": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
+        "published_date": "2026-12-26 21:49:28",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
+        "summary": "Doja Cat가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+        "published_date": "2026-12-26 20:40:26",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
+        "summary": "Doja가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
+        "published_date": "2026-12-26 20:35:55",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Everything We Know About Lana Del Rey’s Tenth Album",
+        "summary": "Everything We가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
+        "published_date": "2026-12-26 19:45:55",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Doja Cat Drops Surprise Mixtape GIRLJUNK",
+        "summary": "Doja가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/",
+        "published_date": "2026-12-26 19:43:26",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "North Carolina vs. Illinois Livestream: How to Watch the Duke’s Mayo Bowl Streaming Online Free",
+        "summary": "North의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/culture/product-recommendations/north-carolina-illinois-stream-dukes-mayo-bowl-online-free-1236413542/",
+        "published_date": "2026-12-26 18:58:45",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
+        "summary": "Mariah와 관련된 주요 음악 업계 소식이 전해졌다. Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her F...",
+        "url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
+        "published_date": "2026-12-26 18:55:14",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material",
+        "summary": "Doja가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://consequence.net/2026/12/doja-cat-girljunk-mixtape-unreleased-material/",
+        "published_date": "2026-12-26 18:04:32",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Beats Headphones Are Still Up to 50% Off After Christmas",
+        "summary": "Beats와 관련된 주요 음악 업계 소식이 전해졌다. Beats Headphones Are Still Up to 50% Off After Christmas",
+        "url": "https://consequence.net/2026/12/beats-headphones-holiday-deals-2026/",
+        "published_date": "2026-12-26 17:37:21",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "China Cancels Traveling Production of Hamilton",
+        "summary": "China Cancels와 관련된 주요 음악 업계 소식이 전해졌다. China Cancels Traveling Production of Hamilton",
+        "url": "https://consequence.net/2026/12/china-cancels-traveling-production-of-hamilton/",
+        "published_date": "2026-12-26 17:32:11",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Best After-Christmas Kindle Deals Still Live on Amazon",
+        "summary": "Best의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/best-holiday-kindle-deals-2026/",
+        "published_date": "2026-12-26 17:25:00",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "These Are the After-Christmas Deals I’d Actually Buy",
+        "summary": "These와 관련된 주요 음악 업계 소식이 전해졌다. These Are the After-Christmas Deals I’d Actually Buy",
+        "url": "https://consequence.net/2026/12/best-holiday-deals-2026-editors-picks/",
+        "published_date": "2026-12-26 16:50:01",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Best After-Christmas Bluetooth Speaker Deals: Save on Bose, JBL, and Beats",
+        "summary": "Best와 관련된 주요 음악 업계 소식이 전해졌다. Best After-Christmas Bluetooth Speaker Deals: Save on Bose, ...",
+        "url": "https://consequence.net/2026/12/best-holiday-bluetooth-speaker-deals-2026/",
+        "published_date": "2026-12-26 16:25:22",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
+        "summary": "Wham!’s ‘Last가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
+        "published_date": "2026-12-26 15:48:59",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game: Watch",
+        "summary": "Zakk와 관련된 주요 음악 업계 소식이 전해졌다. Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game:...",
+        "url": "https://consequence.net/2026/12/zakk-wylde-shreds-national-anthem-seahawks-rams-game/",
+        "published_date": "2026-12-26 01:47:22",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free",
+        "summary": "Los의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/",
+        "published_date": "2026-12-25 23:15:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Jane Remover – “Push”",
+        "summary": "Jane와 관련된 주요 음악 업계 소식이 전해졌다. Jane Remover – “Push”",
+        "url": "https://stereogum.com/2644808/jane-remover-push/music/",
+        "published_date": "2026-12-25 19:08:47",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Harry Potter the TV Show Is a Poison Pill of Nostalgia",
+        "summary": "Harry와 관련된 주요 음악 업계 소식이 전해졌다. Harry Potter the TV Show Is a Poison Pill of Nostalgia",
+        "url": "https://consequence.net/2026/12/harry-potter-tv-show-jk-rowling/",
+        "published_date": "2026-12-25 17:00:39",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Califone Surprise-Release Deceleration Three 23 Years After Previous Installment",
+        "summary": "Califone와 관련된 주요 음악 업계 소식이 전해졌다. Califone Surprise-Release Deceleration Three 23 Years After ...",
+        "url": "https://stereogum.com/2644799/califone-surprise-release-deceleration-three-23-years-after-previous-installment/music/",
+        "published_date": "2026-12-25 16:47:56",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Forever No. 1: Frankie Valli, ‘Grease’",
+        "summary": "Forever와 관련된 주요 음악 업계 소식이 전해졌다. Forever No. 1: Frankie Valli, ‘Grease’",
+        "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
+        "published_date": "2026-12-25 15:12:55",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One",
+        "summary": "Wham!’s가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
+        "published_date": "2026-12-25 15:10:10",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
+        "summary": "Norbert와 관련된 주요 음악 업계 소식이 전해졌다. Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Pr...",
+        "url": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/",
+        "published_date": "2026-12-25 15:04:04",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
+        "summary": "Fuerza와 관련된 주요 음악 업계 소식이 전해졌다. Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino &...",
+        "url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
+        "published_date": "2026-12-25 15:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
+        "summary": "‘Dunk와 관련된 주요 음악 업계 소식이 전해졌다. ‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knick...",
+        "url": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
+        "published_date": "2026-12-25 15:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Cloud Nothings’ Dylan Baldi Shares Demos Comp What Can I Even Do With These",
+        "summary": "Cloud와 관련된 주요 음악 업계 소식이 전해졌다. Cloud Nothings’ Dylan Baldi Shares Demos Comp What Can I Eve...",
+        "url": "https://stereogum.com/2644701/cloud-nothings-dylan-baldi-shares-demos-comp-what-can-i-even-do-with-these/music/",
+        "published_date": "2026-12-25 14:13:10",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Lana Del Rey Previews New Ballad, Promises More On New Year’s Eve",
+        "summary": "Lana와 관련된 주요 음악 업계 소식이 전해졌다. Lana Del Rey Previews New Ballad, Promises More On New Year’...",
+        "url": "https://stereogum.com/2644697/lana-del-rey-previews-new-ballad-promises-more-on-new-years-eve/news/",
+        "published_date": "2026-12-25 14:01:45",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Rosalía releases ‘Lux’ world tour concert film for Christmas – here’s how to watch",
+        "summary": "Rosalía가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904",
+        "published_date": "2026-12-25 08:04:39",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "U2’s Bono and The Edge release Christmas special featuring unseen Glen Hansard performances",
+        "summary": "U2’s의 새로운 협업 프로젝트 소식이 공개되었다. 음악 팬들의 기대감이 높아지고 있다.",
+        "url": "https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900",
+        "published_date": "2026-12-25 07:12:37",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "The Blue Nile’s Robert Bell Dies at 74",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Blue Nile’s Robert Bell Dies at 74",
+        "url": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/",
+        "published_date": "2026-12-24 22:45:07",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
+        "summary": "Jungle와 관련된 주요 음악 업계 소식이 전해졌다. Jungle Brothers’ DJ Sammy B Dies at 59",
+        "url": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
+        "published_date": "2026-12-24 22:31:32",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
+        "summary": "Robert와 관련된 주요 음악 업계 소식이 전해졌다. Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 7...",
+        "url": "https://www.rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433/",
+        "published_date": "2026-12-24 20:11:08",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "From Pearl Jam to Phish, Nugs’ $100 Holiday Deal Gets You Unlimited Access to Stream Live Shows Online",
+        "summary": "From의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.rollingstone.com/music/music-news/nugs-subscription-deal-offer-dec-2026-live-concert-streaming-1235683430/",
+        "published_date": "2026-12-24 19:40:57",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
+        "summary": "Listen to가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/",
+        "published_date": "2026-12-24 17:09:26",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "The Top 40 Pop Songs Of 2026",
+        "summary": "The가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://stereogum.com/2640975/the-top-40-pop-songs-of-2026/lists/year-in-review/2026-in-review/",
+        "published_date": "2026-12-24 16:29:31",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Zakk Wylde to Perform National Anthem at Seahawks-Rams Christmas Day Game",
+        "summary": "Zakk와 관련된 주요 음악 업계 소식이 전해졌다. Zakk Wylde to Perform National Anthem at Seahawks-Rams Chris...",
+        "url": "https://consequence.net/2026/12/zakk-wylde-national-anthem-seahawks-rams-christmas-day-game/",
+        "published_date": "2026-12-24 15:55:05",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "DJ Sabrina The Teenage DJ Releases New Album Mystic",
+        "summary": "DJ가 새 앨범을 발매했다. 이번 릴리스는 아티스트의 대표작이 될 것으로 기대된다.",
+        "url": "https://stereogum.com/2641804/dj-sabrina-the-teenage-dj-releases-new-album-mystic/music/",
+        "published_date": "2026-12-24 15:40:09",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Shane MacGowan: The Drunk Poet Who Saved Christmas",
+        "summary": "Shane와 관련된 주요 음악 업계 소식이 전해졌다. Shane MacGowan: The Drunk Poet Who Saved Christmas",
+        "url": "https://consequence.net/2026/12/shane-macgowan-fairytale-of-new-york/",
+        "published_date": "2026-12-24 15:28:22",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80,000 Petition Signatures",
+        "summary": "Birmingham와 관련된 주요 음악 업계 소식이 전해졌다. Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80...",
+        "url": "https://consequence.net/2026/12/birmingham-airport-rejects-ozzy-osbourne-renaming/",
+        "published_date": "2026-12-24 15:22:42",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Dijon Shares Comp Of Unfinished Songs Featuring Mk.gee, Andrew Sarlo, & More",
+        "summary": "Dijon의 새로운 협업 프로젝트 소식이 공개되었다. 음악 팬들의 기대감이 높아지고 있다.",
+        "url": "https://stereogum.com/2641793/dijon-shares-comp-of-unfinished-songs-featuring-mk-gee-andrew-sarlo-more/music/",
+        "published_date": "2026-12-24 14:29:19",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Tributes paid as New York rapper Tragedy Khadafi dies aged 55: “There is no one to take ya place”",
+        "summary": "Tributes와 관련된 주요 음악 업계 소식이 전해졌다. Tributes paid as New York rapper Tragedy Khadafi dies aged 5...",
+        "url": "https://www.nme.com/news/music/tributes-paid-new-york-rapper-tragedy-khadafi-dies-aged-55-3979885",
+        "published_date": "2026-12-24 14:11:00",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Sky Ferreira Shares Old Justin Raisen Emails In Ongoing Dispute With Charli XCX",
+        "summary": "Sky와 관련된 주요 음악 업계 소식이 전해졌다. Sky Ferreira Shares Old Justin Raisen Emails In Ongoing Disp...",
+        "url": "https://stereogum.com/2641614/sky-ferreira-shares-old-justin-raisen-emails-in-ongoing-dispute-with-charli-xcx/news/",
+        "published_date": "2026-12-24 13:49:35",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Foals drummer Jack Bevan reveals cameo and soundtrack appearance in Robert Eggers’ ‘Werwulf’",
+        "summary": "Foals가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://www.nme.com/news/music/foals-drummer-jack-bevan-cameo-soundtrack-appearance-robert-eggers-werwulf-3979881",
+        "published_date": "2026-12-24 12:34:23",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Spain confirms Eurovision 2027 boycott over Israel’s participation",
+        "summary": "Spain와 관련된 주요 음악 업계 소식이 전해졌다. Spain confirms Eurovision 2027 boycott over Israel’s partici...",
+        "url": "https://www.nme.com/news/music/spain-confirms-eurovision-2027-boycott-over-israels-participation-3979873",
+        "published_date": "2026-12-24 10:53:14",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Samaritans to close music festival service after more than 50 years",
+        "summary": "Samaritans to와 관련된 주요 음악 업계 소식이 전해졌다. Samaritans to close music festival service after more than 5...",
+        "url": "https://www.nme.com/news/music/samaritans-to-close-music-festival-service-after-more-than-50-years-3979869",
+        "published_date": "2026-12-24 10:16:54",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Thundercat to feature on Jamiroquai’s first new album in 10 years: “It’s gonna be great”",
+        "summary": "Thundercat의 새로운 협업 프로젝트 소식이 공개되었다. 음악 팬들의 기대감이 높아지고 있다.",
+        "url": "https://www.nme.com/news/music/thundercat-to-feature-jamiroquai-first-new-album-in-10-years-3979865",
+        "published_date": "2026-12-24 09:33:53",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "You Can’t Be Hyperbolic Enough About Clint Eastwood",
+        "summary": "You와 관련된 주요 음악 업계 소식이 전해졌다. You Can’t Be Hyperbolic Enough About Clint Eastwood",
+        "url": "https://consequence.net/2026/12/clint-eastwood-legacy/",
+        "published_date": "2026-12-24 03:00:33",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
+        "summary": "Travis와 관련된 주요 음악 업계 소식이 전해졌다. Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ...",
+        "url": "https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/",
+        "published_date": "2026-12-24 00:48:36",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
+        "summary": "Listen와 관련된 주요 음악 업계 소식이 전해졌다. Listen to Dijon’s New Compilation Unfinished Bizness (2023is...",
+        "url": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
+        "published_date": "2026-12-23 22:44:32",
+        "category": "interview",
+        "source": "pitchfork.com"
+      }
+    ],
+    "insight": []
+  },
+  "summary": {
+    "total_count": 50,
+    "by_category": {
+      "interview": 50
+    },
+    "by_source": {
+      "consequenceofsound.net": 13,
+      "www.billboard.com": 10,
+      "www.stereogum.com": 9,
+      "www.nme.com": 8,
+      "www.rollingstone.com": 6,
+      "pitchfork.com": 4
+    },
+    "members_only_count": 0
+  }
+}
