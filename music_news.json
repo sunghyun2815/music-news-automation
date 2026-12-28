@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-27T06:48:28.001502",
+    "generated_at": "2026-12-28T07:40:34.133917",
     "total_news": 50,
-    "last_updated": "2026-12-27T06:48:28.001510",
+    "last_updated": "2026-12-28T07:40:34.133924",
     "version": "2.0",
     "compatible_with": "NewsSection.tsx"
   },
@@ -10,6 +10,206 @@
     "all_articles": [],
     "news": [],
     "interview": [
+      {
+        "title": "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
+        "summary": "Harry가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://www.billboard.com/music/music-news/harry-styles-berlin-berlin-video-1236413701/",
+        "published_date": "2026-12-28 03:05:53",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola’s Concert in Cameroon",
+        "summary": "At의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/",
+        "published_date": "2026-12-28 00:24:50",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
+        "summary": "Ariana와 관련된 주요 음악 업계 소식이 전해졌다. Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of ...",
+        "url": "https://www.billboard.com/music/music-news/ariana-grande-ricky-alvarez-photo-slideshow-christmas-2026-1236413656/",
+        "published_date": "2026-12-27 23:28:04",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Here’s Where to Watch 2026 Kennedy Center Honors Online for Free",
+        "summary": "Here’s와 관련된 주요 음악 업계 소식이 전해졌다. Here’s Where to Watch 2026 Kennedy Center Honors Online for ...",
+        "url": "https://www.billboard.com/culture/product-recommendations/kennedy-center-honors-2026-watch-cbs-online-free-1236412904/",
+        "published_date": "2026-12-27 23:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
+        "summary": "Ye가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://www.billboard.com/music/music-news/kanye-west-wedding-video-bianca-censori-1236413642/",
+        "published_date": "2026-12-27 21:27:54",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’",
+        "summary": "Bing Crosby가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861/",
+        "published_date": "2026-12-27 21:20:36",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
+        "summary": "‘A Charlie가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/",
+        "published_date": "2026-12-27 20:53:17",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
+        "summary": "Bing Crosby와 관련된 주요 음악 업계 소식이 전해졌다. Bing Crosby Hits No. 1 on Billboard 200 for First Time Since...",
+        "url": "https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/",
+        "published_date": "2026-12-27 20:09:47",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
+        "summary": "Deadly Stampede가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
+        "url": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
+        "published_date": "2026-12-27 18:39:56",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Computerwife – “Strength” & “Film Scan”",
+        "summary": "Computerwife와 관련된 주요 음악 업계 소식이 전해졌다. Computerwife – “Strength” & “Film Scan”",
+        "url": "https://stereogum.com/2648763/computerwife-strength-film-scan/music/",
+        "published_date": "2026-12-27 18:31:18",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
+        "summary": "Frank Ocean가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/",
+        "published_date": "2026-12-27 17:58:35",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70",
+        "summary": "Greg와 관련된 주요 음악 업계 소식이 전해졌다. Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at...",
+        "url": "https://www.rollingstone.com/music/music-news/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead-obit-1235683743/",
+        "published_date": "2026-12-27 17:50:20",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Former Fievel Is Glauque Singer Ma Clément Launches New Project Oriental Ghost",
+        "summary": "Former와 관련된 주요 음악 업계 소식이 전해졌다. Former Fievel Is Glauque Singer Ma Clément Launches New Proj...",
+        "url": "https://stereogum.com/2648665/former-fievel-is-glauque-singer-ma-clement-launches-new-project-oriental-ghost/music/",
+        "published_date": "2026-12-27 17:41:22",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Greg Roberts Of Big Audio Dynamite & Dreadzone Dead At 70",
+        "summary": "Greg와 관련된 주요 음악 업계 소식이 전해졌다. Greg Roberts Of Big Audio Dynamite & Dreadzone Dead At 70",
+        "url": "https://stereogum.com/2648486/greg-roberts-of-big-audio-dynamite-dreadzone-dead-at-70/news/",
+        "published_date": "2026-12-27 16:46:20",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Brandon Flowers Shares Rehearsal Video Of Unreleased Song “More Than That To Me”",
+        "summary": "Brandon와 관련된 주요 음악 업계 소식이 전해졌다. Brandon Flowers Shares Rehearsal Video Of Unreleased Song “M...",
+        "url": "https://stereogum.com/2648476/brandon-flowers-shares-rehearsal-video-of-unreleased-song-more-than-that-to-me/music/",
+        "published_date": "2026-12-27 15:31:06",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Doja Cat Releases Surprise Mixtape Girljunk",
+        "summary": "Doja가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://pitchfork.com/story/doja-cat-releases-surprise-mixtape-girljunk/",
+        "published_date": "2026-12-27 14:39:56",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Frank Ocean Releases First New Song in Five Years",
+        "summary": "Frank가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://consequence.net/2026/12/frank-ocean-new-song-my-letter/",
+        "published_date": "2026-12-27 14:10:20",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Frank Ocean Debuts New Song",
+        "summary": "Frank와 관련된 주요 음악 업계 소식이 전해졌다. Frank Ocean Debuts New Song",
+        "url": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
+        "published_date": "2026-12-27 13:51:38",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Frank Ocean Shares First New Song In Five Years",
+        "summary": "Frank와 관련된 주요 음악 업계 소식이 전해졌다. Frank Ocean Shares First New Song In Five Years",
+        "url": "https://stereogum.com/2648229/frank-ocean-shares-first-new-song-in-six-years/music/",
+        "published_date": "2026-12-27 12:38:56",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
+        "summary": "Frank와 관련된 주요 음악 업계 소식이 전해졌다. Frank Ocean Shares Rare New Song That Opens With a Voicemail...",
+        "url": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
+        "published_date": "2026-12-27 12:33:54",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Australia’s Beyond The Valley festival cancels first two days due to extreme heat and bushfire risk",
+        "summary": "Australia’s와 관련된 주요 음악 업계 소식이 전해졌다. Australia’s Beyond The Valley festival cancels first two day...",
+        "url": "https://www.nme.com/news/music/australia-beyond-the-valley-festival-cancels-first-two-days-extreme-heat-bushfire-risk-3979937",
+        "published_date": "2026-12-27 11:38:27",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Lana Del Rey previews new song and teases New Year’s Eve announcement: “Can’t wait to show you everything”",
+        "summary": "Lana와 관련된 주요 음악 업계 소식이 전해졌다. Lana Del Rey previews new song and teases New Year’s Eve ann...",
+        "url": "https://www.nme.com/news/music/lana-del-rey-new-song-teases-new-years-eve-announcement-3979933",
+        "published_date": "2026-12-27 10:37:22",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Big Audio Dynamite and Dreadzone drummer Greg Roberts dies aged 70",
+        "summary": "Big와 관련된 주요 음악 업계 소식이 전해졌다. Big Audio Dynamite and Dreadzone drummer Greg Roberts dies a...",
+        "url": "https://www.nme.com/news/music/big-audio-dynamite-and-dreadzone-drummer-greg-roberts-dies-aged-70-3979929",
+        "published_date": "2026-12-27 09:28:49",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’",
+        "summary": "Doja Cat가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
+        "published_date": "2026-12-27 08:27:26",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
+        "summary": "Meek Mill가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+        "published_date": "2026-12-27 08:11:25",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
       {
         "title": "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
         "summary": "Greg와 관련된 주요 음악 업계 소식이 전해졌다. Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, D...",
@@ -27,28 +227,12 @@
         "source": "www.billboard.com"
       },
       {
-        "title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
-        "summary": "Ye와 관련된 주요 음악 업계 소식이 전해졌다. Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Stud...",
-        "url": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
-        "published_date": "2026-12-26 21:49:28",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
         "title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
-        "summary": "Doja Cat가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "summary": "Doja가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
         "url": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
         "published_date": "2026-12-26 20:40:26",
         "category": "interview",
         "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
-        "summary": "Doja가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
-        "url": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
-        "published_date": "2026-12-26 20:35:55",
-        "category": "interview",
-        "source": "www.billboard.com"
       },
       {
         "title": "Everything We Know About Lana Del Rey’s Tenth Album",
@@ -65,22 +249,6 @@
         "published_date": "2026-12-26 19:43:26",
         "category": "interview",
         "source": "www.stereogum.com"
-      },
-      {
-        "title": "North Carolina vs. Illinois Livestream: How to Watch the Duke’s Mayo Bowl Streaming Online Free",
-        "summary": "North의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.billboard.com/culture/product-recommendations/north-carolina-illinois-stream-dukes-mayo-bowl-online-free-1236413542/",
-        "published_date": "2026-12-26 18:58:45",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
-        "summary": "Mariah와 관련된 주요 음악 업계 소식이 전해졌다. Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her F...",
-        "url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
-        "published_date": "2026-12-26 18:55:14",
-        "category": "interview",
-        "source": "www.billboard.com"
       },
       {
         "title": "Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material",
@@ -100,7 +268,7 @@
       },
       {
         "title": "China Cancels Traveling Production of Hamilton",
-        "summary": "China Cancels와 관련된 주요 음악 업계 소식이 전해졌다. China Cancels Traveling Production of Hamilton",
+        "summary": "China와 관련된 주요 음악 업계 소식이 전해졌다. China Cancels Traveling Production of Hamilton",
         "url": "https://consequence.net/2026/12/china-cancels-traveling-production-of-hamilton/",
         "published_date": "2026-12-26 17:32:11",
         "category": "interview",
@@ -131,28 +299,12 @@
         "source": "consequenceofsound.net"
       },
       {
-        "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
-        "summary": "Wham!’s ‘Last가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
-        "url": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
-        "published_date": "2026-12-26 15:48:59",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
         "title": "Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game: Watch",
         "summary": "Zakk와 관련된 주요 음악 업계 소식이 전해졌다. Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game:...",
         "url": "https://consequence.net/2026/12/zakk-wylde-shreds-national-anthem-seahawks-rams-game/",
         "published_date": "2026-12-26 01:47:22",
         "category": "interview",
         "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free",
-        "summary": "Los의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/",
-        "published_date": "2026-12-25 23:15:00",
-        "category": "interview",
-        "source": "www.billboard.com"
       },
       {
         "title": "Jane Remover – “Push”",
@@ -179,14 +331,6 @@
         "source": "www.stereogum.com"
       },
       {
-        "title": "Forever No. 1: Frankie Valli, ‘Grease’",
-        "summary": "Forever와 관련된 주요 음악 업계 소식이 전해졌다. Forever No. 1: Frankie Valli, ‘Grease’",
-        "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
-        "published_date": "2026-12-25 15:12:55",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
         "title": "Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One",
         "summary": "Wham!’s가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
         "url": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
@@ -201,22 +345,6 @@
         "published_date": "2026-12-25 15:04:04",
         "category": "interview",
         "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
-        "summary": "Fuerza와 관련된 주요 음악 업계 소식이 전해졌다. Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino &...",
-        "url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
-        "published_date": "2026-12-25 15:00:00",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
-        "summary": "‘Dunk와 관련된 주요 음악 업계 소식이 전해졌다. ‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knick...",
-        "url": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
-        "published_date": "2026-12-25 15:00:00",
-        "category": "interview",
-        "source": "www.billboard.com"
       },
       {
         "title": "Cloud Nothings’ Dylan Baldi Shares Demos Comp What Can I Even Do With These",
@@ -281,134 +409,6 @@
         "published_date": "2026-12-24 19:40:57",
         "category": "interview",
         "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
-        "summary": "Listen to가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
-        "url": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/",
-        "published_date": "2026-12-24 17:09:26",
-        "category": "interview",
-        "source": "pitchfork.com"
-      },
-      {
-        "title": "The Top 40 Pop Songs Of 2026",
-        "summary": "The가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
-        "url": "https://stereogum.com/2640975/the-top-40-pop-songs-of-2026/lists/year-in-review/2026-in-review/",
-        "published_date": "2026-12-24 16:29:31",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Zakk Wylde to Perform National Anthem at Seahawks-Rams Christmas Day Game",
-        "summary": "Zakk와 관련된 주요 음악 업계 소식이 전해졌다. Zakk Wylde to Perform National Anthem at Seahawks-Rams Chris...",
-        "url": "https://consequence.net/2026/12/zakk-wylde-national-anthem-seahawks-rams-christmas-day-game/",
-        "published_date": "2026-12-24 15:55:05",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "DJ Sabrina The Teenage DJ Releases New Album Mystic",
-        "summary": "DJ가 새 앨범을 발매했다. 이번 릴리스는 아티스트의 대표작이 될 것으로 기대된다.",
-        "url": "https://stereogum.com/2641804/dj-sabrina-the-teenage-dj-releases-new-album-mystic/music/",
-        "published_date": "2026-12-24 15:40:09",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Shane MacGowan: The Drunk Poet Who Saved Christmas",
-        "summary": "Shane와 관련된 주요 음악 업계 소식이 전해졌다. Shane MacGowan: The Drunk Poet Who Saved Christmas",
-        "url": "https://consequence.net/2026/12/shane-macgowan-fairytale-of-new-york/",
-        "published_date": "2026-12-24 15:28:22",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80,000 Petition Signatures",
-        "summary": "Birmingham와 관련된 주요 음악 업계 소식이 전해졌다. Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80...",
-        "url": "https://consequence.net/2026/12/birmingham-airport-rejects-ozzy-osbourne-renaming/",
-        "published_date": "2026-12-24 15:22:42",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Dijon Shares Comp Of Unfinished Songs Featuring Mk.gee, Andrew Sarlo, & More",
-        "summary": "Dijon의 새로운 협업 프로젝트 소식이 공개되었다. 음악 팬들의 기대감이 높아지고 있다.",
-        "url": "https://stereogum.com/2641793/dijon-shares-comp-of-unfinished-songs-featuring-mk-gee-andrew-sarlo-more/music/",
-        "published_date": "2026-12-24 14:29:19",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Tributes paid as New York rapper Tragedy Khadafi dies aged 55: “There is no one to take ya place”",
-        "summary": "Tributes와 관련된 주요 음악 업계 소식이 전해졌다. Tributes paid as New York rapper Tragedy Khadafi dies aged 5...",
-        "url": "https://www.nme.com/news/music/tributes-paid-new-york-rapper-tragedy-khadafi-dies-aged-55-3979885",
-        "published_date": "2026-12-24 14:11:00",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Sky Ferreira Shares Old Justin Raisen Emails In Ongoing Dispute With Charli XCX",
-        "summary": "Sky와 관련된 주요 음악 업계 소식이 전해졌다. Sky Ferreira Shares Old Justin Raisen Emails In Ongoing Disp...",
-        "url": "https://stereogum.com/2641614/sky-ferreira-shares-old-justin-raisen-emails-in-ongoing-dispute-with-charli-xcx/news/",
-        "published_date": "2026-12-24 13:49:35",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Foals drummer Jack Bevan reveals cameo and soundtrack appearance in Robert Eggers’ ‘Werwulf’",
-        "summary": "Foals가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
-        "url": "https://www.nme.com/news/music/foals-drummer-jack-bevan-cameo-soundtrack-appearance-robert-eggers-werwulf-3979881",
-        "published_date": "2026-12-24 12:34:23",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Spain confirms Eurovision 2027 boycott over Israel’s participation",
-        "summary": "Spain와 관련된 주요 음악 업계 소식이 전해졌다. Spain confirms Eurovision 2027 boycott over Israel’s partici...",
-        "url": "https://www.nme.com/news/music/spain-confirms-eurovision-2027-boycott-over-israels-participation-3979873",
-        "published_date": "2026-12-24 10:53:14",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Samaritans to close music festival service after more than 50 years",
-        "summary": "Samaritans to와 관련된 주요 음악 업계 소식이 전해졌다. Samaritans to close music festival service after more than 5...",
-        "url": "https://www.nme.com/news/music/samaritans-to-close-music-festival-service-after-more-than-50-years-3979869",
-        "published_date": "2026-12-24 10:16:54",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Thundercat to feature on Jamiroquai’s first new album in 10 years: “It’s gonna be great”",
-        "summary": "Thundercat의 새로운 협업 프로젝트 소식이 공개되었다. 음악 팬들의 기대감이 높아지고 있다.",
-        "url": "https://www.nme.com/news/music/thundercat-to-feature-jamiroquai-first-new-album-in-10-years-3979865",
-        "published_date": "2026-12-24 09:33:53",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "You Can’t Be Hyperbolic Enough About Clint Eastwood",
-        "summary": "You와 관련된 주요 음악 업계 소식이 전해졌다. You Can’t Be Hyperbolic Enough About Clint Eastwood",
-        "url": "https://consequence.net/2026/12/clint-eastwood-legacy/",
-        "published_date": "2026-12-24 03:00:33",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
-        "summary": "Travis와 관련된 주요 음악 업계 소식이 전해졌다. Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ...",
-        "url": "https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/",
-        "published_date": "2026-12-24 00:48:36",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
-        "summary": "Listen와 관련된 주요 음악 업계 소식이 전해졌다. Listen to Dijon’s New Compilation Unfinished Bizness (2023is...",
-        "url": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
-        "published_date": "2026-12-23 22:44:32",
-        "category": "interview",
-        "source": "pitchfork.com"
       }
     ],
     "insight": []
@@ -419,11 +419,11 @@
       "interview": 50
     },
     "by_source": {
-      "consequenceofsound.net": 13,
       "www.billboard.com": 10,
-      "www.stereogum.com": 9,
-      "www.nme.com": 8,
-      "www.rollingstone.com": 6,
+      "www.stereogum.com": 10,
+      "consequenceofsound.net": 10,
+      "www.rollingstone.com": 9,
+      "www.nme.com": 7,
       "pitchfork.com": 4
     },
     "members_only_count": 0
