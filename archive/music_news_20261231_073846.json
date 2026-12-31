@@ -1,0 +1,431 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-31T07:38:46.776960",
+    "total_news": 50,
+    "last_updated": "2026-12-31T07:38:46.776967",
+    "version": "2.0",
+    "compatible_with": "NewsSection.tsx"
+  },
+  "news": {
+    "all_articles": [],
+    "news": [],
+    "interview": [
+      {
+        "title": "Shihad Saluted With New Zealand’s Order of Merit",
+        "summary": "Shihad와 관련된 주요 음악 업계 소식이 전해졌다. Shihad Saluted With New Zealand’s Order of Merit",
+        "url": "https://www.billboard.com/music/awards/shihad-saluted-new-zealand-order-of-merit-1236415402/",
+        "published_date": "2026-12-31 05:01:11",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "The Who Are Working on a New Album",
+        "summary": "The Who가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://consequence.net/2026/12/the-who-new-album/",
+        "published_date": "2026-12-31 03:31:35",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here",
+        "summary": "Miley가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://www.billboard.com/culture/product-recommendations/miley-cyrus-workout-secret-shop-fitness-equipment-online-1236415330/",
+        "published_date": "2026-12-31 03:20:54",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting",
+        "summary": "Atlanta와 관련된 주요 음악 업계 소식이 전해졌다. Atlanta Rapper Lil Tony Arrested on Murder Charge in Connect...",
+        "url": "https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380/",
+        "published_date": "2026-12-31 01:25:27",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Adéla Pens Candid 2026 Recap on the Good, the Bad, and the Fame",
+        "summary": "Adéla와 관련된 주요 음악 업계 소식이 전해졌다. Adéla Pens Candid 2026 Recap on the Good, the Bad, and the F...",
+        "url": "https://www.rollingstone.com/music/music-news/adela-2026-recap-prima-1235685605/",
+        "published_date": "2026-12-31 01:19:21",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’",
+        "summary": "Tinashe가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/tinashe-popstar-documentary-1235685587/",
+        "published_date": "2026-12-30 23:20:55",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "St. Paul & The Broken Bones’ Paul Janeway on Onstage Danger, Proxy, and a Demanding Music Industry: Podcast",
+        "summary": "St. Paul와 관련된 주요 음악 업계 소식이 전해졌다. St. Paul & The Broken Bones’ Paul Janeway on Onstage Danger,...",
+        "url": "https://consequence.net/2026/12/st-paul-the-broken-bones-proxy-ep-interview/",
+        "published_date": "2026-12-30 22:38:39",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "12 Latin Songs to Ring in the New Year",
+        "summary": "12와 관련된 주요 음악 업계 소식이 전해졌다. 12 Latin Songs to Ring in the New Year",
+        "url": "https://www.billboard.com/lists/latin-songs-new-years/",
+        "published_date": "2026-12-30 22:25:18",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "The Darkness’ Justin Hawkins Readies Debut Solo Album",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Darkness’ Justin Hawkins Readies Debut Solo Album",
+        "url": "https://stereogum.com/2668617/the-darkness-justin-hawkins-readies-debut-solo-album/news/",
+        "published_date": "2026-12-30 22:18:24",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’",
+        "summary": "Everything’s Coming와 관련된 주요 음악 업계 소식이 전해졌다. Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Est...",
+        "url": "https://www.billboard.com/music/rb-hip-hop/estelle-american-boy-new-book-rose-parade-interview-1236415121/",
+        "published_date": "2026-12-30 21:49:25",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Ty Segall Meets Dr. Demento",
+        "summary": "Ty와 관련된 주요 음악 업계 소식이 전해졌다. Ty Segall Meets Dr. Demento",
+        "url": "https://stereogum.com/2675237/ty-segall-meets-dr-demento/news/",
+        "published_date": "2026-12-30 21:31:44",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Watch Tinashe Make Popstar in New Mini-Documentary",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Tinashe Make Popstar in New Mini-Documentary",
+        "url": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
+        "published_date": "2026-12-30 21:27:25",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Aaron Carter’s Son to Seek $20 Million From Xanax-Prescribing Dentist as Trial Pushed to April",
+        "summary": "Aaron와 관련된 주요 음악 업계 소식이 전해졌다. Aaron Carter’s Son to Seek $20 Million From Xanax-Prescribin...",
+        "url": "https://www.rollingstone.com/music/music-news/aaron-carter-son-xanax-prescribing-dentist-trial-delayed-1235685391/",
+        "published_date": "2026-12-30 21:23:03",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "The Biggest Music Business Stories of 2026 & A Look Ahead to 2027 (Year-End Roundup)",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Biggest Music Business Stories of 2026 & A Look Ahead to...",
+        "url": "https://www.billboard.com/pro/biggest-music-business-stories-2026-labels-ai-streaming/",
+        "published_date": "2026-12-30 21:20:27",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Zach Bryan Teases New Song, Child",
+        "summary": "Zach와 관련된 주요 음악 업계 소식이 전해졌다. Zach Bryan Teases New Song, Child",
+        "url": "https://stereogum.com/2675236/zach-bryan-teases-new-song-child/news/",
+        "published_date": "2026-12-30 20:49:22",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Coachella Drops Love Spells After Assault Allegations",
+        "summary": "Coachella가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://stereogum.com/2676401/coachella-drops-love-spells-after-assault-allegations/news/",
+        "published_date": "2026-12-30 20:16:39",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Neil Young Plotting Return to Road With Canadian Tour",
+        "summary": "Neil의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.rollingstone.com/music/music-news/neil-young-planning-2027-canada-tour-1235685430/",
+        "published_date": "2026-12-30 20:09:25",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’",
+        "summary": "ADÉLA와 관련된 주요 음악 업계 소식이 전해졌다. ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, ...",
+        "url": "https://www.billboard.com/music/music-news/adela-invasive-fan-behavior-family-1236415091/",
+        "published_date": "2026-12-30 20:01:07",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Future Sued by Ex-Girlfriend for Rape and Domestic Abuse: Read the Full Lawsuit",
+        "summary": "Future와 관련된 주요 음악 업계 소식이 전해졌다. Future Sued by Ex-Girlfriend for Rape and Domestic Abuse: Re...",
+        "url": "https://www.billboard.com/pro/future-sued-rape-domestic-abuse-read-full-lawsuit/",
+        "published_date": "2026-12-30 20:00:34",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Beavis and Butt-head Do America Does 4K Ultra HD: Pre-order the New Restoration Now",
+        "summary": "Beavis와 관련된 주요 음악 업계 소식이 전해졌다. Beavis and Butt-head Do America Does 4K Ultra HD: Pre-order ...",
+        "url": "https://consequence.net/2026/12/beavis-and-butt-head-do-america-4k-ultra-hd/",
+        "published_date": "2026-12-30 19:47:30",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Journey Bandmates End Nine-Year Feud Thanks To Their Wives, God, And ChatGPT",
+        "summary": "Journey와 관련된 주요 음악 업계 소식이 전해졌다. Journey Bandmates End Nine-Year Feud Thanks To Their Wives, ...",
+        "url": "https://stereogum.com/2675842/journey-bandmates-end-nine-year-feud-thanks-to-their-wives-god-and-chatgpt/news/",
+        "published_date": "2026-12-30 19:24:51",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Joyce Carol Oates Calls Seth Rogen “Thoroughly Unattractive,” Regrets It After Rogen’s Mom Speaks Out",
+        "summary": "Joyce와 관련된 주요 음악 업계 소식이 전해졌다. Joyce Carol Oates Calls Seth Rogen “Thoroughly Unattractive,...",
+        "url": "https://consequence.net/2026/12/joyce-carol-oates-seth-rogen-mom/",
+        "published_date": "2026-12-30 19:14:48",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
+        "summary": "Songs With가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/",
+        "published_date": "2026-12-30 18:08:24",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple",
+        "summary": "Travis가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들의 주목을 받고 있다.",
+        "url": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/",
+        "published_date": "2026-12-30 18:05:51",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Neil Young Plots “Canada United Tour”",
+        "summary": "Neil의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/neil-young-plots-canada-united-tour/",
+        "published_date": "2026-12-30 18:04:49",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
+        "summary": "Patti의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.rollingstone.com/music/music-news/patti-smith-year-of-the-horses-documentary-theater-release-1235685173/",
+        "published_date": "2026-12-30 16:46:15",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "‘GTA 6’ star Dylan Rourke names Fat Dog’s ‘Cancel Me (I’m Tired)’ his album of the year",
+        "summary": "‘GTA와 관련된 주요 음악 업계 소식이 전해졌다. ‘GTA 6’ star Dylan Rourke names Fat Dog’s ‘Cancel Me (I’m Ti...",
+        "url": "https://www.nme.com/news/music/gta-6-dylan-rourke-names-fat-dogs-cancel-me-im-tired-album-of-year-3980050",
+        "published_date": "2026-12-30 16:35:21",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Patti Smith: Year of Horses Coming to Theaters in February 2027",
+        "summary": "Patti와 관련된 주요 음악 업계 소식이 전해졌다. Patti Smith: Year of Horses Coming to Theaters in February 2...",
+        "url": "https://consequence.net/2026/12/patti-smith-year-of-horses-documentary-film/",
+        "published_date": "2026-12-30 15:50:23",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "SZA shares long-awaited ‘Low’ video with Travis Scott as she closes ‘SOS’ era",
+        "summary": "SZA와 관련된 주요 음악 업계 소식이 전해졌다. SZA shares long-awaited ‘Low’ video with Travis Scott as she...",
+        "url": "https://www.nme.com/news/music/sza-shares-long-awaited-low-video-with-travis-scott-as-she-closes-sos-era-3980045",
+        "published_date": "2026-12-30 15:25:30",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
+        "summary": "Zach가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://www.rollingstone.com/music/music-news/zach-bryan-expecting-first-child-1235685043/",
+        "published_date": "2026-12-30 15:13:35",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "EXO’s Baekhyun, Chen and Xiumin to officially leave group",
+        "summary": "EXO’s와 관련된 주요 음악 업계 소식이 전해졌다. EXO’s Baekhyun, Chen and Xiumin to officially leave group",
+        "url": "https://www.nme.com/news/music/exos-baekhyun-chen-and-xiumin-to-officially-leave-group-3980041",
+        "published_date": "2026-12-30 14:37:19",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Northern Soul legend and Wigan Casino DJ Russ Winstanley dies aged 74: “The heart of the casino”",
+        "summary": "Northern와 관련된 주요 음악 업계 소식이 전해졌다. Northern Soul legend and Wigan Casino DJ Russ Winstanley die...",
+        "url": "https://www.nme.com/news/music/northern-soul-wigan-casino-dj-russ-winstanley-dies-aged-74-3980038",
+        "published_date": "2026-12-30 12:17:44",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "David Bowie’s son Duncan Jones shares interview showing what his father was really like in private",
+        "summary": "David와 관련된 주요 음악 업계 소식이 전해졌다. David Bowie’s son Duncan Jones shares interview showing what...",
+        "url": "https://www.nme.com/news/music/david-bowie-son-duncan-jones-shares-interview-father-really-like-3980034",
+        "published_date": "2026-12-30 11:38:11",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "PJ Harvey shares end-of-year playlist featuring Kim Gordon and Fontaines D.C. and gives update on new album",
+        "summary": "PJ Harvey가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.nme.com/news/music/pj-harvey-shares-end-of-year-playlist-kim-gordon-fontaines-d-c-update-new-album-3980031",
+        "published_date": "2026-12-30 11:04:54",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Walt Disco announce split after 10 years together and cancel all upcoming shows",
+        "summary": "Walt Disco와 관련된 주요 음악 업계 소식이 전해졌다. Walt Disco announce split after 10 years together and cancel...",
+        "url": "https://www.nme.com/news/music/walt-disco-announce-split-after-10-years-together-cancel-all-upcoming-shows-3980027",
+        "published_date": "2026-12-30 10:17:19",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Mazzy Star founding member Suki Ewers dies aged 66: “We have lost a true artist”",
+        "summary": "Mazzy Star와 관련된 주요 음악 업계 소식이 전해졌다. Mazzy Star founding member Suki Ewers dies aged 66: “We have...",
+        "url": "https://www.nme.com/news/music/mazzy-star-founding-member-suki-ewers-dies-aged-66-we-have-lost-a-true-artist-3980023",
+        "published_date": "2026-12-30 09:28:50",
+        "category": "interview",
+        "source": "www.nme.com"
+      },
+      {
+        "title": "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
+        "summary": "Journey’s와 관련된 주요 음악 업계 소식이 전해졌다. Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thank...",
+        "url": "https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/",
+        "published_date": "2026-12-30 04:20:30",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Stream R.A.P. Ferreira’s New Album Playboy In Braille",
+        "summary": "Stream와 관련된 주요 음악 업계 소식이 전해졌다. Stream R.A.P. Ferreira’s New Album Playboy In Braille",
+        "url": "https://stereogum.com/2668138/stream-r-a-p-ferreiras-new-album-playboy-in-braille/music/",
+        "published_date": "2026-12-29 21:54:02",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Troy Sanders Explains How Mastodon’s Livelihood Depends On “Cotton”",
+        "summary": "Troy의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://stereogum.com/2659753/troy-sanders-mastodons-livelihood-depends-on-cotton-merch-sales/news/",
+        "published_date": "2026-12-29 21:11:15",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "PJ Harvey Closes Out the Year With Two-Hour Playlist Featuring Kim Gordon, Fontaines D.C.",
+        "summary": "PJ Harvey와 관련된 주요 음악 업계 소식이 전해졌다. PJ Harvey Closes Out the Year With Two-Hour Playlist Featuri...",
+        "url": "https://www.rollingstone.com/music/music-news/pj-harvey-2026-playlist-1235684807/",
+        "published_date": "2026-12-29 20:48:44",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Mazzy Star’s Suki Ewers Dead at 66",
+        "summary": "Mazzy와 관련된 주요 음악 업계 소식이 전해졌다. Mazzy Star’s Suki Ewers Dead at 66",
+        "url": "https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/",
+        "published_date": "2026-12-29 20:13:59",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Mazzy Star’s Suki Ewers Dies at 66",
+        "summary": "Mazzy와 관련된 주요 음악 업계 소식이 전해졌다. Mazzy Star’s Suki Ewers Dies at 66",
+        "url": "https://pitchfork.com/story/mazzy-stars-suki-ewers-dies-at-66/",
+        "published_date": "2026-12-29 20:09:29",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Jay-Z Demands Tony Buzbee’s Cellphone, Seeks Polygraph Results for Accuser Who Recanted",
+        "summary": "Jay-Z와 관련된 주요 음악 업계 소식이 전해졌다. Jay-Z Demands Tony Buzbee’s Cellphone, Seeks Polygraph Resul...",
+        "url": "https://www.rollingstone.com/music/music-news/jay-z-tony-buzbee-cellphone-polygraph-accuser-recanted-1235684663/",
+        "published_date": "2026-12-29 19:11:46",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch SZA and Travis Scott Drag Race Through a New “Low” Vid...",
+        "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
+        "published_date": "2026-12-29 18:08:57",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Spider-Man: Brand New Day Extended Cut Drops on Netflix",
+        "summary": "Spider-Man:가 새로운 음악을 공개했다. 팬들과 비평가들의 긍정적 반응을 얻고 있다.",
+        "url": "https://consequence.net/2026/12/spider-man-brand-new-day-extended-cut-netflix/",
+        "published_date": "2026-12-29 17:05:16",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Disney Teases New Carousel of Progress Voiced By Bryan Cranston",
+        "summary": "Disney와 관련된 주요 음악 업계 소식이 전해졌다. Disney Teases New Carousel of Progress Voiced By Bryan Crans...",
+        "url": "https://consequence.net/2026/12/disney-new-carousel-of-progress-bryan-cranston/",
+        "published_date": "2026-12-29 16:39:11",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "King Crimson Unveil New Mix of “The Court of the Crimson King” Combining 1969 Studio and 2018 Live Versions",
+        "summary": "King의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://consequence.net/2026/12/king-crimson-the-court-of-the-crimson-king-2026-mix/",
+        "published_date": "2026-12-29 16:38:22",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120 Channels [Updated]",
+        "summary": "MTV와 관련된 주요 음악 업계 소식이 전해졌다. MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120...",
+        "url": "https://consequence.net/2026/12/mtv-rewind-music-video-archive/",
+        "published_date": "2026-12-29 15:55:50",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "The 200 Most Anticipated Albums Of 2027",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The 200 Most Anticipated Albums Of 2027",
+        "url": "https://stereogum.com/2542264/the-200-most-anticipated-albums-of-2027/lists/year-in-review/2026-in-review/",
+        "published_date": "2026-12-29 15:51:30",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit",
+        "summary": "Future’s와 관련된 주요 음악 업계 소식이 전해졌다. Future’s ex-girlfriend accuses rapper of rape and domestic v...",
+        "url": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010",
+        "published_date": "2026-12-29 15:33:26",
+        "category": "interview",
+        "source": "www.nme.com"
+      }
+    ],
+    "insight": []
+  },
+  "summary": {
+    "total_count": 50,
+    "by_category": {
+      "interview": 50
+    },
+    "by_source": {
+      "www.billboard.com": 10,
+      "consequenceofsound.net": 10,
+      "www.rollingstone.com": 10,
+      "www.nme.com": 9,
+      "www.stereogum.com": 8,
+      "pitchfork.com": 3
+    },
+    "members_only_count": 0
+  }
+}
