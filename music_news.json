@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2027-01-01T07:50:28.523451",
+    "generated_at": "2027-01-02T07:27:08.893999",
     "total_news": 50,
-    "last_updated": "2027-01-01T07:50:28.523460",
+    "last_updated": "2027-01-02T07:27:08.894008",
     "version": "2.0",
     "compatible_with": "NewsSection.tsx"
   },
@@ -11,12 +11,316 @@
     "news": [],
     "interview": [
       {
-        "title": "Alicia Keys to Host 2027 Grammys",
-        "summary": "Alicia Keys와 관련된 주요 음악 업계 소식이 전해졌다. Alicia Keys to Host 2027 Grammys",
-        "url": "https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/",
-        "published_date": "2027-01-01 05:20:00",
+        "title": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+        "summary": "Ninajirachi의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+        "published_date": "2027-01-02 02:21:22",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
+        "summary": "Looking Ahead:가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
+        "published_date": "2027-01-01 23:52:28",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "First Look at Def Leppard Documentary ‘Long Live Def Leppard’ Arrives",
+        "summary": "First Look가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.billboard.com/music/rock/def-leppard-documentary-trailer-release-date-long-live-1236415938/",
+        "published_date": "2027-01-01 23:28:46",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Dave Chappelle “Very Hopeful” for a Chappelle’s Show Revival with Eddie Murphy",
+        "summary": "Dave와 관련된 주요 음악 업계 소식이 전해졌다. Dave Chappelle “Very Hopeful” for a Chappelle’s Show Revival...",
+        "url": "https://consequence.net/2027/01/dave-chapppelle-chappelles-show-eddie-murphy/",
+        "published_date": "2027-01-01 22:57:35",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Chappell Roan, Sabrina Carpenter Tease New Music to Kick Off 2027",
+        "summary": "Chappell와 관련된 주요 음악 업계 소식이 전해졌다. Chappell Roan, Sabrina Carpenter Tease New Music to Kick Off...",
+        "url": "https://consequence.net/2027/01/chappell-roan-sabrina-carpenter-new-music-2027/",
+        "published_date": "2027-01-01 21:57:02",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Magazine Beach Announce Breakup, Release Surprise Final Album Julie Shrine",
+        "summary": "Magazine와 관련된 주요 음악 업계 소식이 전해졌다. Magazine Beach Announce Breakup, Release Surprise Final Albu...",
+        "url": "https://stereogum.com/2689071/magazine-beach-share-surprise-new-album-julie-shrine/music/",
+        "published_date": "2027-01-01 21:27:10",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Dream Unending Share Surprise New EP I Carry The Light Of A New Day",
+        "summary": "Dream와 관련된 주요 음악 업계 소식이 전해졌다. Dream Unending Share Surprise New EP I Carry The Light Of A ...",
+        "url": "https://stereogum.com/2688907/dream-unending-share-surprise-new-ep-i-carry-the-light-of-a-new-day/music/",
+        "published_date": "2027-01-01 21:13:34",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "It Looks Like Hanson Quietly Broke Up",
+        "summary": "It와 관련된 주요 음악 업계 소식이 전해졌다. It Looks Like Hanson Quietly Broke Up",
+        "url": "https://stereogum.com/2688568/it-looks-like-hanson-quietly-broke-up/news/",
+        "published_date": "2027-01-01 20:51:48",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Here’s What Anne Hathaway Said About a Potential Taylor Swift Collaboration",
+        "summary": "Here’s의 새로운 협업 프로젝트 소식이 공개되었다. 음악 팬들의 기대감이 높아지고 있다.",
+        "url": "https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/",
+        "published_date": "2027-01-01 20:49:29",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Tainy Releasing New Album Bestia Next Week",
+        "summary": "Tainy와 관련된 주요 음악 업계 소식이 전해졌다. Tainy Releasing New Album Bestia Next Week",
+        "url": "https://pitchfork.com/story/tainy-releasing-new-album-bestia-next-week/",
+        "published_date": "2027-01-01 19:42:22",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
+        "summary": "Chappell가 음악 차트에서 주목할 만한 성과를 기록했다. 상업적 성공을 입증하는 결과다.",
+        "url": "https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/",
+        "published_date": "2027-01-01 19:15:22",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
+        "summary": "Louie와 관련된 주요 음악 업계 소식이 전해졌다. Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
+        "url": "https://pitchfork.com/story/louie-perez-guitarist-and-lyricist-of-los-lobos-dies-at-73/",
+        "published_date": "2027-01-01 18:54:16",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "The Smile Are Working On A New Album",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Smile Are Working On A New Album",
+        "url": "https://stereogum.com/2688324/the-smile-are-working-on-a-new-album/news/",
+        "published_date": "2027-01-01 18:52:01",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift",
+        "summary": "Anne와 관련된 주요 음악 업계 소식이 전해졌다. Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylo...",
+        "url": "https://www.rollingstone.com/music/music-news/anne-hathaway-taylor-swift-collaboration-interview-1235687381/",
+        "published_date": "2027-01-01 18:51:19",
         "category": "interview",
         "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Parannoul – “하늘하늘”",
+        "summary": "Parannoul와 관련된 주요 음악 업계 소식이 전해졌다. Parannoul – “하늘하늘”",
+        "url": "https://stereogum.com/2688164/parannoul-%ed%95%98%eb%8a%98%ed%95%98%eb%8a%98/music/",
+        "published_date": "2027-01-01 18:17:35",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Chappell Roan Says ‘Fun’ New Album is ‘80% Written’: ‘I’m Happy Again’",
+        "summary": "Chappell와 관련된 주요 음악 업계 소식이 전해졌다. Chappell Roan Says ‘Fun’ New Album is ‘80% Written’: ‘I’m Ha...",
+        "url": "https://www.rollingstone.com/music/music-news/chappell-roan-new-album-80-written-fan-letter-1235687366/",
+        "published_date": "2027-01-01 18:11:38",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
+        "summary": "JoJo와 관련된 주요 음악 업계 소식이 전해졌다. JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. I...",
+        "url": "https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/",
+        "published_date": "2027-01-01 17:55:52",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Los Lobos Co-Founder Louie Pérez Dead At 73",
+        "summary": "Los와 관련된 주요 음악 업계 소식이 전해졌다. Los Lobos Co-Founder Louie Pérez Dead At 73",
+        "url": "https://stereogum.com/2687871/los-lobos-co-founder-louie-perez-dead-at-73/news/",
+        "published_date": "2027-01-01 17:52:42",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler",
+        "summary": "London’s와 관련된 주요 음악 업계 소식이 전해졌다. London’s New Year’s Eve Show Pays Tribute to Dolly Parton, B...",
+        "url": "https://www.rollingstone.com/music/music-news/london-new-years-eve-dolly-parton-bonnie-tyler-tribute-1235687344/",
+        "published_date": "2027-01-01 16:32:54",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Taylor Swift Rings in 2027 With Surprise ‘New Year’s Rockin’ Eve’ Appearance: ‘Happy New Year!’",
+        "summary": "Taylor와 관련된 주요 음악 업계 소식이 전해졌다. Taylor Swift Rings in 2027 With Surprise ‘New Year’s Rockin’...",
+        "url": "https://www.billboard.com/music/music-news/taylor-swift-surprise-appearance-new-years-rockin-eve-2027-1236415901/",
+        "published_date": "2027-01-01 16:13:04",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Smashing Pumpkins Play New Year’s Rockin’ Eve With My Chemical Romance’s Frank Iero",
+        "summary": "Smashing와 관련된 주요 음악 업계 소식이 전해졌다. Smashing Pumpkins Play New Year’s Rockin’ Eve With My Chemic...",
+        "url": "https://stereogum.com/2687668/smashing-pumpkins-play-new-years-rockin-eve-with-my-chemical-romances-frank-iero/news/",
+        "published_date": "2027-01-01 16:05:05",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "The Who Are Making A New Album",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Who Are Making A New Album",
+        "url": "https://stereogum.com/2687436/the-who-are-making-a-new-album/news/",
+        "published_date": "2027-01-01 15:29:27",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
+        "summary": "Louis Pérez,가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/louis-perez-los-lobos-obituary-1235687334/",
+        "published_date": "2027-01-01 15:24:05",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Alicia Keys to Host 2027 Grammys",
+        "summary": "Alicia와 관련된 주요 음악 업계 소식이 전해졌다. Alicia Keys to Host 2027 Grammys",
+        "url": "https://pitchfork.com/story/alicia-keys-to-host-2027-grammys/",
+        "published_date": "2027-01-01 15:12:34",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Rosalía Donates Her LUX Tour Ballet Shoes for Charity & More Uplifting Moments in Latin Music",
+        "summary": "Rosalía의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
+        "url": "https://www.billboard.com/music/latin/rosalia-ballet-shoes-charity-new-years-eve-2027-latin-music-1236415230/",
+        "published_date": "2027-01-01 15:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Watch the Smashing Pumpkins Perform ‘1979’ on New Year’s Eve in Chicago",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch the Smashing Pumpkins Perform ‘1979’ on New Year’s Eve...",
+        "url": "https://www.rollingstone.com/music/music-news/smashing-pumpkins-perform-new-years-eve-chicago-1235685443/",
+        "published_date": "2027-01-01 14:43:48",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Chappell Roan Reflects On “Maybe The Worst Year Of My Life,” Says New Album Is 80% Written",
+        "summary": "Chappell와 관련된 주요 음악 업계 소식이 전해졌다. Chappell Roan Reflects On “Maybe The Worst Year Of My Life,”...",
+        "url": "https://stereogum.com/2687356/chappell-roan-reflects-on-maybe-the-worst-year-of-my-life-says-new-album-is-80-written/news/",
+        "published_date": "2027-01-01 14:40:19",
+        "category": "interview",
+        "source": "www.stereogum.com"
+      },
+      {
+        "title": "Hilary Duff Closes Comeback Year With ‘What Dreams Are Made Of’ on ‘New Year’s Rockin’ Eve’",
+        "summary": "Hilary와 관련된 주요 음악 업계 소식이 전해졌다. Hilary Duff Closes Comeback Year With ‘What Dreams Are Made ...",
+        "url": "https://www.rollingstone.com/music/music-news/hilary-duff-new-years-rockin-eve-performance-1235685296/",
+        "published_date": "2027-01-01 14:37:27",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+        "summary": "Raye Closes와 관련된 주요 음악 업계 소식이 전해졌다. Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark...",
+        "url": "https://www.rollingstone.com/music/music-news/raye-performs-joy-new-years-rockin-eve-1235685270/",
+        "published_date": "2027-01-01 14:26:36",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Otto Benson Drops New Batch of Pocket Loops",
+        "summary": "Otto Benson가 중요한 음악 관련 발표를 했다. 이번 소식은 팬들과 업계 관계자들의 주목을 받고 있다.",
+        "url": "https://pitchfork.com/story/otto-benson-drops-new-batch-of-pocket-loops/",
+        "published_date": "2027-01-01 14:26:02",
+        "category": "interview",
+        "source": "pitchfork.com"
+      },
+      {
+        "title": "Watch Carly Rae Jepsen Perform ‘GTA 6’ Hit ‘Run Away With Me’ for ‘New Year’s Rockin’ Eve’",
+        "summary": "Watch Carly가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
+        "url": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289/",
+        "published_date": "2027-01-01 14:11:52",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Consequence Turns 20",
+        "summary": "Consequence와 관련된 주요 음악 업계 소식이 전해졌다. Consequence Turns 20",
+        "url": "https://consequence.net/2027/01/consequence-turns-20/",
+        "published_date": "2027-01-01 14:00:39",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More",
+        "summary": "27와 관련된 주요 음악 업계 소식이 전해졌다. 27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears...",
+        "url": "https://www.billboard.com/lists/27-number-27-billboard-hot-100-chart-hits-2027/",
+        "published_date": "2027-01-01 14:00:00",
+        "category": "interview",
+        "source": "www.billboard.com"
+      },
+      {
+        "title": "Watch Lainey Wilson Ring in the New Year With ‘Just a Woman,’ ‘Ride All Night’",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Lainey Wilson Ring in the New Year With ‘Just a Woman,...",
+        "url": "https://www.rollingstone.com/music/music-news/lainey-wilson-performs-new-years-eve-2027-1235685638/",
+        "published_date": "2027-01-01 13:58:33",
+        "category": "interview",
+        "source": "www.rollingstone.com"
+      },
+      {
+        "title": "Journey Play New Year’s Rockin’ Eve, First Gig Since Deen Castronovo’s Passing",
+        "summary": "Journey와 관련된 주요 음악 업계 소식이 전해졌다. Journey Play New Year’s Rockin’ Eve, First Gig Since Deen Ca...",
+        "url": "https://consequence.net/2027/01/journey-new-years-rockin-eve/",
+        "published_date": "2027-01-01 13:37:58",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "The Smashing Pumpkins Perform with MCR’s Frank Iero on New Year’s Rockin’ Eve",
+        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Smashing Pumpkins Perform with MCR’s Frank Iero on New Y...",
+        "url": "https://consequence.net/2027/01/smashing-pumpkins-frank-iero-new-years-rockin-eve/",
+        "published_date": "2027-01-01 13:23:30",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Bad Bunny Producer Tainy Teases Long-Awaited New Album BESTIA with Penélope Cruz-Narrated Video",
+        "summary": "Bad와 관련된 주요 음악 업계 소식이 전해졌다. Bad Bunny Producer Tainy Teases Long-Awaited New Album BESTI...",
+        "url": "https://consequence.net/2027/01/tainy-new-album-teaser-penelope-cruz/",
+        "published_date": "2027-01-01 12:40:18",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Los Lobos Co-Founder and Chicano Rock Pioneer Louie Pérez Dies at 73",
+        "summary": "Los Lobos와 관련된 주요 음악 업계 소식이 전해졌다. Los Lobos Co-Founder and Chicano Rock Pioneer Louie Pérez Di...",
+        "url": "https://consequence.net/2027/01/los-lobos-louie-perez-diez/",
+        "published_date": "2027-01-01 11:38:14",
+        "category": "interview",
+        "source": "consequenceofsound.net"
+      },
+      {
+        "title": "Watch Smashing Pumpkins ring in 2027 with My Chemical Romance’s Frank Iero at hometown New Year’s Eve show",
+        "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch Smashing Pumpkins ring in 2027 with My Chemical Romanc...",
+        "url": "https://www.nme.com/news/music/smashing-pumpkins-2027-my-chemical-romance-frank-iero-new-years-eve-show-3980122",
+        "published_date": "2027-01-01 11:23:46",
+        "category": "interview",
+        "source": "www.nme.com"
       },
       {
         "title": "Alicia Keys Set to Host 2027 Grammys",
@@ -35,86 +339,6 @@
         "source": "www.billboard.com"
       },
       {
-        "title": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
-        "summary": "Taylor Swift가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
-        "url": "https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/",
-        "published_date": "2027-01-01 04:37:08",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Lainey Wilson Announces New Album ‘Golden West’ & Single ‘Ride All Night’ Ahead of New Year’s Eve Performance",
-        "summary": "Lainey가 새 앨범 발매 소식을 공개했다. 팬들과 업계의 큰 관심을 받고 있다.",
-        "url": "https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/",
-        "published_date": "2027-01-01 02:11:01",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Here’s Where to Watch ‘A Toast to 2026!’ Live Online for Free",
-        "summary": "Here’s의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.billboard.com/culture/product-recommendations/a-toast-to-2026-new-years-eve-watch-nbc-live-online-free-1236411858/",
-        "published_date": "2027-01-01 01:30:00",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album",
-        "summary": "Chappell와 관련된 주요 음악 업계 소식이 전해졌다. Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Pro...",
-        "url": "https://www.billboard.com/music/music-news/chappell-roan-new-album-update-new-years-letter-1236415810/",
-        "published_date": "2027-01-01 00:26:34",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "How to Watch ‘Dick Clark’s New Year’s Rockin’ Eve’ for Free Online to See Lainey Wilson, RAYE, Ne-Yo & More",
-        "summary": "How와 관련된 주요 음악 업계 소식이 전해졌다. How to Watch ‘Dick Clark’s New Year’s Rockin’ Eve’ for Free ...",
-        "url": "https://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/",
-        "published_date": "2027-01-01 00:00:00",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ for Free Online to See Ella Langley, Keith Urban & More",
-        "summary": "How의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-nashville-new-years-eve-2026-2027-free-online-1236414631/",
-        "published_date": "2027-01-01 00:00:00",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Rosetta Stone Is 20% Off: Grab the Deal and Learn a New Language to Sing Along to Your Favorite Latin and K-Pop Hits",
-        "summary": "Rosetta와 관련된 주요 음악 업계 소식이 전해졌다. Rosetta Stone Is 20% Off: Grab the Deal and Learn a New Lang...",
-        "url": "https://www.billboard.com/culture/product-recommendations/learn-new-language-international-music-shop-lessons-here-1236415731/",
-        "published_date": "2026-12-31 23:36:09",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "‘New Year’s Eve Live with Anderson Cooper and Andy Cohen’ 2026: Here’s How to Watch Live Online Free",
-        "summary": "‘New의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://www.billboard.com/culture/product-recommendations/new-years-eve-live-anderson-cooper-andy-cohen-watch-free-1236411932/",
-        "published_date": "2026-12-31 23:00:00",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027",
-        "summary": "Shakira,와 관련된 주요 음악 업계 소식이 전해졌다. Shakira, Thalia, Chayanne and More Latin Artists Share Their...",
-        "url": "https://www.billboard.com/music/latin/shakira-thalia-chayanne-latin-artists-new-years-wishes-1236415757/",
-        "published_date": "2026-12-31 22:55:40",
-        "category": "interview",
-        "source": "www.billboard.com"
-      },
-      {
-        "title": "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’",
-        "summary": "Lana Del가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
-        "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-details-youve-got-a-friend-single-1235685943/",
-        "published_date": "2026-12-31 21:34:24",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
         "title": "Close Out 2026 With Otto Benson’s Soothing New Album Pocket Loops",
         "summary": "Close와 관련된 주요 음악 업계 소식이 전해졌다. Close Out 2026 With Otto Benson’s Soothing New Album Pocket ...",
         "url": "https://stereogum.com/2575707/close-out-2026-with-otto-bensons-soothing-new-album-pocket-loops/music/",
@@ -123,28 +347,12 @@
         "source": "www.stereogum.com"
       },
       {
-        "title": "Pete Townshend Says the Who Are Working on a New Album Due in 2027",
-        "summary": "Pete와 관련된 주요 음악 업계 소식이 전해졌다. Pete Townshend Says the Who Are Working on a New Album Due i...",
-        "url": "https://www.rollingstone.com/music/music-news/the-who-new-album-2027-pete-townshend-1235685908/",
-        "published_date": "2026-12-31 19:43:37",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
         "title": "Watch SZA Bug Out in Aerobics Class in New “Scorsese Baby Daddy” Video",
         "summary": "Watch와 관련된 주요 음악 업계 소식이 전해졌다. Watch SZA Bug Out in Aerobics Class in New “Scorsese Baby Da...",
         "url": "https://pitchfork.com/story/watch-sza-bug-out-in-aerobics-class-in-new-scorsese-baby-daddy-video/",
         "published_date": "2026-12-31 19:37:03",
         "category": "interview",
         "source": "pitchfork.com"
-      },
-      {
-        "title": "Nirvana Bassist Krist Novoselic Calls Socialism a ‘Hipster Thing’",
-        "summary": "Nirvana와 관련된 주요 음악 업계 소식이 전해졌다. Nirvana Bassist Krist Novoselic Calls Socialism a ‘Hipster T...",
-        "url": "https://www.rollingstone.com/music/music-news/nirvana-bassist-krist-novoselic-socialism-hipster-thing-1235685870/",
-        "published_date": "2026-12-31 19:11:30",
-        "category": "interview",
-        "source": "www.rollingstone.com"
       },
       {
         "title": "Watch Underscores Dance in a Hotel Lobby in New “Innuendo (I Get U)” Video",
@@ -163,14 +371,6 @@
         "source": "www.stereogum.com"
       },
       {
-        "title": "Underscores Enters the End Zone in ‘Innuendo (I Get U)’ Video",
-        "summary": "Underscores와 관련된 주요 음악 업계 소식이 전해졌다. Underscores Enters the End Zone in ‘Innuendo (I Get U)’ Vide...",
-        "url": "https://www.rollingstone.com/music/music-news/underscores-innuendo-i-get-u-music-video-1235685489/",
-        "published_date": "2026-12-31 18:22:59",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
         "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
         "summary": "Lana가 새 앨범 발매 소식을 공개했다. 팬들과 업계의 큰 관심을 받고 있다.",
         "url": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
@@ -185,14 +385,6 @@
         "published_date": "2026-12-31 18:06:54",
         "category": "interview",
         "source": "www.stereogum.com"
-      },
-      {
-        "title": "GloRilla Indicted on Felony Drug Charge After Cops Called to Catch Burglars Focused on Marijuana",
-        "summary": "GloRilla와 관련된 주요 음악 업계 소식이 전해졌다. GloRilla Indicted on Felony Drug Charge After Cops Called to...",
-        "url": "https://www.rollingstone.com/music/music-news/glorilla-indicted-felony-drug-charge-burglary-marijuana-1235685812/",
-        "published_date": "2026-12-31 17:49:00",
-        "category": "interview",
-        "source": "www.rollingstone.com"
       },
       {
         "title": "Lana Del Rey to Release Two New Albums on April 16th",
@@ -217,198 +409,6 @@
         "published_date": "2026-12-31 17:24:41",
         "category": "interview",
         "source": "www.stereogum.com"
-      },
-      {
-        "title": "Atlanta Rapper Lil Tony Arrested on Felony Murder Charges",
-        "summary": "Atlanta와 관련된 주요 음악 업계 소식이 전해졌다. Atlanta Rapper Lil Tony Arrested on Felony Murder Charges",
-        "url": "https://www.rollingstone.com/music/music-news/atlanta-rapper-lil-tony-arrested-felony-murder-charges-1235685804/",
-        "published_date": "2026-12-31 17:23:17",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "ADÉLA Celebrates Her Breakout Year with New Song “Nasty Dirty Gross”: Stream",
-        "summary": "ADÉLA Celebrates가 새로운 싱글을 발표했다. 새 곡은 아티스트의 음악적 진화를 보여주는 작품으로 평가받고 있다.",
-        "url": "https://consequence.net/2026/12/adela-nasty-dirty-gross-new-song-stream/",
-        "published_date": "2026-12-31 17:12:54",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Grouper’s Liz Harris Surprise Releases New Album Engine",
-        "summary": "Grouper’s Liz가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
-        "url": "https://pitchfork.com/story/groupers-liz-harris-surprise-releases-new-album-engine/",
-        "published_date": "2026-12-31 17:07:08",
-        "category": "interview",
-        "source": "pitchfork.com"
-      },
-      {
-        "title": "Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video",
-        "summary": "Adéla와 관련된 주요 음악 업계 소식이 전해졌다. Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video",
-        "url": "https://www.rollingstone.com/music/music-news/adela-beyonce-nasty-dirty-gross-video-1235684617/",
-        "published_date": "2026-12-31 17:01:47",
-        "category": "interview",
-        "source": "www.rollingstone.com"
-      },
-      {
-        "title": "Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union”",
-        "summary": "Nirvana’s와 관련된 주요 음악 업계 소식이 전해졌다. Nirvana’s Krist Novoselic speaks out against socialism: “The...",
-        "url": "https://www.nme.com/news/music/nirvana-krist-novoselic-speaks-out-against-socialism-they-dont-remember-soviet-3980104",
-        "published_date": "2026-12-31 16:39:18",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Iowa Wild Hockey Team to Celebrate Ozzy Osbourne Night 45 Years After Bat-Biting Incident",
-        "summary": "Iowa와 관련된 주요 음악 업계 소식이 전해졌다. Iowa Wild Hockey Team to Celebrate Ozzy Osbourne Night 45 Ye...",
-        "url": "https://consequence.net/2026/12/iowa-wild-hockey-team-ozzy-osbourne-night/",
-        "published_date": "2026-12-31 16:35:36",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Krist Novoselic Laments Socialism’s Rise in America: “It’s a Hipster Thing”",
-        "summary": "Krist와 관련된 주요 음악 업계 소식이 전해졌다. Krist Novoselic Laments Socialism’s Rise in America: “It’s a...",
-        "url": "https://consequence.net/2026/12/krist-novoselic-socialism/",
-        "published_date": "2026-12-31 16:13:49",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge",
-        "summary": "Atlanta와 관련된 주요 음악 업계 소식이 전해졌다. Atlanta Rapper Lil Tony Arrested on Murder Charge",
-        "url": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge/",
-        "published_date": "2026-12-31 15:44:06",
-        "category": "interview",
-        "source": "pitchfork.com"
-      },
-      {
-        "title": "Nirvana’s Krist Novoselic Knocks Socialism: “It’s A Hipster Thing”",
-        "summary": "Nirvana’s와 관련된 주요 음악 업계 소식이 전해졌다. Nirvana’s Krist Novoselic Knocks Socialism: “It’s A Hipster ...",
-        "url": "https://stereogum.com/2681289/nirvanas-krist-novoselic-knocks-socialism-its-a-hipster-thing/news/",
-        "published_date": "2026-12-31 15:35:13",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Neil Young eyes return to touring in 2027 with ‘Canada United Tour’",
-        "summary": "Neil Young가 새로운 투어 일정을 발표했다. 콘서트 관련 상세 정보는 공식 채널을 통해 확인할 수 있다.",
-        "url": "https://www.nme.com/news/music/neil-young-eyes-return-to-touring-in-2027-with-canada-united-tour-3980100",
-        "published_date": "2026-12-31 15:26:48",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Journey’s Neal Schon and Jonathan Cain Reconciled Through Their Wives and ChatGPT",
-        "summary": "Journey’s와 관련된 주요 음악 업계 소식이 전해졌다. Journey’s Neal Schon and Jonathan Cain Reconciled Through Th...",
-        "url": "https://consequence.net/2026/12/journey-neal-schon-jonathan-cain-reconciled-through-wives-chatgpt/",
-        "published_date": "2026-12-31 15:01:12",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Cameron Winter on Next Solo Album: “I Need to Finish It First”",
-        "summary": "Cameron와 관련된 주요 음악 업계 소식이 전해졌다. Cameron Winter on Next Solo Album: “I Need to Finish It Firs...",
-        "url": "https://consequence.net/2026/12/cameron-winter-new-solo-album-update/",
-        "published_date": "2026-12-31 14:51:24",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "Grouper’s Liz Harris Closes Out 2026 With Surprise Album Of Engine Noise",
-        "summary": "Grouper’s와 관련된 주요 음악 업계 소식이 전해졌다. Grouper’s Liz Harris Closes Out 2026 With Surprise Album Of ...",
-        "url": "https://stereogum.com/2681234/groupers-liz-harris-closes-out-2026-with-surprise-album-of-engine-noise/music/",
-        "published_date": "2026-12-31 14:43:08",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Ninajirachi Cancels Rest Of US Tour Due To Visa Issues",
-        "summary": "Ninajirachi의 라이브 공연 관련 소식이 전해졌다. 콘서트 티켓과 일정 정보가 업데이트되었다.",
-        "url": "https://stereogum.com/2680968/ninajirachi-cancels-rest-of-us-tour-due-to-visa-issues/news/",
-        "published_date": "2026-12-31 14:12:25",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "The Who are working on their first new album since 2019",
-        "summary": "The Who가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
-        "url": "https://www.nme.com/news/music/the-who-are-working-on-their-first-new-album-since-2019-3980096",
-        "published_date": "2026-12-31 14:10:18",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Journey’s Neal Schon and Jonathan Cain reconcile after years of feuding",
-        "summary": "Journey’s와 관련된 주요 음악 업계 소식이 전해졌다. Journey’s Neal Schon and Jonathan Cain reconcile after years...",
-        "url": "https://www.nme.com/news/music/journeys-neal-schon-and-jonathan-cain-reconcile-after-years-of-feuding-3980092",
-        "published_date": "2026-12-31 12:29:19",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "ADÉLA hits out at invasive fan behaviour after strangers turn up at her family home",
-        "summary": "ADÉLA와 관련된 주요 음악 업계 소식이 전해졌다. ADÉLA hits out at invasive fan behaviour after strangers tur...",
-        "url": "https://www.nme.com/news/music/adela-hits-out-invasive-fan-behaviour-strangers-turn-up-family-home-3980088",
-        "published_date": "2026-12-31 11:33:02",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Goldie and ‘Wallace & Gromit’ creator Nick Park among those recognised in New Year Honours 2027",
-        "summary": "Goldie와 관련된 주요 음악 업계 소식이 전해졌다. Goldie and ‘Wallace & Gromit’ creator Nick Park among those ...",
-        "url": "https://www.nme.com/news/music/goldie-wallace-gromit-nick-park-recognised-new-year-honours-2027-3980084",
-        "published_date": "2026-12-31 10:47:34",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Watch Tinashe document the making of ‘Popstar’ in new short film",
-        "summary": "Watch Tinashe와 관련된 주요 음악 업계 소식이 전해졌다. Watch Tinashe document the making of ‘Popstar’ in new short ...",
-        "url": "https://www.nme.com/news/music/watch-tinashe-document-the-making-of-popstar-in-new-short-film-3980080",
-        "published_date": "2026-12-31 10:13:30",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "Robbie Williams defends Justin Timberlake following documentary backlash: “Have we lost our minds?”",
-        "summary": "Robbie와 관련된 주요 음악 업계 소식이 전해졌다. Robbie Williams defends Justin Timberlake following document...",
-        "url": "https://www.nme.com/news/music/robbie-williams-defends-justin-timberlake-documentary-backlash-lost-our-minds-3980076",
-        "published_date": "2026-12-31 09:39:36",
-        "category": "interview",
-        "source": "www.nme.com"
-      },
-      {
-        "title": "The Who Are Working on a New Album",
-        "summary": "The Who가 새 앨범 발매 소식을 공개했다. 이번 릴리스는 팬들과 음악 업계의 큰 관심을 받고 있다.",
-        "url": "https://consequence.net/2026/12/the-who-new-album/",
-        "published_date": "2026-12-31 03:31:35",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "St. Paul & The Broken Bones’ Paul Janeway on Onstage Danger, Proxy, and a Demanding Music Industry: Podcast",
-        "summary": "St. Paul와 관련된 주요 음악 업계 소식이 전해졌다. St. Paul & The Broken Bones’ Paul Janeway on Onstage Danger,...",
-        "url": "https://consequence.net/2026/12/st-paul-the-broken-bones-proxy-ep-interview/",
-        "published_date": "2026-12-30 22:38:39",
-        "category": "interview",
-        "source": "consequenceofsound.net"
-      },
-      {
-        "title": "The Darkness’ Justin Hawkins Readies Debut Solo Album",
-        "summary": "The와 관련된 주요 음악 업계 소식이 전해졌다. The Darkness’ Justin Hawkins Readies Debut Solo Album",
-        "url": "https://stereogum.com/2668617/the-darkness-justin-hawkins-readies-debut-solo-album/news/",
-        "published_date": "2026-12-30 22:18:24",
-        "category": "interview",
-        "source": "www.stereogum.com"
-      },
-      {
-        "title": "Ty Segall Meets Dr. Demento",
-        "summary": "Ty와 관련된 주요 음악 업계 소식이 전해졌다. Ty Segall Meets Dr. Demento",
-        "url": "https://stereogum.com/2675237/ty-segall-meets-dr-demento/news/",
-        "published_date": "2026-12-30 21:31:44",
-        "category": "interview",
-        "source": "www.stereogum.com"
       }
     ],
     "insight": []
@@ -419,12 +419,12 @@
       "interview": 50
     },
     "by_source": {
+      "www.stereogum.com": 14,
       "www.billboard.com": 10,
-      "www.stereogum.com": 10,
       "www.rollingstone.com": 9,
+      "pitchfork.com": 8,
       "consequenceofsound.net": 8,
-      "www.nme.com": 8,
-      "pitchfork.com": 5
+      "www.nme.com": 1
     },
     "members_only_count": 0
   }
